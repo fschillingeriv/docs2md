@@ -35,7 +35,7 @@ Deleting a collection won't delete any vault items included in it. The collectio
 
 ## Next steps
 
-- [Learn more about collections](https://bitwarden.com/help/about-collections/).
+- [Learn more about collections](https://bitwarden.com/help/about-shared-folders/).
 - [Share items with organization members](https://bitwarden.com/help/sharing/).
 - [Assign groups and members to collections](https://bitwarden.com/help/assign-users-to-collections/).
 - [Configure collection permissions](https://bitwarden.com/help/collection-permissions/).

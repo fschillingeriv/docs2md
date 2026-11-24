@@ -15,7 +15,7 @@ Once the policy has been enabled by an owner or admin, **My Items** will be adde
 
 - Items in **My Items** are owned by the organization. These items are not directly accessible by anyone except that member, but is subject to [event logging](https://bitwarden.com/help/event-logs/) and organization [health reports](https://bitwarden.com/help/reports/).
 - Members can't share items in **My Items** with other member without first [assigning them to a collection](https://bitwarden.com/help/sharing/).
-- Items shared with a member via a [collection](https://bitwarden.com/help/about-collections/) can't be moved or added to **My Items**.
+- Items shared with a member via a [collection](https://bitwarden.com/help/about-shared-folders/) can't be moved or added to **My Items**.
 - When the member account is [removed](https://bitwarden.com/help/remove-users/) or [deleted ](https://bitwarden.com/help/delete-member-accounts/) from the organization, items in **My Items** is transferred to organization administrators.
 
 ## Locating My Items

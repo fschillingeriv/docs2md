@@ -15,7 +15,7 @@ As your renewal date approaches, we recommend confirming your [payment method](h
 > 
 > **Organization-owned vault items**
 > 
-> [Owners](https://bitwarden.com/help/user-types-access-control/) will retain access to [shared vault items](https://bitwarden.com/help/sharing/), however all other users will lose access to these items. Organization vault items and existing [collections](https://bitwarden.com/help/about-collections/) **will not be deleted**.
+> [Owners](https://bitwarden.com/help/user-types-access-control/) will retain access to [shared vault items](https://bitwarden.com/help/sharing/), however all other users will lose access to these items. Organization vault items and existing [collections](https://bitwarden.com/help/about-shared-folders/) **will not be deleted**.
 > 
 > **Organization members**
 > 

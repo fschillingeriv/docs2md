@@ -144,7 +144,7 @@ If an "Import error" message appears, no data was added to your vault. [Fix the 
 
 ### Organization can only have a maximum of two collections
 
-Free Bitwarden organizations can have up to two [collections](https://bitwarden.com/help/about-collections/) to organize items. When importing data, Bitwarden treats LastPass `grouping` values like collections. If your LastPass export contains three or more `grouping` values and you're part of a [free Bitwarden organization](https://bitwarden.com/help/password-manager-plans/), you'll receive a "This organization can only have a maximum of two collections" import error. The following `.csv`, for example, would cause this error:
+Free Bitwarden organizations can have up to two [collections](https://bitwarden.com/help/about-shared-folders/) to organize items. When importing data, Bitwarden treats LastPass `grouping` values like collections. If your LastPass export contains three or more `grouping` values and you're part of a [free Bitwarden organization](https://bitwarden.com/help/password-manager-plans/), you'll receive a "This organization can only have a maximum of two collections" import error. The following `.csv`, for example, would cause this error:
 
 ```
 url,username,password,totp,extra,name,grouping,fav

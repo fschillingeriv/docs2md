@@ -50,7 +50,7 @@ To import a `.kdbx` file to your Bitwarden vault:
  - To save data in an organization's vault, select the organization's name. (Optional) Choose a [Collection](https://bitwarden.com/help/create-collections/) to organize the imported items and share with other members. (You can only choose a collection where you have [**can manage**](https://bitwarden.com/help/about-collections/#collections-permissions/) permission.)
 
 > [!NOTE] Import KeePass groups as collections, org-vault
-> When you import KeePass data to an organization vault, any KeePass groups you may have set up will be migrated as Bitwarden [collections](https://bitwarden.com/help/about-collections/), nested within the collection you chose as a destination for the import.
+> When you import KeePass data to an organization vault, any KeePass groups you may have set up will be migrated as Bitwarden [collections](https://bitwarden.com/help/about-shared-folders/), nested within the collection you chose as a destination for the import.
 3. From the **File format** dropdown menu, select **KeePass (kdbx)**.
 4. Enter your **KeePass master password**.
 5. If you added a key file within your KeePass database security settings:
@@ -84,7 +84,7 @@ To import your KeePass data:
  - To save data in an organization's vault, select the organization's name. (Optional) Choose a [Collection](https://bitwarden.com/help/create-collections/) to organize the imported items and share with other members. (You can only choose a collection where you have [**can manage**](https://bitwarden.com/help/about-collections/#collections-permissions/) permission.)
 
 > [!NOTE] Import KeePass groups as collections, org-vault
-> When you import KeePass data to an organization vault, any KeePass groups you may have set up will be migrated as Bitwarden [collections](https://bitwarden.com/help/about-collections/), nested within the collection you chose as a destination for the import.
+> When you import KeePass data to an organization vault, any KeePass groups you may have set up will be migrated as Bitwarden [collections](https://bitwarden.com/help/about-shared-folders/), nested within the collection you chose as a destination for the import.
 3. From the **File format** dropdown menu, select **KeePass (csv)** or **KeePass (xml)**.
 4. Select **Choose File** and pick the exported file from your computer.
 5. Select **Import**.

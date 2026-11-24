@@ -43,7 +43,7 @@ As an owner or admin, you might be responsible for managing access to **vault it
 
 ![Assign to collections in bulk](https://bitwarden.com/assets/1u6EPNgAlCnvC9DcmUIosQ/e403afa9610a8fc26176d9f4223d8392/Assign_to_collections_in_bulk_edited.png)
 
-Speaking of [**collections**](https://bitwarden.com/help/about-collections/), they're an important construct for grouping together related logins, notes, cards, and identities for secure sharing with your organization:
+Speaking of [**collections**](https://bitwarden.com/help/about-shared-folders/), they're an important construct for grouping together related logins, notes, cards, and identities for secure sharing with your organization:
 
 - Organizations can define access to collections, allowing users to access only the items they need.
 - Items stored in an organization's collections(s) do not belong to any individual user, but rather to the organization.

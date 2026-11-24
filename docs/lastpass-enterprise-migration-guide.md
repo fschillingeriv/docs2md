@@ -93,7 +93,7 @@ Collections can organize secure items in many ways, including by business functi
 
 Shared folders from LastPass can be imported as collections into Bitwarden by using the organization import template found [here](https://bitwarden.com/assets/4DdJLATeuhMYlE581pPErF/ef60b56917b58f59141ae9aa58b5a46d/bitwarden_export_org.csv) and placing the name of the shared folder in the `collections` column.
 
-Collections can be shared with both groups and individual users. Limiting the number of individual users that can access a collection will make management more efficient for admins. Learn more [here](https://bitwarden.com/help/about-collections/).
+Collections can be shared with both groups and individual users. Limiting the number of individual users that can access a collection will make management more efficient for admins. Learn more [here](https://bitwarden.com/help/about-shared-folders/).
 
 > [!NOTE] Nested collection permissions
 > Nested collections do not inherit the permissions of the top level collection. See [using groups](https://bitwarden.com/help/about-groups/#using-groups/) to designate permissions.

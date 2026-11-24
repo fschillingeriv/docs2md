@@ -4,7 +4,7 @@ URL: https://bitwarden.com/help/collection-management/
 
 # Collection Settings
 
-[Collection](https://bitwarden.com/help/about-collections/) management settings are a set of organization-wide rules that interact directly with [member roles](https://bitwarden.com/help/user-types-access-control/) and [collection permissions](https://bitwarden.com/help/collection-permissions/) to allow or limit certain actions for certain user populations. These settings can only be set by an organization owner from the Admin Console's **Settings **→ **Organization info** view.
+[Collection](https://bitwarden.com/help/about-shared-folders/) management settings are a set of organization-wide rules that interact directly with [member roles](https://bitwarden.com/help/user-types-access-control/) and [collection permissions](https://bitwarden.com/help/collection-permissions/) to allow or limit certain actions for certain user populations. These settings can only be set by an organization owner from the Admin Console's **Settings **→ **Organization info** view.
 
 > [!NOTE] Roles, settings, and permissions overview
 > These member permissions work together to determine collection access:

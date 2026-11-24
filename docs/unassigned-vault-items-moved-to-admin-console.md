@@ -4,7 +4,7 @@ URL: https://bitwarden.com/help/unassigned-vault-items-moved-to-admin-console/
 
 # Unassigned vault items moved to Admin Console
 
-With [recent migrations to a new permissions structure](https://bitwarden.com/help/collection-management/#collection-management-settings/) that brings greater collections management flexibility to your organization, vault items that are not assigned to a specific [collection](https://bitwarden.com/help/about-collections/) are now no longer displayed in your Password Manager **All vaults** view.
+With [recent migrations to a new permissions structure](https://bitwarden.com/help/collection-management/#collection-management-settings/) that brings greater collections management flexibility to your organization, vault items that are not assigned to a specific [collection](https://bitwarden.com/help/about-shared-folders/) are now no longer displayed in your Password Manager **All vaults** view.
 
 **You haven't lost access to these items!** You can assign these items to collections so that they will be displayed in the **All vaults** view.
 
@@ -23,8 +23,8 @@ To view these items and assign them to collections in-bulk:
 *Unassigned vault items*
 3. Select your unassigned vault items and use the action bar to **Assign to collections:**
 
-![Assign to collections in bulk](https://bitwarden.com/assets/1u6EPNgAlCnvC9DcmUIosQ/e403afa9610a8fc26176d9f4223d8392/Assign_to_collections_in_bulk_edited.png)
-*Assign to collections in bulk*
+![Assign to shared folders in bulk](https://bitwarden.com/assets/1u6EPNgAlCnvC9DcmUIosQ/dc20796df6350c58c981e7da60bf0268/Assign_to_Shared_folder.png)
+*Assign to shared folders in bulk*
 4. From the dialogue window, use the drop down to choose the collection(s) to assign these vault items to. Once you've chosen your collection(s), select **Assign**.
 
 As long as you have permission to view the collection(s) and the vault items therein, those items will once again be displayed in your **All vaults** view. If you can’t see those items in your **All vaults** view, double check which permissions you have to the collection(s) in question.

@@ -4,7 +4,7 @@ URL: https://bitwarden.com/help/assign-users-to-collections/
 
 # Assign Users to Collections
 
-When you [create a collection](https://bitwarden.com/help/about-collections/), you can assign access to existing [groups](https://bitwarden.com/help/about-groups/) or members. You can, at any time, modify who has access to a collection from the Password Manager web app:
+When you [create a collection](https://bitwarden.com/help/about-shared-folders/), you can assign access to existing [groups](https://bitwarden.com/help/about-groups/) or members. You can, at any time, modify who has access to a collection from the Password Manager web app:
 
 1. In the web app, open the collection and select the [angle-down] button to see your options:
 
@@ -39,7 +39,7 @@ Using the steps described previously in this article, owners, admins, and permit
 
 ## Next steps
 
-- [Learn about collections](https://bitwarden.com/help/about-collections/) at a conceptual level.
+- [Learn about collections](https://bitwarden.com/help/about-shared-folders/) at a conceptual level.
 - [Create a collection](https://bitwarden.com/help/create-collections/) that you can add shared items to.
 - [Share items with organization members](https://bitwarden.com/help/sharing/) through your new collection.
 - [Configure the permissions](https://bitwarden.com/help/collection-permissions/) your groups and members have to the collection.

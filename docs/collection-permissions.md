@@ -70,7 +70,7 @@ The following table lists what each collection permission allows and when collec
 
 ## Next steps
 
-- [Learn about collections](https://bitwarden.com/help/about-collections/) at a conceptual level.
+- [Learn about collections](https://bitwarden.com/help/about-shared-folders/) at a conceptual level.
 - [Create a collection](https://bitwarden.com/help/create-collections/) that you can add shared items to.
 - [Share items with organization members](https://bitwarden.com/help/sharing/) through your new collection.
 - [Assign groups and members](https://bitwarden.com/help/assign-users-to-collections/) access to your new collection.

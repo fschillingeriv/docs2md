@@ -16,7 +16,7 @@ If you already have a Bitwarden account, complete the following steps to start y
 
 1. Log in to the Bitwarden web app and select the **New organization**button:
 
-![New organization](https://bitwarden.com/assets/3eSqWiTIuPSFxXdo5AAjT9/248b0fa7bb381add0d71682acd244a63/2024-12-03_13-57-58.png)
+![Add a plan](https://bitwarden.com/assets/3eSqWiTIuPSFxXdo5AAjT9/a56345c66867dc93f60cf4c7bb655534/2026-10-05_11-57-32.png)
 2. On the **New organization** screen, enter an **Organization name** for your new organization and the **Billing email** we can reach you at.
 
 > [!NOTE] Seven day trial charge
@@ -43,6 +43,6 @@ If you already have a Bitwarden account, complete the following steps to start y
 Now that you have created your trial Enterprise organization, we recommend that you:
 
 - [Add users to your organization](https://bitwarden.com/help/managing-users/)
-- [Create a collection](https://bitwarden.com/help/about-collections/)
+- [Create a collection](https://bitwarden.com/help/about-shared-folders/)
 - Set up [login with SSO](https://bitwarden.com/help/about-sso/)
 - See [self-hosting an organization](https://bitwarden.com/help/self-host-an-organization/)

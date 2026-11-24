@@ -66,7 +66,7 @@ Bitwarden believes source code transparency is an absolute requirement for secur
 
 #### Security
 
-- ⭐ **Encryption updates for new users**: Starting with version 2026.11.0, new Bitwarden accounts will use updated encryption algorithms for vault data, public-key encryption, and digital signatures. Existing users will be migrated in a future release version. **A new version of the**[**whitepaper**](https://bitwarden.com/help/bitwarden-security-white-paper/)**will be published when this begins rolling out to new users**.
+- ⭐ **Encryption updates for new users**: Starting with version 2026.11.0, new Bitwarden accounts will use [updated encryption algorithms](https://bitwarden.com/help/bitwarden-security-white-paper/#account-encryption-versions/) for vault data, public-key encryption, and digital signatures. Existing users will be migrated in a future release version. **A new version of the**[**whitepaper**](https://bitwarden.com/help/bitwarden-security-white-paper/)**will be published when this begins rolling out to new users**.
 
 ## 2026.10.1
 
@@ -145,7 +145,7 @@ Bitwarden believes source code transparency is an absolute requirement for secur
 
 #### Password Manager
 
-- ⭐ **Action bar on desktop**: The action bar is now available on the Bitwarden desktop app. Use the action bar to perform bulk vault activities such as [assigning item(s)](https://bitwarden.com/help/sharing/) to a [collection](https://bitwarden.com/help/about-collections/) or [folder](https://bitwarden.com/help/folders/), and [archiving](https://bitwarden.com/help/managing-items/#archive/) vault items.
+- ⭐ **Action bar on desktop**: The action bar is now available on the Bitwarden desktop app. Use the action bar to perform bulk vault activities such as [assigning item(s)](https://bitwarden.com/help/sharing/) to a [collection](https://bitwarden.com/help/about-shared-folders/) or [folder](https://bitwarden.com/help/folders/), and [archiving](https://bitwarden.com/help/managing-items/#archive/) vault items.
 - **Devices list now available on iOS**: The [Devices list](https://bitwarden.com/help/manage-devices/), used to surface devices that your account has been used on, is now available on iOS.
 - **Import from Delinea**: You can now import `.csv` and `.xml` files from Delinea to quickly transfer your data to Bitwarden.
 
@@ -687,7 +687,7 @@ The newest version of Directory Connector includes modernizations and infrastruc
 
 - **Enhanced PIN requirements**: On browser extensions, PINs used for unlock must now be at least 4 characters. This will be updated in other clients in future releases.
 - **Export attachments from web and browser**: On the web app and browser extension, you can now create a `.zip` export that includes file attachments. This will be added to other clients in future releases. Learn more [here](https://bitwarden.com/help/attachments/).
-- **Nested collections in search results**: Nested collections are now included in search results, making it easier to find relevant items. Learn more about collections [here](https://bitwarden.com/help/about-collections/).
+- **Nested collections in search results**: Nested collections are now included in search results, making it easier to find relevant items. Learn more about collections [here](https://bitwarden.com/help/about-shared-folders/).
 
 #### Admin Console
 
@@ -1162,7 +1162,7 @@ This release includes:
 ## 2024.3.1
 
 > [!TIP] Unassigned curfuffle
-> With [recent migrations to a new permissions structure](https://bitwarden.com/help/collection-management/#collection-management-settings/) that brings greater collections management flexibility to your organization, vault items that are not assigned to a specific [collection](https://bitwarden.com/help/about-collections/) are now no longer displayed in your Password Manager **All vaults** view. [Learn how to access these items](https://bitwarden.com/help/unassigned-vault-items-moved-to-admin-console/).
+> With [recent migrations to a new permissions structure](https://bitwarden.com/help/collection-management/#collection-management-settings/) that brings greater collections management flexibility to your organization, vault items that are not assigned to a specific [collection](https://bitwarden.com/help/about-shared-folders/) are now no longer displayed in your Password Manager **All vaults** view. [Learn how to access these items](https://bitwarden.com/help/unassigned-vault-items-moved-to-admin-console/).
 
 This release includes:
 

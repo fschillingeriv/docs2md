@@ -203,7 +203,7 @@ When importing this file, select **Bitwarden (json)** as your file format.
 
 ### Import to existing collections
 
-By conditioning your organization .`json` file appropriately, you can import new login items to pre-existing [collections](https://bitwarden.com/help/about-collections/). 
+By conditioning your organization .`json` file appropriately, you can import new login items to pre-existing [collections](https://bitwarden.com/help/about-shared-folders/). 
 
 The following example demonstrates the proper format for importing a single item into a pre-existing collection. Note that you will need to:
 

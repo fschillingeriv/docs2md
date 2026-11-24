@@ -223,7 +223,7 @@ Organization users (not [admins or owners](https://bitwarden.com/help/user-types
 
 ### Organization can only have a maximum of two collections
 
-Free organizations can have up to two [collections](https://bitwarden.com/help/about-collections/). If you try importing a file that specifies more than two collections, an import error will appear. There are a few options to correct this:
+Free organizations can have up to two [collections](https://bitwarden.com/help/about-shared-folders/). If you try importing a file that specifies more than two collections, an import error will appear. There are a few options to correct this:
 
 - If you are trying to import a `.csv` or `.json`, [edit the file](https://bitwarden.com/help/condition-bitwarden-import/) to remove the additional collections.
 - Upgrade your plan so you can create more collections and import your file as-is.

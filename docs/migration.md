@@ -30,7 +30,7 @@ To migrate from the cloud to a self-hosted server:
 7. Still in the self-hosted web vault, import your [individual vault data](https://bitwarden.com/help/import-data/), [organization vault data ](https://bitwarden.com/help/import-to-org/), or [secrets data](https://bitwarden.com/help/import-secrets-data/).
 
 > [!NOTE] Organization collections 
-> Importing data to an organization will automatically re-create your [collections](https://bitwarden.com/help/about-collections/) and add the relevant vault items to them.
+> Importing data to an organization will automatically re-create your [collections](https://bitwarden.com/help/about-shared-folders/) and add the relevant vault items to them.
 
 #### Organizations-only next steps
 
@@ -56,7 +56,7 @@ To migrate from a self-hosted server to the cloud:
 4. Still in the cloud web vault, import data to your [individual vault](https://bitwarden.com/help/import-data/) or [organization vault](https://bitwarden.com/help/import-to-org/).
 
 > [!NOTE] Importing data collection functionality 
-> Importing data to an organization will automatically re-create your [collections](https://bitwarden.com/help/about-collections/) and add the relevant vault items to them.
+> Importing data to an organization will automatically re-create your [collections](https://bitwarden.com/help/about-shared-folders/) and add the relevant vault items to them.
 5. Manually upload [file attachments](https://bitwarden.com/help/attachments/) to your individual or organization vault.
 
 #### Organizations-only next steps

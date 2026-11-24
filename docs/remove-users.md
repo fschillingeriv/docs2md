@@ -38,7 +38,7 @@ Offline devices cache a read-only copy of data, including organization items. So
 
 ## What happens to removed members' data
 
-Organizations own all [collections](https://bitwarden.com/help/about-collections/). When you remove the only member with full [Manage collection permission](https://bitwarden.com/help/collection-permissions/) to a collection, owners and admins can grant a current member [access to the collection](https://bitwarden.com/help/assign-users-to-collections/#assign-access-to-un-managed-collections/).
+Organizations own all [collections](https://bitwarden.com/help/about-shared-folders/). When you remove the only member with full [Manage collection permission](https://bitwarden.com/help/collection-permissions/) to a collection, owners and admins can grant a current member [access to the collection](https://bitwarden.com/help/assign-users-to-collections/#assign-access-to-un-managed-collections/).
 
 Items saved in My vault are owned by the individual user. When a member is removed from an organization, the user keeps all items in their My vault.
 

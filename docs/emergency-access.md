@@ -31,7 +31,7 @@ Anyone with a free or premium Bitwarden account on the same [Bitwarden server](h
 ## How it works
 
 > [!NOTE] WP: See encryption section
-> The following information references encryption key names and processes that are discussed in [hashing, key derivation, and encryption](https://bitwarden.com/help/bitwarden-security-white-paper/#hashing-key-derivation-and-encryption/). Consider reading those details first.
+> The following information references encryption key names and processes that are discussed in [hashing, key derivation, and encryption](https://bitwarden.com/help/bitwarden-security-white-paper/#user-account-architecture/). Consider reading those details first.
 
 Emergency access uses public key exchange and encryption/decryption to allow users to give a trusted emergency contact permission to access vault data in a zero-knowledge encryption environment:
 

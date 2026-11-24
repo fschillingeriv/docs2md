@@ -118,7 +118,7 @@ into:
 
 ![Migration Import Example](https://bitwarden.com/assets/6urMdzaW8jsmnGIXB4L1o2/681eccdc161cae3d944c4b2a658e814b/bw-import.png)
 
-Collections can be shared with both groups and Individual users. Limiting the number of individual users that can access a collection will make management more efficient for administrators. Learn more [here](https://bitwarden.com/help/about-collections/).
+Collections can be shared with both groups and Individual users. Limiting the number of individual users that can access a collection will make management more efficient for administrators. Learn more [here](https://bitwarden.com/help/about-shared-folders/).
 
 ### Groups
 

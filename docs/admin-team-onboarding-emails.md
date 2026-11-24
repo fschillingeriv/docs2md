@@ -105,7 +105,7 @@ This article includes the onboarding emails sent to new Bitwarden Enterprise and
 > 
 > Organizing Bitwarden data with collections and groups will help you save time, automate permissions, and make items more discoverable.
 > 
-> - Learn more about collections [here](https://bitwarden.com/help/about-collections/).
+> - Learn more about collections [here](https://bitwarden.com/help/about-shared-folders/).
 > - Learn more about groups [here](https://bitwarden.com/help/about-groups/).
 > 
 > Stay secure,
@@ -268,7 +268,7 @@ This article includes the onboarding emails sent to new Bitwarden Enterprise and
 > 
 > Organizing Bitwarden data with collections and groups will help you save time, automate permissions, and make items more discoverable.
 > 
-> - Learn more about collections [here](https://bitwarden.com/help/about-collections/).
+> - Learn more about collections [here](https://bitwarden.com/help/about-shared-folders/).
 > - Learn more about groups [here](https://bitwarden.com/help/about-groups/).
 > 
 > Stay secure,

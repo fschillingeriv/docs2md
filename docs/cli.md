@@ -559,7 +559,7 @@ bw receive --password passwordforaccess https://vault.bitwarden.com/#/send/yawoi
 
 ### Organization IDs
 
-Accessing an organization from the CLI requires knowledge of an ID for your organization, as well as IDs for individual [members](https://bitwarden.com/help/managing-users/) and [collections](https://bitwarden.com/help/about-collections/).
+Accessing an organization from the CLI requires knowledge of an ID for your organization, as well as IDs for individual [members](https://bitwarden.com/help/managing-users/) and [collections](https://bitwarden.com/help/about-shared-folders/).
 
 Retrieve this information directly from the CLI using `bw list`, for example:
 

@@ -22,7 +22,7 @@ The following tabs describe encryption processes and key exchanges that occur du
 
 ### Onboarding
 
-When a new user joins an organization, an **Account Recovery Key** ([learn more](https://bitwarden.com/help/account-recovery/)) is created by encrypting their account encryption key with the **Organization Public Key**. Account recovery is required to enable SSO with trusted devices.
+[Account recovery](https://bitwarden.com/help/account-recovery/) is required to enable SSO with trusted devices. When a new user joins a shared vault, an **Account Recovery Key** is created by encrypting their account encryption key with the **Organization Public Key**.
 
 The user is then asked if they want to remember, or trust, the device. When they opt to do so:
 

@@ -49,7 +49,7 @@ You may have completed most or all of these steps, but we recommend double check
 | Step | Duration (hrs) | Action | Description |
 |------|------|------|------|
 | 4a | 0.5 | Import your data | [Import all shared data](https://bitwarden.com/help/import-to-org/) to your production organization. |
-| 4b | 0.5 | Audit collections | Ensure that your [collections](https://bitwarden.com/help/about-collections/) contain the right vault items before granting broader access. |
+| 4b | 0.5 | Audit collections | Ensure that your [collections](https://bitwarden.com/help/about-shared-folders/) contain the right vault items before granting broader access. |
 | 4c | 0.5 | Audit groups | Ensure that your [groups](https://bitwarden.com/help/about-groups/) are assigned to the right collections before assigning more users. |
 
 Additionally, now is a good time to check the privileges you're granting to individual users on your administrative team. Defining good practices for member roles and permissions now will make promoting users easier once you begin onboarding more employees:

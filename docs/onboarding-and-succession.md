@@ -57,11 +57,11 @@ Families, Teams, and Enterprise organizations automatically provide members indi
 
 Anyone can start an organization directly from the web app:
 
-![New organization](https://bitwarden.com/assets/3eSqWiTIuPSFxXdo5AAjT9/248b0fa7bb381add0d71682acd244a63/2024-12-03_13-57-58.png)
+![Add a plan](https://bitwarden.com/assets/3eSqWiTIuPSFxXdo5AAjT9/a56345c66867dc93f60cf4c7bb655534/2026-10-05_11-57-32.png)
 
 Once created, you'll land in the Admin Console, which is the central hub for all things sharing and organization administration. Whoever launches the organization will be the [owner](https://bitwarden.com/help/user-types-access-control/), giving them full control to oversee the vault, to manage items, members, [collections](https://bitwarden.com/help/onboarding-and-succession/#collections/), and [groups](https://bitwarden.com/help/onboarding-and-succession/#groups/), to run reporting, and configure settings like [policies](https://bitwarden.com/help/onboarding-and-succession/#enterprise-policies/):
 
-![Free organization Admin Console](https://bitwarden.com/assets/hzBuypc5ISzqC3jUmYbea/edcb03ce3d3071cea4f9afb6c7f8eca9/2024-12-03_13-46-09.png)
+![Admin Console in dropdown](https://bitwarden.com/assets/hzBuypc5ISzqC3jUmYbea/b9cc66b907935cc98349964d1d22105f/Admin_Console.png)
 
 ### Collections
 

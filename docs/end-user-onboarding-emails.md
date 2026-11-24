@@ -95,7 +95,7 @@ This article includes the onboarding emails sent to new Bitwarden Enterprise and
 > 
 > Hi there,
 > 
-> Share items and logins with team members using collections, which are like shared folders to which you can assign access for other members or groups - they allow you to share items between yourself and your team members. Today, [share a login](https://bitwarden.com/help/sharing/) with your team by adding it to a [shared collection](https://bitwarden.com/help/about-collections/).
+> Share items and logins with team members using collections, which are like shared folders to which you can assign access for other members or groups - they allow you to share items between yourself and your team members. Today, [share a login](https://bitwarden.com/help/sharing/) with your team by adding it to a [shared collection](https://bitwarden.com/help/about-shared-folders/).
 > 
 > ![Share](https://bitwarden.com/assets/4LhwocsJ5hpLsU4lPguSUV/b84e87bdbc1b3b9c85ffd2ff2fc81e35/email4.gif)
 > 

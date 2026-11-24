@@ -34,8 +34,8 @@ Choose a method to invite a user to your organization:
 *Product switcher*
 2. Navigate to **Members** and select + **Invite member**:
 
-![Invite member to an organization](https://bitwarden.com/assets/7AJjR4oqEnCH3A89YYoWpH/498d594fa9703bee9c5f49e2af9f83d0/Invite_member_to_an_organization.png)
-*Invite member to an organization*
+![Invite a member](https://bitwarden.com/assets/7AJjR4oqEnCH3A89YYoWpH/d65070b547df1c2338723f2a3290e809/2026-10-13_16-48-57.png)
+*Invite a member*
 3. Select the By email tab:
 
  - Enter the **Email** address where new users should receive invites. You can add multiple users at a time by comma-separating email addresses.
@@ -65,8 +65,8 @@ To generate an invite link:
 *Product switcher*
 2. Navigate to **Members** and select + **Invite member**:
 
-![Invite member to an organization](https://bitwarden.com/assets/7AJjR4oqEnCH3A89YYoWpH/498d594fa9703bee9c5f49e2af9f83d0/Invite_member_to_an_organization.png)
-*Invite member to an organization*
+![Invite a member](https://bitwarden.com/assets/7AJjR4oqEnCH3A89YYoWpH/d65070b547df1c2338723f2a3290e809/2026-10-13_16-48-57.png)
+*Invite a member*
 3. Choose the **By link** tab.
 4. Enter one or more **Allowed domains**. While using invite links:
 

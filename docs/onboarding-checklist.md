@@ -69,7 +69,7 @@ Use this onboarding checklist to track progress and make sure nothing is missed 
 
 **Support links:**
 
-- [Understanding collections](https://bitwarden.com/help/about-collections/)
+- [Understanding collections](https://bitwarden.com/help/about-shared-folders/)
 - [Collection access management](https://bitwarden.com/help/teams-enterprise-migration-guide/#step-5-configure-access-to-collections-and-items/)
 
 ## Features beyond password management

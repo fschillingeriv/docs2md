@@ -6,14 +6,14 @@ URL: https://bitwarden.com/help/about-groups/
 
 ## What are groups?
 
-Groups relate together individual members and provide a scalable way to assign access to and [permissions](https://bitwarden.com/help/user-types-access-control/#permissions/) for specific [collections](https://bitwarden.com/help/about-collections/). When [onboarding new members](https://bitwarden.com/help/managing-users/), add them to a group to have them automatically inherit that group's configured permissions.
+Groups relate together individual members and provide a scalable way to assign access to and [permissions](https://bitwarden.com/help/user-types-access-control/#permissions/) for specific [collections](https://bitwarden.com/help/about-shared-folders/). When [onboarding new members](https://bitwarden.com/help/managing-users/), add them to a group to have them automatically inherit that group's configured permissions.
 
 > [!NOTE] Groups available to teams and enterprise organizations
 > Groups are available to [Teams and Enterprise organizations](https://bitwarden.com/help/about-organizations/#types-of-organizations/).
 
 ### Using groups
 
-Organizations can designate access to [collections](https://bitwarden.com/help/about-collections/) based on member groups, rather than individual members. Group-collection associations provide a deep level of access control and scalability to sharing resources. One common group-collection methodology is to create **Groups by Department** and **Collections by Function**, for example:
+Organizations can designate access to [collections](https://bitwarden.com/help/about-shared-folders/) based on member groups, rather than individual members. Group-collection associations provide a deep level of access control and scalability to sharing resources. One common group-collection methodology is to create **Groups by Department** and **Collections by Function**, for example:
 
 ![Using Collections with Groups](https://bitwarden.com/assets/1WzkMkukq1i1mueOQP81JC/e6ba38466c2612b64b15344040fea1dd/collections-graphic-2.png)
 
@@ -28,7 +28,7 @@ Organization [admins (or higher)](https://bitwarden.com/help/user-types-access-c
 ![Product switcher](https://bitwarden.com/assets/2uxBDdQa6lu0IgIEfcwMPP/e3de3361749b6496155e25edcfdcf08b/2024-12-02_11-19-56.png)
 2. Navigate to **Groups** and select the + **New Group** button:
 
-![New group ](https://bitwarden.com/assets/FefJG4qBRiWkTzsxBKfm6/53093b4dd48e534cdde9f3e249d3c382/2024-12-03_14-22-27.png)
+![Create a group](https://bitwarden.com/assets/FefJG4qBRiWkTzsxBKfm6/cb530424f2ae7a583cb2ccd59771785e/2026-10-05_10-56-34.png)
 3. On the **Group info** tab, give your group a **Name.**
 
 > [!TIP] External ID (Org Entities)
@@ -54,7 +54,7 @@ Once your groups are created and configured, add members to them:
 
 ### Edit collections assignments
 
-If you want to change the [collections](https://bitwarden.com/help/about-collections/) or [permissions](https://bitwarden.com/help/user-types-access-control/#permissions/) assigned to a group:
+If you want to change the [collections](https://bitwarden.com/help/about-shared-folders/) or [permissions](https://bitwarden.com/help/user-types-access-control/#permissions/) assigned to a group:
 
 1. In the Admin console, open the **Groups** view.
 2. For the group you want to edit, use the ⋮ options menu to select **Collections**.

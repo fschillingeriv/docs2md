@@ -9,7 +9,7 @@ This article contains Frequently Asked Questions (FAQs) regarding organizations.
 For more high-level information about organizations, refer to the following articles:
 
 - [About Organizations](https://bitwarden.com/help/about-organizations/)
-- [About Collections](https://bitwarden.com/help/about-collections/)
+- [About Collections](https://bitwarden.com/help/about-shared-folders/)
 - [About Groups](https://bitwarden.com/help/about-groups/)
 
 ## Organizations general

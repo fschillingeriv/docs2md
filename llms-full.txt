@@ -37,14 +37,14 @@ URL: https://bitwarden.com/help/about-groups/
 
 ## What are groups?
 
-Groups relate together individual members and provide a scalable way to assign access to and [permissions](https://bitwarden.com/help/user-types-access-control/#permissions/) for specific [collections](https://bitwarden.com/help/about-collections/). When [onboarding new members](https://bitwarden.com/help/managing-users/), add them to a group to have them automatically inherit that group's configured permissions.
+Groups relate together individual members and provide a scalable way to assign access to and [permissions](https://bitwarden.com/help/user-types-access-control/#permissions/) for specific [collections](https://bitwarden.com/help/about-shared-folders/). When [onboarding new members](https://bitwarden.com/help/managing-users/), add them to a group to have them automatically inherit that group's configured permissions.
 
 > [!NOTE] Groups available to teams and enterprise organizations
 > Groups are available to [Teams and Enterprise organizations](https://bitwarden.com/help/about-organizations/#types-of-organizations/).
 
 ### Using groups
 
-Organizations can designate access to [collections](https://bitwarden.com/help/about-collections/) based on member groups, rather than individual members. Group-collection associations provide a deep level of access control and scalability to sharing resources. One common group-collection methodology is to create **Groups by Department** and **Collections by Function**, for example:
+Organizations can designate access to [collections](https://bitwarden.com/help/about-shared-folders/) based on member groups, rather than individual members. Group-collection associations provide a deep level of access control and scalability to sharing resources. One common group-collection methodology is to create **Groups by Department** and **Collections by Function**, for example:
 
 ![Using Collections with Groups](https://bitwarden.com/assets/1WzkMkukq1i1mueOQP81JC/e6ba38466c2612b64b15344040fea1dd/collections-graphic-2.png)
 
@@ -59,7 +59,7 @@ Organization [admins (or higher)](https://bitwarden.com/help/user-types-access-c
 ![Product switcher](https://bitwarden.com/assets/2uxBDdQa6lu0IgIEfcwMPP/e3de3361749b6496155e25edcfdcf08b/2024-12-02_11-19-56.png)
 2. Navigate to **Groups** and select the + **New Group** button:
 
-![New group ](https://bitwarden.com/assets/FefJG4qBRiWkTzsxBKfm6/53093b4dd48e534cdde9f3e249d3c382/2024-12-03_14-22-27.png)
+![Create a group](https://bitwarden.com/assets/FefJG4qBRiWkTzsxBKfm6/cb530424f2ae7a583cb2ccd59771785e/2026-10-05_10-56-34.png)
 3. On the **Group info** tab, give your group a **Name.**
 
 > [!TIP] External ID (Org Entities)
@@ -85,7 +85,7 @@ Once your groups are created and configured, add members to them:
 
 ### Edit collections assignments
 
-If you want to change the [collections](https://bitwarden.com/help/about-collections/) or [permissions](https://bitwarden.com/help/user-types-access-control/#permissions/) assigned to a group:
+If you want to change the [collections](https://bitwarden.com/help/about-shared-folders/) or [permissions](https://bitwarden.com/help/user-types-access-control/#permissions/) assigned to a group:
 
 1. In the Admin console, open the **Groups** view.
 2. For the group you want to edit, use the ⋮ options menu to select **Collections**.
@@ -178,11 +178,11 @@ URL: https://bitwarden.com/help/about-organizations/
 
 Organizations relate Bitwarden users and vault items together for [secure sharing](https://bitwarden.com/help/sharing/) of logins, notes, cards, and identities. Organizations have a unique view, the Admin Console, where [administrators](https://bitwarden.com/help/user-types-access-control/) can manage the organization's items and members, run reporting, and configure organization settings:
 
-![Free organization Admin Console](https://bitwarden.com/assets/hzBuypc5ISzqC3jUmYbea/edcb03ce3d3071cea4f9afb6c7f8eca9/2024-12-03_13-46-09.png)
+![Admin Console in dropdown](https://bitwarden.com/assets/hzBuypc5ISzqC3jUmYbea/b9cc66b907935cc98349964d1d22105f/Admin_Console.png)
 
-Members of an organization will find shared items in their **Vaults** view alongside personal items, as well as several methods for filtering the item list to only organization items or items in particular [collections](https://bitwarden.com/help/about-collections/):
+Members of an organization will find shared items in their **Vaults** view alongside personal items, as well as several methods for filtering the item list to only organization items or items in particular [collections](https://bitwarden.com/help/about-shared-folders/):
 
-![Organization-enabled vault](https://bitwarden.com/assets/4D2tlh9YKPzDY20SYGVKcG/dff56b66549d29405b1af211860f698e/2024-12-03_14-07-28.png)
+![Access a shared vault](https://bitwarden.com/assets/4D2tlh9YKPzDY20SYGVKcG/f4278fb2fb94bd4dc358b5bacb00c9ce/2026-10-05_11-42-22.png)
 
 ### Types of organizations
 
@@ -190,10 +190,10 @@ Bitwarden offers a variety of organizations to meet your business's or family's 
 
 | **Type** | **Description** |
 |------|------|
-| Free organizations | Free organizations allow two users to securely share in up to two [collections](https://bitwarden.com/help/about-collections/). |
-| Families organizations | Families organizations allow six users to securely share in unlimited [collections](https://bitwarden.com/help/about-collections/). |
-| Teams organizations | Teams organizations allow unlimited users (billed per user per month) to securely share in unlimited [collections](https://bitwarden.com/help/about-collections/) and offer a suite of operational tools such as [event logs](https://bitwarden.com/help/event-logs/). |
-| Enterprise organizations | Enterprise organizations allow unlimited users (billed per user per month) to securely share in unlimited [collections](https://bitwarden.com/help/about-collections/) and add enterprise-only features such as [login with SSO](https://bitwarden.com/help/about-sso/) and [policies](https://bitwarden.com/help/policies/) to Bitwarden's suite of operational tools. |
+| Free organizations | Free organizations allow two users to securely share in up to two [collections](https://bitwarden.com/help/about-shared-folders/). |
+| Families organizations | Families organizations allow six users to securely share in unlimited [collections](https://bitwarden.com/help/about-shared-folders/). |
+| Teams organizations | Teams organizations allow unlimited users (billed per user per month) to securely share in unlimited [collections](https://bitwarden.com/help/about-shared-folders/) and offer a suite of operational tools such as [event logs](https://bitwarden.com/help/event-logs/). |
+| Enterprise organizations | Enterprise organizations allow unlimited users (billed per user per month) to securely share in unlimited [collections](https://bitwarden.com/help/about-shared-folders/) and add enterprise-only features such as [login with SSO](https://bitwarden.com/help/about-sso/) and [policies](https://bitwarden.com/help/policies/) to Bitwarden's suite of operational tools. |
 
 ### Comparing organizations with premium
 
@@ -211,7 +211,7 @@ Organizations are created and managed from the [web app](https://bitwarden.com/h
 
 1. Select the **New organization** button in the Bitwarden web app:
 
-![New organization](https://bitwarden.com/assets/3eSqWiTIuPSFxXdo5AAjT9/248b0fa7bb381add0d71682acd244a63/2024-12-03_13-57-58.png)
+![Add a plan](https://bitwarden.com/assets/3eSqWiTIuPSFxXdo5AAjT9/a56345c66867dc93f60cf4c7bb655534/2026-10-05_11-57-32.png)
 
 Enter an **Organization name** and a **Billing email** we can reach you at. [Learn what the holder of your billing email is allowed to do](https://bitwarden.com/help/update-billing-info/#update-billing-email/).
 2. **Choose your plan**. Bitwarden offers organizations suited to any need. Check out the [feature-by-feature breakdown](https://bitwarden.com/help/password-manager-plans/#compare-business-plans/) to figure out which is best for you.
@@ -228,7 +228,7 @@ Enter an **Organization name** and a **Billing email** we can reach you at. [Lea
 > [!NOTE] Tip
 > New Families, Teams, and Enterprise organization have a 14 day free trial built in! We won't charge you until your trial is over, and you can cancel your subscription at any time from the organization **Settings** tab.
 
-Once you have created your organization, create a [collection](https://bitwarden.com/help/about-collections/), [invite users](https://bitwarden.com/help/managing-users/), and [start sharing](https://bitwarden.com/help/sharing/).
+Once you have created your organization, create a [collection](https://bitwarden.com/help/about-shared-folders/), [invite users](https://bitwarden.com/help/managing-users/), and [start sharing](https://bitwarden.com/help/sharing/).
 
 ## Collections and groups
 
@@ -242,7 +242,7 @@ Collections are a way to associate and share items, similar to a shared folder. 
 - Areas of responsibility (social media, software development)
 - Functions (compliance reporting, customer outreach)
 
-To get started with collections, see [here](https://bitwarden.com/help/about-collections/).
+To get started with collections, see [here](https://bitwarden.com/help/about-shared-folders/).
 
 #### Groups
 
@@ -664,7 +664,7 @@ The following tabs describe encryption processes and key exchanges that occur du
 
 ### Onboarding
 
-When a new user joins an organization, an **Account Recovery Key** ([learn more](https://bitwarden.com/help/account-recovery/)) is created by encrypting their account encryption key with the **Organization Public Key**. Account recovery is required to enable SSO with trusted devices.
+[Account recovery](https://bitwarden.com/help/account-recovery/) is required to enable SSO with trusted devices. When a new user joins a shared vault, an **Account Recovery Key** is created by encrypting their account encryption key with the **Organization Public Key**.
 
 The user is then asked if they want to remember, or trust, the device. When they opt to do so:
 
@@ -1812,7 +1812,7 @@ This article includes the onboarding emails sent to new Bitwarden Enterprise and
 > 
 > Organizing Bitwarden data with collections and groups will help you save time, automate permissions, and make items more discoverable.
 > 
-> - Learn more about collections [here](https://bitwarden.com/help/about-collections/).
+> - Learn more about collections [here](https://bitwarden.com/help/about-shared-folders/).
 > - Learn more about groups [here](https://bitwarden.com/help/about-groups/).
 > 
 > Stay secure,
@@ -1975,7 +1975,7 @@ This article includes the onboarding emails sent to new Bitwarden Enterprise and
 > 
 > Organizing Bitwarden data with collections and groups will help you save time, automate permissions, and make items more discoverable.
 > 
-> - Learn more about collections [here](https://bitwarden.com/help/about-collections/).
+> - Learn more about collections [here](https://bitwarden.com/help/about-shared-folders/).
 > - Learn more about groups [here](https://bitwarden.com/help/about-groups/).
 > 
 > Stay secure,
@@ -2680,7 +2680,7 @@ URL: https://bitwarden.com/help/assign-users-to-collections/
 ---
 # Assign Users to Collections
 
-When you [create a collection](https://bitwarden.com/help/about-collections/), you can assign access to existing [groups](https://bitwarden.com/help/about-groups/) or members. You can, at any time, modify who has access to a collection from the Password Manager web app:
+When you [create a collection](https://bitwarden.com/help/about-shared-folders/), you can assign access to existing [groups](https://bitwarden.com/help/about-groups/) or members. You can, at any time, modify who has access to a collection from the Password Manager web app:
 
 1. In the web app, open the collection and select the [angle-down] button to see your options:
 
@@ -2715,7 +2715,7 @@ Using the steps described previously in this article, owners, admins, and permit
 
 ## Next steps
 
-- [Learn about collections](https://bitwarden.com/help/about-collections/) at a conceptual level.
+- [Learn about collections](https://bitwarden.com/help/about-shared-folders/) at a conceptual level.
 - [Create a collection](https://bitwarden.com/help/create-collections/) that you can add shared items to.
 - [Share items with organization members](https://bitwarden.com/help/sharing/) through your new collection.
 - [Configure the permissions](https://bitwarden.com/help/collection-permissions/) your groups and members have to the collection.
@@ -5179,7 +5179,7 @@ URL: https://bitwarden.com/help/bitwarden-glossary/
 | Autofill | A software feature that automatically enters previously stored information into a form field. Using Bitwarden, you can autofill logins via browser extensions and mobile devices, and autofill cards and identities via browser extensions. [Learn more.](https://bitwarden.com/help/getting-started-browserext/#auto-fill-a-login/) |
 | Bitwarden Send | A feature for securely transmitting sensitive information to anyone, whether they have a Bitwarden account or not. Send allows users to share text or files with end-to-end encryption, expiration dates, password protection, and automatic deletion options. [Learn more.](https://bitwarden.com/products/send/) |
 | Biometric Unlock | An authentication method that uses biological characteristics such as fingerprint, facial recognition, or other biometric data to unlock your Bitwarden vault. Biometric unlock provides convenient access while maintaining security, and is available after initial login with your master password. |
-| Collections | A unit to store one or more vault items together (logins, notes, cards, and identities for secure sharing) by a business within a Bitwarden Organization. [Learn more.](https://bitwarden.com/help/about-collections/) |
+| Collections | A unit to store one or more vault items together (logins, notes, cards, and identities for secure sharing) by a business within a Bitwarden Organization. [Learn more.](https://bitwarden.com/help/about-shared-folders/) |
 | Emergency Access | A premium feature that allows trusted emergency contacts to request access to your vault in urgent situations. After a user-defined waiting period, the emergency contact can either view vault items or take over the account, depending on the level of access granted. |
 | Individual vault / My Items | The Individual vault, labeled as My Items, is the protected area for every user to store unlimited logins, notes, cards, and identities. Users can access their Bitwarden Individual vault on any device and platform. **Within a business context** For users that are part of a Bitwarden Teams or Enterprise plan, an Individual vault is connected to their work email address. Individual vaults are often associated with, but separate from, an Organization vault. Note: the Individual vault / My Items location may be moved to be within the Organization vault with an enterprise policy. **Within a personal context** For users that are part of a Bitwarden personal or families plan, an Individual vault is connected to their personal email address. If part of a families plan or free two-person organization, the Individual vault remains separate from the Organization vault, but both are accessible by the user. Bitwarden recommends associating work email addresses with Teams and Enterprise Organizations, and personal email addresses with families organizations. |
 | Inline Autofill | A feature that displays suggested vault items directly within fields on web pages, such as username and password, allowing users to fill credentials without opening the Bitwarden extension. Inline autofill provides a streamlined experience by showing relevant logins contextually where they're needed. |
@@ -6117,15 +6117,15 @@ URL: https://bitwarden.com/help/bitwarden-security-white-paper/
 
 #### Everyone is more connected than ever
 
-Internet-connected devices and services are more critical than ever in today’s society. As more and more companies provide innovative software-as-a-service products that improve users’ lives at home and at work, the number of credentials and machine secrets grow exponentially. As do the threats to their security.
+Internet-connected devices and services are more critical than ever in today’s society. As more and more companies provide innovative software-as-a-service products that improve users’ lives at home and at work, the number of credentials and machine secrets grows exponentially. As do the threats to their security.
 
 #### Cybersecurity threats are high, but practices are low
 
-Threats to user and customer data continue to rise. It’s almost every week that a breach or ransomware attack makes the news, and those are only the incidents large enough to be published. In 2023, [IBM reported](https://www.ibm.com/reports/data-breach) that the average cost of a US data breach approaches $9.48 Million, taking into account investigation costs, legal fees, opportunity cost, and loss of customer trust.
+Threats to user and customer data continue to rise. It’s almost every week that a breach or ransomware attack makes the news, and those are only the incidents large enough to be published. In 2023, [IBM reported](https://www.ibm.com/reports/data-breach) that the average cost of a US data breach approaches $9.48 million, taking into account investigation costs, legal fees, opportunity cost, and loss of customer trust.
 
 Research from [Verizon](https://www.verizon.com/business/resources/reports/2023-data-breach-investigations-report-dbir.pdf) shows that compromised credentials account for 86% of data breaches. This includes the use of passwords that have been guessed, phished, or leaked in other breaches.
 
-With such threats, one would expect that businesses armed their employees with as much training and tools as possible, but [Bitwarden research](https://bitwarden.com/resources/2023-password-decisions-survey-results/) shows that users aren’t always following best practices, including 90% of respondents saying that they reused passwords.
+With such threats, one would expect that businesses armed their employees with as much training and as many tools as possible, but [Bitwarden research](https://bitwarden.com/resources/2023-password-decisions-survey-results/) shows that users aren’t always following best practices, including 90% of respondents saying that they reused passwords.
 
 Security experts recommend that users have a different, randomly generated password for every account. But how does one manage all those passwords? And how can good password habits be maintained across an organization?
 
@@ -6141,7 +6141,7 @@ Bitwarden Passwordless.dev provides APIs and tools needed for developers to impl
 
 #### Maintaining security and compliance
 
-Bitwarden solutions, software, infrastructure, and security processes have been designed from the ground up with a multi-layered, defense-in-depth approach. The Bitwarden Security and Compliance Program is based on the ISO27001 Information Security Management System (ISMS). Policies have been defined that govern security practices and processes and are continually updated to be consistent with applicable legal, industry, and regulatory requirements for services provided under the Terms of Service Agreement.
+Bitwarden solutions, software, infrastructure, and security processes have been designed from the ground up with a multi-layered, defense-in-depth approach. The Bitwarden Security and Compliance Program is based on, and has achieved certification for, the ISO27001 Information Security Management System (ISMS). Policies have been defined that govern security practices and processes and are continually updated to be consistent with applicable legal, industry, and regulatory requirements for services provided under the Terms of Service Agreement.
 
 Bitwarden complies with industry-standard application security guidelines that include a dedicated security engineering team and include regular reviews of application source code and IT infrastructure to detect, validate, and remediate any security vulnerabilities.
 
@@ -6149,17 +6149,17 @@ This white paper provides an overview of Bitwarden security principles as well a
 
 ## Bitwarden security principles
 
-Protecting user data with Bitwarden products is a partnership between Bitwarden systems and employees, and users themselves. This section will cover, at a high-level, the key security measures Bitwarden utilizes and the tools Bitwarden makes available to users for protecting data stored in Bitwarden.
+Protecting user data with Bitwarden products is a partnership between Bitwarden systems and employees, and users themselves. This section will cover, at a high level, the key security measures Bitwarden utilizes and the tools Bitwarden makes available to users for protecting data stored in Bitwarden.
 
 ### Key security measures
 
 Bitwarden utilizes the following key security measures to protect data stored in Bitwarden:
 
-**End-to-end encryption:** Lock your passwords and private information with end-to-end AES-CBC 256 bit encryption with HMAC authentication, salted hashing, and Key Derivation Functions such as [PBKDF2 SHA-256](https://bitwarden.com/help/what-encryption-is-used/#pbkdf2/) or [Argon2id](https://bitwarden.com/help/what-encryption-is-used/#argon2id/). All cryptographic keys are generated and managed by the client on your devices, and all encryption is done locally. See more details [here](https://bitwarden.com/help/bitwarden-security-white-paper/#hashing-key-derivation-and-encryption/).
+**End-to-end encryption:** Lock your passwords and private information with secure and modern end-to-end encryption. All cryptographic keys are generated and managed by the client on your devices, and all encryption is done locally. See more details [here](https://bitwarden.com/help/bitwarden-security-white-paper/#end-to-end-encryption/).
 
 **Zero knowledge encryption:** Bitwarden team members cannot see your passwords. Your data remains end-to-end encrypted with your individual email and master password. Bitwarden never stores and cannot access your master password or your cryptographic keys.
 
-**Secure password sharing:** Bitwarden enables secure sharing and management of sensitive data with users across an entire organization. A combination of asymmetric and symmetric encryption protects sensitive information as it is shared.
+**Secure password sharing:** Bitwarden enables secure sharing and management of sensitive data with users across an entire organization. Sensitive data is protected by audited secure cryptographic protocols.
 
 **Open source and source available code:**The source code for all Bitwarden software products is hosted on [GitHub](https://github.com/bitwarden/) and we welcome everyone to review, audit, and contribute to the Bitwarden codebase. Bitwarden source code is audited by reputable third-party security auditing firms as well as independent security researchers. Additionally, the [Bitwarden Vulnerability Disclosure Program](https://hackerone.com/bitwarden?type=team&view_policy=true) enlists the help of the hacker community at HackerOne to make Bitwarden more secure.
 
@@ -6175,13 +6175,15 @@ The following tools are provided by Bitwarden, and must be acted on by individua
 
 #### Master passwords
 
-User data protection in Bitwarden begins the moment a user creates an account and a master password. A master password is the token a user uses to access their vault, where sensitive data is stored. Users should create their accounts with a strong master password and Bitwarden includes a password strength meter as a guide to help users do so:
+User data protection in Bitwarden begins the moment a user creates an account and a master password. A master password is the token a user uses to access their vault, where sensitive data is stored. Users should create their accounts with a strong master password, and Bitwarden includes a password strength meter as a guide to help users do so:
 
-![Password strength meter](https://bitwarden.com/assets/6Nopwp0Wbr6FmfQBfzhAGb/e80b52613f70186f491e629cc7906c91/Screenshot_2024-04-01_at_9.41.44_AM.png)
+![Password strength meter](https://bitwarden.com/assets/6Nopwp0Wbr6FmfQBfzhAGb/6a283e756b602969ab9aedfecc0056f6/Password_strength_meter.png)
+*Password strength meter*
 
 Users are warned when they try to sign up with a weak master password, and are also given the option to check known data breaches for the master password using an integration with [Have I Been Pwned (HIBP)](https://haveibeenpwned.com/FAQs):
 
-![Weak or exposed master password](https://bitwarden.com/assets/2fc9uAmERxfK7QEkFzeeO0/0fbe2a9b1d207950a2d30358f904c405/Screenshot_2024-04-01_at_9.50.46_AM.png)
+![Weak or exposed master password](https://bitwarden.com/assets/2fc9uAmERxfK7QEkFzeeO0/3043cf3ec94b0c71396dc074134af413/Weak_or_exposed_master_password.png)
+*Weak or exposed master password*
 
 **It is very important that users never forget their master passwords.** Master passwords are:
 
@@ -6194,9 +6196,9 @@ Because of this, and the fact that your data is fully encrypted and/or hashed be
 > [!NOTE] Master password can be changed
 > Users can change their master password from the Bitwarden web app. [Learn how](https://bitwarden.com/help/master-password/#change-master-password/).
 
-#### Alternative log in methods
+#### Alternative login methods
 
-Bitwarden clients offer the following alternative methods of authentication. Some of these methods may also be used for decryption on log in:
+Bitwarden clients offer the following alternative methods of authentication. Some of these methods may also be used for decryption on login:
 
 - **Log in with device**: Initiate an authentication request from a Bitwarden client and complete authentication by approving the request on a device you're already logged in to. [Learn how it works](https://bitwarden.com/help/log-in-with-device/).
 - **Log in with passkeys**: Use a passkey to log in to a Bitwarden client and, if the passkey is PRF-capable, use it to decrypt your vault data. [Learn how it works](https://bitwarden.com/help/login-with-passkeys/).
@@ -6206,18 +6208,18 @@ Bitwarden clients offer the following alternative methods of authentication. Som
 
 Two-step login (also called "two-factor authentication" or "2FA") is an extra layer of security for online accounts, designed to protect access to Bitwarden even if someone has the master password. When two-step login is active, users are required to complete a secondary step while logging into Bitwarden, like using a [FIDO2 security key](https://bitwarden.com/help/setup-two-step-login-fido/) or an [authenticator app](https://bitwarden.com/help/setup-two-step-login-authenticator/) to confirm the login attempt. As a best practice, **Bitwarden recommends all users activate and use two-step login**.
 
-Bitwarden provides users a [recovery code](https://bitwarden.com/help/two-step-recovery-code/) that they can use to turn off two-step login in the event a secondary device is lost, for example if a YubiKey goes missing. **Users should retrieve and save their recovery code immediately after activating the feature**, as Bitwarden policy prohibits facilitating support requests to deactivate two-step login on a users' behalf. Further, no tools have been built to facilitate internal teams doing so.
+Bitwarden provides users a [recovery code](https://bitwarden.com/help/two-step-recovery-code/) that they can use to turn off two-step login in the event a secondary device is lost, for example if a YubiKey goes missing. **Users should retrieve and save their recovery code immediately after activating the feature**, as Bitwarden policy prohibits facilitating support requests to deactivate two-step login on a user's behalf. Further, no tools have been built to facilitate internal teams doing so.
 
 Learn more about the [available two-step login methods](https://bitwarden.com/help/setup-two-step-login/), using [multiple methods](https://bitwarden.com/help/setup-two-step-login/#using-multiple-methods/), and what to do in the event of a [lost secondary device](https://bitwarden.com/help/lost-two-step-device/).
 
 #### Emergency access
 
-Premium users, including members of paid organizations (Families, Teams, or Enterprise) can [designate trusted emergency contacts](https://bitwarden.com/help/emergency-access/) who may request access to their vault in cases of emergency. Trusted emergency contacts can be assigned either view-only or takeover access to users' accounts.
+Premium users, including members of paid organizations (Families, Teams, or Enterprise), can [designate trusted emergency contacts](https://bitwarden.com/help/emergency-access/) who may request access to their vault in cases of emergency. Trusted emergency contacts can be assigned either view-only or takeover access to users' accounts.
 
 Emergency access uses asymmetric encryption to allow users to give a trusted emergency contact permission to access vault data in a zero knowledge environment:
 
 > [!NOTE] WP: See encryption section
-> The following information references encryption key names and processes that are discussed in [hashing, key derivation, and encryption](https://bitwarden.com/help/bitwarden-security-white-paper/#hashing-key-derivation-and-encryption/). Consider reading those details first.
+> The following information references encryption key names and processes that are discussed in [hashing, key derivation, and encryption](https://bitwarden.com/help/bitwarden-security-white-paper/#user-account-architecture/). Consider reading those details first.
 
 1. A Bitwarden user (the grantor) invites another Bitwarden user to become a trusted emergency contact (the grantee). The invitation (valid for only five days) specifies a user access level and includes a request for the grantee's **RSA Public Key**.
 2. Grantee is notified of the invitation via email and accepts the invitation to become a trusted emergency contact.
@@ -6234,7 +6236,7 @@ Emergency access uses asymmetric encryption to allow users to give a trusted eme
 [Account recovery](https://bitwarden.com/help/account-recovery/) allows designated administrators of Enterprise organizations to recover member accounts and restore access in the event that an employee forgets their master password. Businesses may also wish to use account recovery to reclaim ownership of a member's account when an employment relationship is ended.
 
 > [!NOTE] WP: See encryption section
-> The following information references encryption key names and processes that are discussed in [hashing, key derivation, and encryption](https://bitwarden.com/help/bitwarden-security-white-paper/#hashing-key-derivation-and-encryption/). Consider reading those details first.
+> The following information references encryption key names and processes that are discussed in [hashing, key derivation, and encryption](https://bitwarden.com/help/bitwarden-security-white-paper/#user-account-architecture/). Consider reading those details first.
 
 When an organization member enrolls in account recovery, that user's account encryption key (a.k.a. **User Symmetric Key**) is encrypted with the organization's RSA Public Key. The result is stored as the **Account Recovery Key**.
 
@@ -6242,72 +6244,151 @@ When a recovery action is taken:
 
 1. The organization**RSA Private Key** is decrypted with the **Organization Symmetric Key**.
 2. The user's **Account Recovery Key** is decrypted with the decrypted **RSA Private Key**, resulting in the **User Symmetric Key** (referred to as "account encryption key" in-product).
-3. The **User Symmetric Key** is encrypted for the new **Master Password**. Similar to a standard password change; The server-stored encrypted account encryption key, and server authentication hash are replaced.
+3. The **User Symmetric Key** is encrypted for the new **Master Password**. Similar to a standard password change, The server-stored encrypted account encryption key, and server authentication hash are replaced.
 
-## Hashing, key derivation, and encryption
+## End-to-end encryption
 
-This section will cover the cryptographic processes that are implemented when a user creates a Bitwarden account and subsequently logs in to access their data:
+### Cryptographic building blocks
 
-### Account creation
+Bitwarden security architecture utilizes established cryptographic primitives that work together to provide end-to-end encryption.
 
-When an account is created, Bitwarden uses Password-Based Key Derivation Function 2 (PBKDF2) with 600,000 iteration rounds to stretch the user's master password with a salt of the user's email address.
+#### Authenticated encryption
 
-> [!NOTE] PBKDF by default, but Argon available
-> Though user accounts are initiated with PBKDF2, users may elect to change their key derivation function to [Argon2id](https://bitwarden.com/help/what-encryption-is-used/#argon2id/) after the account has been created. Learn how to [change the KDF algorithm](https://bitwarden.com/help/kdf-algorithms/#changing-kdf-algorithm/).
+For a given piece of data, Bitwarden uses one of two methods of authenticated, symmetric encryption:
 
-The resulting salted value is the 256-bit **Master Key**. The **Master Key** is then again stretched to 512-bits using HMAC-based Extract-and-Expand Key Derivation Function (HKDF), resulting in the **Stretched Master Key**. The **Master Key** and **Stretched Master Key** are never stored on or transmitted to Bitwarden servers:
+- **AES-256-CBC with HMAC**: AES in cipher block chaining (CBC) mode with HMAC (hash-based message authentication code) authentication.
+- **XAES-GCM**: A modern symmetric encryption algorithm.
+
+AES is a cryptographic standard used by the U.S. government and other government agencies around the world for protecting top-secret data. Both encryption schemes are recognized by security researchers for their effectiveness in stopping cyber attacks. 
+
+AES-256-CBC with HMAC keys consist of two sub keys: a 256-bit AES encryption key and a 256-bit HMAC authentication key. XAES-GCM keys are 256-bit, used for both encryption and authentication, and are defined by the specification for XAES-GCM.
+
+> [!NOTE] Digital signatures are signed and verified using ML-DSA
+> The encryption scheme applied to your user’s vault data depends on the account’s encryption version. Organization data is currently protected with AES-256-CBC-HMAC.
+
+#### Digital signatures
+
+Digital signatures are signed and verified using ML-DSA, providing cryptographic verification of data. ML-DSA is a FIPS approved, post-quantum secure digital signature scheme.
+
+#### Public-key encryption
+
+Public-key encryption is performed using RSA in Optimal Asymmetric Encryption Padding (OAEP) mode, enabling secure data sharing between users. Bitwarden is researching post-quantum hybrid encryption schemes and will adopt these technologies as they mature.
+
+#### Cryptographic randomness
+
+On all platforms, Bitwarden uses the operating system's cryptographic APIs for generating random numbers. Bitwarden does not implement a separate cryptographically secure random number generator (CSPRNG). All passwords, cryptographic keys, and nonce/IV values for encryption are sourced from the operating system's cryptographic APIs.
+
+### Account encryption versions
+
+There are currently two versions for the encryption of a user's account. These variations define how a user's data is protected.
+
+- **Version 1** (accounts created before November 2026) uses AES-256-CBC with HMAC for vault data and keys, plus an RSA key pair for public-key encryption.
+- **Version 2** (accounts created during or after November 2026) uses XAES-GCM for vault data, an RSA key pair for public-key encryption, and an ML-DSA-44 key pair for digital signatures.
+
+> [!NOTE] Automated encryption type migration
+> Automated migration from **version 1** to **version 2** is not available yet at this time. Bitwarden plans to implement automatic migration in the future.
+
+### User account architecture
+
+A user account can be unlocked through several methods, such as a master password, passkey unlock, log in with device, emergency access, and account recovery (master password reset by an administrator). Each of these methods results in the decrypted **User symmetric key** (account encryption key) becoming available to the client. 
+
+This key is the central secret that provides access to encrypted data within the account, including vault data and the account’s **RSA key pair**. The **RSA key pair** is an asymmetric key pair created when the user registers an account. This Generated RSA key pair is used to share data between users, such as when the user creates an organization, or uses emergency access.
+
+![User account architecture diagram](https://bitwarden.com/assets/5b6NzJ0N7235qoKMCn20Sc/362aa101d098c20354a9a0992d9d08f4/user_account_key_hierarchy_brand.png)
+*User account architecture diagram*
+
+> [!NOTE] RSA private key
+> A **RSA key pair** is generated for every user upon account creation, regardless of whether they are an organization member or not, so this key will already exist prior to organization creation. The **RSA private key**, the use for which is described below, is stored encrypted with the user's **User Symmetric Key**, so users must be fully logged in to gain access to it.
+
+### When you create an organization
+
+When you create an organization, a Cryptographically Secure Pseudorandom Number Generator (CSPRNG) is used to generate the **Organization Symmetric Key**. This key is what's used to encrypt vault data owned by the organization; therefore, sharing data with organization members requires securely providing access to the **Organization Symmetric Key**. The unprotected **Organization Symmetric Key** is never stored on Bitwarden servers.
+
+As soon as the **Organization Symmetric Key** is created, RSA-OAEP is used to encrypt it with the organization creator's **RSA public key**.
+
+> [!NOTE] RSA private key
+> A **RSA key pair** is generated for every user upon account creation, regardless of whether they are an organization member or not, so this key will already exist prior to organization creation. The **RSA private key**, the use for which is described below, is stored encrypted with the user's **User Symmetric Key**, so users must be fully logged in to gain access to it.
+
+The resultant value of this operation is referred to as the **Protected Organization Symmetric Key** and is sent to Bitwarden servers.
+
+When the organization creator, or any organization member, logs in to their account, the client application uses the decrypted **RSA Private Key** to decrypt the **Protected Organization Symmetric Key**, resulting in the **Organization Symmetric Key**. Using this, organization-owned vault data is decrypted locally.
+
+### When users join an organization
+
+The process for subsequent users joining an organization is quite similar; however, some differences are worth noting.
+
+First, an established member of the organization, specifically someone with permission to onboard other users, confirms the user to the organization. This established member, by virtue of having already logged in to their account and gone through the organization data decryption process described in the previous section, has access to the decrypted **Organization Symmetric Key**.
+
+So, when the new user is confirmed, the established member's client reaches out to Bitwarden servers, retrieves the new user's **RSA Public Key**, which is stored on Bitwarden servers at the time of account creation, and encrypts the decrypted **Organization Symmetric Key** with it. This results in a new **Protected Organization Symmetric Key** that is sent to Bitwarden servers and stored for the new member.
+
+> [!NOTE] Protected org symmetric
+> Each **Protected Organization Symmetric Key** is unique to its user, but each will decrypt to the same required **Organization Symmetric Key** when decrypted with its specific user's **RSA Private Key**.
+
+When the new user logs in to their account, the client application uses the decrypted **RSA Private Key** to decrypt the new **Protected Organization Symmetric Key**, resulting in the raw **Organization Symmetric Key**. Using this, organization-owned vault data is decrypted locally.
+
+### Account creation and key derivation
+
+#### Password-based key derivation (PBKDF)
+
+Vault data is protected from brute-force attacks through a key derivation function (KDF) that secures both authentication and decryption with your master password. 
+
+- **Encryption version 1 accounts** use PBKDF2 with 600,000 iterations.
+- **Encryption version 2 accounts** use Argon2id with 6 iterations and 32 MiB of memory, which provides stronger protection through it's memory hard design.
+
+Both configurations exceed OWASP recommendations and are updated as standards evolve. 
+
+#### Account creation flow
+
+When an account is created with a master password, the **master password hash** and **protected symmetric key** are created as described in [user account architecture](https://bitwarden.com/help/bitwarden-security-whitepaper/#user-account-architecture/).
+
+**Version 1 accounts (before 2026)**
+
+- Default KDF: PBKDF2 with 600,000 iteration rounds.
+- Generated keys: user symmetric key and RSA public encryption key pair.
+- The user symmetric key protects the RSA key pair.
+
+**Version 2 accounts (created after 2026)**
+
+- Default KDF: Argon2id with 6 iteration rounds and 32 MiB of memory.
+- Generated keys: a user symmetric key, an RSA public encryption key pair, and a module-lattice-based digital signature algorithm (ML-DSA-44) digital signature key pair.
+- The user symmetric key protects both key pairs.
+
+The server stores the authentication data, unlock data, encrypted data, and encrypted key pairs.
+
+![Account creation flow](https://bitwarden.com/assets/7F3CZGWb8yc0TcmtDz0JSO/53081e8bcb2b8a1948894160f8fce814/account_creation_flow_v1_vs_v2_brand.png)
+*Account creation flow*
+
+#### Master password authentication
+
+Users are required to enter an email address and, typically, a master password in order to log in to a Bitwarden account. When they do so, Bitwarden uses Password-Based Key Derivation Function 2 (PBKDF2) with a default of 600,000 iteration rounds to stretch the master password with a salt of the account email address. The resulting salted value is the 256-bit **Master Key**. A **Master Password Hash**, generated using **PBKDF2-SHA256** with a payload of the **Master Key** and a salt of the master password, is sent to the server for authentication by comparing the hash to the value stored server-side.
 
 ![Password-based key derivation](https://bitwarden.com/assets/6nm36M2VAPwxdwlD8HoR2N/0b39079292cb7c80ac5147ffa5ab36eb/whitepaper-1.png)
 
-Next, a 512-bit **Generated Symmetric Key** and 128-bit **Initialization Vector** are created using a Cryptographically Secure Pseudorandom Number Generator (CSPRNG). The **Generated Symmetric Key** is encrypted with AES-256 bit encryption using the **Stretched Master Key** and **Initialization Vector**. The result is called the **Protected Symmetric Key**, and is the main key associated with the user. The **Protected Symmetric Key** is sent to the Bitwarden server upon account creation and sent back to Bitwarden client applications upon syncing.
-
-An asymmetric key pair is also created when the user registers their account. This **Generated RSA Key Pair** is used [when the user creates an organization](https://bitwarden.com/help/bitwarden-security-white-paper/#when-you-create-an-organization/) and in processes like [emergency access](https://bitwarden.com/help/emergency-access/) that can be used to share data between users.
-
-Finally, a **Master Password Hash** is generated using PBKDF-SHA256 with a payload of the **Master Key** and with a salt of the master password. The **Master Password Hash** is sent to the Bitwarden server upon account creation and login, and used to authenticate the user account. Once reaching the server, the **Master Password Hash** is hashed again using PBKDF2-SHA256 with a random salt and 600,000 iterations:
-
-![Bitwarden password hashing, key derivation, and encryption ](https://bitwarden.com/assets/1rLMJoZFka4Per5lIyuMv9/33bc3f62358591bfe4cb86d3c3375535/whitepaper-acctcreate.png)
-
-### Authentication and decryption
-
-Users are required to enter an email address and, typically, a master password in order to [log in](https://vault.bitwarden.com/#/) to a Bitwarden account. 
-
-When they do so, Bitwarden uses Password-Based Key Derivation Function 2 (PBKDF2) with a default of 600,000 iteration rounds to stretch the master password with a salt of the account email address. The resulting salted value is the 256-bit **Master Key**. A **Master Password Hash**, generated using PBKDF-SHA256 with a payload of the **Master Key** and with a salt of the master password, is sent to the server for authentication by comparing the hash to that which is stored server-side.
-
 > [!NOTE] PBKDF by default, but Argon available
 > Though user accounts are initiated with PBKDF2, users may elect to change their key derivation function to [Argon2id](https://bitwarden.com/help/what-encryption-is-used/#argon2id/) after the account has been created. Learn how to [change the KDF algorithm](https://bitwarden.com/help/kdf-algorithms/#changing-kdf-algorithm/).
 
-Concurrently, the **Master Key** is stretched to 512-bits in length using HMAC-based Extract-and-Expand Key Derivation Function (HKDF), resulting in the **Stretched Master Key**. The **Protected Symmetric Key**, which is stored server-side and retrieved by the client, is decrypted using this **Stretched Master Key**. The resultant **Symmetric Key** is used by the client to decrypt vault data. This decryption is done entirely on the Bitwarden client. Master passwords and **Stretched Master Keys** are never stored on or transmitted to Bitwarden servers:
+#### Account creation using a password
 
-![An overview of user login ](https://bitwarden.com/assets/lrLsAOcvBsN1vaYAaZQKt/a73a6f46d55cf705423aa7a6a12b7f8a/whitepaper-login.png)
+When an account is created with a master password, the **master password hash** and **protected symmetric key** are created as described in the sections above. 
 
-Bitwarden does not keep the master password itself stored locally or in-memory on the Bitwarden client. Your account encryption key (**User** **Symmetric Key**) is kept in memory while the app is unlocked in order to decrypt vault data. 
+![Bitwarden password hashing, key derivation, and encryption ](https://bitwarden.com/assets/1rLMJoZFka4Per5lIyuMv9/33bc3f62358591bfe4cb86d3c3375535/whitepaper-acctcreate.png)
 
-When the Bitwarden client is locked, your encryption keys and vault data are purged as aggressively as possible from memory. After a certain period of inactivity on the lock screen, we reload application processes or perform other cleanup operations to ensure that any leftover managed memory is also purged or expect underlying systems to purge that memory when it is outside our control. We do our best to ensure that any data that may be in memory for the application to function is only held in memory for as long as you need it and that memory is cleaned up appropriately whenever the application is locked. We regularly review the Bitwarden application’s memory state and adjust processes wherever possible to clear sensitive contents while locked.
+For version 1 (accounts before November 2026) user encryption, the default KDF is PBKDF2 with 600,000 iteration rounds. Account creation generates a **user symmetric key** and an RSA key pair. The user symmetric key protects the RSA key pair.
 
-### Rotating the account encryption key
+For version 2 accounts (created during or after November 2026), the default KDF is Argon2id with 6 iteration rounds and 32 MiB of memory. Account creation generates a **user symmetric key**, an RSA key pair, and a digital signature key pair. The user symmetric key protects both key pairs. 
 
-During a password change operation, users have the option to rotate (i.e. change) their **User Symmetric Key** (referred to as "account encryption key" in-product). Rotating this key is a good idea if users believe that their previous master password was compromised or that the data they've stored in Bitwarden was stolen from one of their devices.
+Authentication data, unlock data, and encrypted key pairs are uploaded to and stored on the server.
 
-> [!NOTE] WP: Rotating encryption key
-> Rotating the account’s encryption key is a sensitive operation, which is why it is not a default option when changing a master password. A key rotation involves generating a new, random encryption key for the account and **re-encrypting all vault data** using this new key. See additional details in [this article](https://bitwarden.com/help/account-encryption-key/).
+#### Master password decryption
+
+To decrypt your vault, Bitwarden derives a 256-bit master key from your master password using your account’s KDF settings and per-user salt. This master key is stretched with HKDF to create an AES-256-CBC with HMAC key, which decrypts your account’s symmetric key.
+
+![Master password decryption diagram](https://bitwarden.com/assets/3N0h9pjVuayF7zmV0vYKqi/ad2265d5bfdda07a39ee2ecd8daa06e7/Master_password_decryption_diagram)
+*Master password decryption diagram*
 
 ### Variations
 
 This section will cover variations to encryption processes when users are using Log in with device, Log in with passkeys, or SSO with trusted devices.
-
-#### Log in with device
-
-When logging in with a device is initiated:
-
-1. The initiating client sends a request which includes the account email address, a unique **Auth-request Public Key**ª, and an access code, to an Authentication Request table in the Bitwarden database. Registered devices, meaning clients that are logged in and have a [device-specific GUID](https://bitwarden.com/help/administrative-data/) stored in the Bitwarden database, are provided the request.
-2. When the request is approved, the approving client encrypts the account's **User Encryption key** using the **Auth-request public key** enclosed in the request.
-3. The approving client then sends the **User Encryption key** to the Authentication Request record and marks the request fulfilled.
-4. The initiating client requests the encrypted **User Encryption key**.
-5. The initiating client then **locally**decrypts the **User Encryption key** using the **Auth-request private key.**
-6. The initiating client then uses the access code to authenticate the user with the Bitwarden Identity service.
-7. The initiating client can then retrieve the user's vault data and use the **User Encryption key** to decrypt it.
-
-ª - **Auth-request Public and Private Keys** are uniquely generated for each passwordless login request and only exist for as long as the request does. Requests expire and are purged periodically if they aren't approved or denied.
 
 #### Log in with passkeys
 
@@ -6315,7 +6396,7 @@ The following describes the mechanics of logging in with passkeys when users' pa
 
 When a passkey is registered for log in to Bitwarden:
 
-1. A **Passkey Public and Private Key Pair** is generated by the authenticator via the WebAuthn API. This key pair, by definition, is what constitutes your passkey. Attestation options, such as what encryption algorithm to use, and provided by Bitwarden to the authenticator.
+1. A **Passkey Public and Private Key Pair** is generated by the authenticator via the WebAuthn API. This key pair, by definition, is what constitutes your passkey. Attestation options, such as what encryption algorithm to use, are provided by Bitwarden to the authenticator.
 2. A **PRF Symmetric Key** is generated by the authenticator via the WebAuthn API's PRF extension. This key is derived from an **internal secret** unique to your passkey and a **salt** provided by Bitwarden.
 3. A **PRF Public and Private Key Pair** is generated by the Bitwarden client. The PRF public key encrypts your **User Symmetric Key** (referred to as "account encryption key" in-product), which your client will have access to by virtue of being logged in and unlocked, and the resulting **PRF-Encrypted User Symmetric Key** is sent to the server.
 4. The **PRF Private Key** is encrypted with the **PRF Symmetric Key** (see Step 2) and the resulting **PRF-Encrypted Private Key** is sent to the server.
@@ -6323,7 +6404,7 @@ When a passkey is registered for log in to Bitwarden:
 
  - The passkey name
  - The Passkey Public Key
- - The PRF Public Key
+ - The User Symmetric Key-Encrypted PRF Public Key
  - The PRF-Encrypted User Symmetric Key
  - The PRF-Encrypted Private Key
 
@@ -6337,13 +6418,27 @@ When a passkey is used to log in and, specifically, to decrypt your vault data:
 4. The **PRF Symmetric Key** is used to decrypt your **PRF-Encrypted Private Key**, resulting in your **PRF Private Key**.
 5. The **PRF Private Key** is used to decrypt your **PRF-Encrypted User Symmetric Key**, resulting in your **User Symmetric Key**. This is used to decrypt your vault data.
 
+#### Log in with device
+
+Log in with device is a mechanism that allows an authenticated and unlocked device to authorize a login on another device, and provide that device with the decryption keys needed to access the user's account. When logging in with a device is initiated:
+
+1. The initiating client sends a request which includes the account email address, a unique **Auth-request Public Key**ª, and an access code, to an Authentication Request table in the Bitwarden database. Registered devices, meaning clients that are logged in and have a [device-specific GUID](https://bitwarden.com/help/administrative-data/) stored in the Bitwarden database, are provided the request.
+2. When the request is approved, the approving client encrypts the account's **User Encryption key** using the **Auth-request public key** enclosed in the request.
+3. The approving client then sends the encrypted **User Encryption key** to the Authentication Request record and marks the request fulfilled.
+4. The initiating client requests the encrypted **User Encryption key**.
+5. The initiating client then **locally**decrypts the **User Encryption key** using the **Auth-request private key.**
+6. The initiating client then uses the access code to authenticate the user with the Bitwarden Identity service.
+7. The initiating client can then retrieve the user's vault data and use the **User Encryption key** to decrypt it.
+
+ª - **Auth-request Public and Private Keys** are uniquely generated for each passwordless login request and only exist for as long as the request does. Requests expire and are purged periodically if they aren't approved or denied.
+
 #### SSO with trusted devices
 
 The following sections describe encryption processes and key exchanges that occur during different trusted devices procedures:
 
 ### Onboarding
 
-When a new user joins an organization, an **Account Recovery Key** ([learn more](https://bitwarden.com/help/account-recovery/)) is created by encrypting their account encryption key with the **Organization Public Key**. Account recovery is required to enable SSO with trusted devices.
+[Account recovery](https://bitwarden.com/help/account-recovery/) is required to enable SSO with trusted devices. When a new user joins a shared vault, an **Account Recovery Key** is created by encrypting their account encryption key with the **Organization Public Key**.
 
 The user is then asked if they want to remember, or trust, the device. When they opt to do so:
 
@@ -6418,66 +6513,70 @@ When a user rotates their [account encryption key](https://bitwarden.com/help/ac
 3. The **Device Public Key**is encrypted with the user's new account encryption key and the resultant value is sent to the server as the new **User Key-Encrypted Public Key**.
 4. The Public Key-Encrypted User Key is then re-shared with each trusted device.
 
-## Sharing data between users
+### Vault item encryption
 
-Collaboration is one of the leading benefits of using a password manager. In order to enable sharing, you need to first create an [organization](https://bitwarden.com/help/about-organizations/). A Bitwarden organization is an entity that relates users together that want to share items. An organization could be a family, team, company, or any other type of group that desires to share data.
+Each vault item is encrypted by a unique **symmetric key**. For items in organization vaults, this key is protected by the organization's **symmetric key**. For items in user vaults, the key is protected by the user's account symmetric key. Attachments add another layer: the **symmetric key** protects a per-attachment **attachment key**, which encrypts the attachment data. 
+
+This hierarchical encryption structure ensures that:
+
+- Each item can be decrypted independently of other items.
+- Compromising one item’s key doesn’t expose other items.
+- Items can be shared securely by re-encrypting the **per-vault item key** with the **organization symmetric key**, without re-encrypting the item data itself.
+
+### Sharing data between users
+
+Collaboration is one of the leading benefits of using a password manager. In order to enable sharing, you need to first create an [organization](https://bitwarden.com/help/about-organizations/). A Bitwarden organization is an entity that relates users together who want to share items. An organization could be a family, team, company, or any other type of group that desires to share data.
 
 This section will cover the cryptographic processes that are implemented to ensure a secure, end-to-end, zero knowledge encryption method for sharing data as well as the additional security measures implemented to ensure control of your data:
 
 ![Organization key protection and exchange](https://bitwarden.com/assets/1f8B41wwuVVuaJP8NjI8jy/c059ab0fa4a645eb14973571c7669128/whitepaper-orgcloseup.png)
 
-### When you create an organization
+### Memory clearing
 
-When you create an organization, a Cryptographically Secure Pseudorandom Number Generator (CSPRNG) is used to generate the **Organization Symmetric Key**. This key is what's used to encrypt vault data owned by the organization, therefore sharing data with organization members requires securely providing access to the **Organization Symmetric Key**. The unprotected **Organization Symmetric Key** is never stored on Bitwarden servers.
+Bitwarden does not keep the master password itself stored locally or in-memory on the Bitwarden client. Your account encryption key (**User Symmetric Key**) is kept in memory while the app is unlocked in order to decrypt vault data.
 
-As soon as the **Organization Symmetric Key** is created, RSA-OAEP is used to encrypt it with the organization creator's **RSA Public Key**.
+When the Bitwarden client is locked, your encryption keys and vault data are purged as aggressively as possible from memory. After a certain period of inactivity on the lock screen, we reload application processes or perform other cleanup operations to ensure that any leftover managed memory is also purged or expect underlying systems to purge that memory when it is outside our control. We do our best to ensure that any data that may be in memory for the application to function is only held in memory for as long as you need it and that memory is cleaned up appropriately whenever the application is locked. We regularly review the Bitwarden application’s memory state and adjust processes wherever possible to clear sensitive contents while locked.
 
-> [!NOTE] RSA Private Key
-> A **RSA Key Pair** is generated for every user upon account creation, regardless of whether they are an organization member or not, so this key will already exist prior to organization creation. The **RSA Private Key**, the use for which is described below, is stored encrypted with the user's **User Symmetric Key**, so users must be fully logged in to gain access to it.
+![An overview of user login ](https://bitwarden.com/assets/lrLsAOcvBsN1vaYAaZQKt/a73a6f46d55cf705423aa7a6a12b7f8a/whitepaper-login.png)
 
-The resultant value of this operation is referred to as the **Protected Organization Symmetric Key** and is sent to Bitwarden servers.
+### Key lifespan
 
-When the organization creator, or any organization member, logs in to their account, the client application uses the decrypted **RSA Private Key** to decrypt the **Protected Organization Symmetric Key**, resulting in the **Organization Symmetric Key**. Using this, organization-owned vault data is decrypted locally.
+Key lifetimes and rotation vary by key type:
 
-### When users join an organization
+- **Per-item vault keys** persist for the lifetime of the vault item.
+- **Organization symmetric keys** and organization **RSA** key pairs persist as long as the organization exists. These keys **cannot**be rotated.
+- **User RSA key pairs** and ML-DSA-44 signature key pairs persist for as long as the user account exists and cannot be rotated.
+- The**User symmetric key** (account encryption key) can be rotated from the account settings.
 
-The process for subsequent users joining an organization is quite similar, however some differences are worth noting.
+Bitwarden is investigating options to shorten the lifetime of some of these keys.
 
-First, an established member of the organization, specifically someone with permission to onboard other users, confirms the user to the organization. This established member, by virtue of having already logged in to their account and gone through the organization data decryption process described in the previous section, has access to the decrypted **Organization Symmetric Key**.
+### Rotating an account encryption key
 
-So, when the new user is confirmed, the established member's client reaches out to Bitwarden servers, retrieves the new user's **RSA Public Key**, which is stored on Bitwarden servers at the time of account creation, and encrypts the decrypted **Organization Symmetric Key** with it. This results in a new **Protected Organization Symmetric Key** that is sent to Bitwarden servers and stored for the new member.
+Rotating the account encryption key will replace the account **symmetric key**. This process will re-encrypt all data directly encrypted by this key, including vault data and key pairs. All methods to retrieve the account symmetric key such as master password, passkeys, and log in with device will be updated. During a password change operation, users have the option to rotate their user Symmetric Key. Rotating this key is a good idea if users believe that their previous master password was compromised or that the data they've stored in Bitwarden was stolen from one of their devices.
 
-> [!NOTE] Protected org symmetric
-> Each **Protected Organization Symmetric Key** is unique to its user, but each will decrypt to the same required **Organization Symmetric Key** when decrypted with its specific user's **RSA Private Key**.
-
-When the new user logs in to their account, the client application uses the decrypted **RSA Private Key** to decrypt the new **Protected Organization Symmetric Key**, resulting in the raw **Organization Symmetric Key**. Using this, organization-owned vault data is decrypted locally.
+> [!NOTE] WP: Rotating encryption key
+> Rotating the account’s encryption key is a sensitive operation, which is why it is not a default option when changing a master password. A key rotation involves generating a new, random encryption key for the account and **re-encrypting all vault data** using this new key. See additional details in [this article](https://bitwarden.com/help/account-encryption-key/).
 
 ### Additional security measures
 
 #### Access controls, permissions, and roles
 
-Bitwarden organizations use collections, projects, and groups to logically group together vault data and users:
+Bitwarden organizations use shared folders, projects, and groups to logically group together vault data and users:
 
-- **Collections & projects**: Logically organize your vault data into discrete units to help ensure members are getting access to all and only the resources they need.
+- **Shared folders & projects**: Logically organize your vault data into discrete units to help ensure members are getting access to all and only the resources they need.
 - **Groups**: Logically organize your members into discrete units to help ensure that everyone is getting access to everything and only what they need.
 - **Member roles**: Assign roles to members to provide them access to the appropriate level of tools within the context of your organization.
 - **Permissions**: Designate what actions your members are allowed to take on the vault data they've been granted access to.
 
 #### Event logs
 
-Event logs contain time-stamped, detailed information about what actions or changes have occurred within an organization. These logs are helpful with researching changes in credentials or configuration and are very useful for audit trail investigation and troubleshooting purposes. Event logs are available for Teams and Enterprise organizations for both Password Manager and Secrets Manager. Learn more about [event logs](https://bitwarden.com/help/event-logs/).
+Event logs contain time-stamped, detailed information about what actions or changes have occurred within an organization. These logs are helpful for researching changes in credentials or configuration and are very useful for audit trail investigation and troubleshooting purposes. Event logs are available for Teams and Enterprise organizations for both Password Manager and Secrets Manager. Learn more about [event logs](https://bitwarden.com/help/event-logs/).
 
 Teams and Enterprise organizations may also use the [Bitwarden public API](https://bitwarden.com/help/public-api/) to gather more data for their event logs. 
 
 #### SIEM integrations
 
-Several Security Information and Event Management (SIEM) integrations are available for Bitwarden:
-
-- [Splunk](https://bitwarden.com/help/splunk-siem/)
-- [Panther](https://bitwarden.com/help/panther-siem/)
-- [Elastic](https://bitwarden.com/help/elastic-siem/)
-
-For other SIEM systems, a combination of data from the API and CLI may be used to gather data. This process is outlined [here](https://bitwarden.com/help/event-logs/#siem-and-external-systems-integrations/).
+Several Security Information and Event Management (SIEM) integrations are available for Bitwarden. For other SIEM systems, a combination of data from the API and CLI may be used to gather data. This process is outlined [here](https://bitwarden.com/help/event-logs/#siem-and-external-systems-integrations/).
 
 ## Data protection
 
@@ -6488,16 +6587,16 @@ This section will cover the measures taken to ensure that data remains secure:
 
 ### How vault data is encrypted
 
-All vault data (logins, passkeys, cards, identities, notes, and secrets) are protected with end-to-end-encryption. Data that you choose to store in Bitwarden is first stored as an object called a Cipher. Ciphers are encrypted locally when a vault item is created, edited, or imported, using a unique, random, 64-byte **Cipher Key**. Each **Cipher Key** is encrypted with either the **User Symmetric Key** or the **Organization Symmetric Key**, depending on whether the item is individually- or organizationally-owned, before being sent to Bitwarden servers. These encryption operations are performed entirely on the Bitwarden client application.
+All vault data (logins, passkeys, cards, identities, notes, and secrets) is protected with end-to-end-encryption. Data that you choose to store in Bitwarden is first stored as an object called a Cipher. Ciphers are encrypted locally when a vault item is created, edited, or imported, using a unique, random, 64-byte **per-vault item key**. Each **per-vault item key** is encrypted with either the **User Symmetric Key** or the **Organization Symmetric Key**, depending on whether the item is individually or organizationally owned, before being sent to Bitwarden servers. These encryption operations are performed entirely on the Bitwarden client application.
 
-When a user logs in to Bitwarden, the client gains access to their **User Symmetric Key** by decrypting their **Protected Symmetric Key** using the **Stretched Master Key**. If they're a member of an organization, the client gains access to the **Organization Symmetric Key** through their **RSA Private Key**. With one of these keys, **Cipher Keys** are locally decrypted and the resultant value is used to decrypt individual or organization vault data.
+When a user logs in to Bitwarden, the client gains access to their **User Symmetric Key** by decrypting their **Protected Symmetric Key** using the **Stretched Master Key**. If they're a member of an organization, the client gains access to the **Organization Symmetric Key** through their **RSA Private Key**. With one of these keys, **per-vault item keys** are locally decrypted and the resultant value is used to decrypt individual or organization vault data.
 
-When a user rotates their account encryption Key, here referred to as their **User Symmetric Key**, each existing **Cipher Key** is re-encrypted with the new **User Symmetric Key**.
+When a user rotates their account encryption key, here referred to as their **User Symmetric Key**, each existing per-vault item key is re-encrypted with the new **User Symmetric Key**.
 
 > [!NOTE] Cipher Keys for Attachments
 > In the case of attachments, the **Cipher Key** is used to encrypt the attachment's metadata, specifically the file name and size. The **Cipher Key** is also used to encrypt the **Attachment Key**, which in turn is used to encrypt the attachment data itself.
 
-Passkeys, stored in the vault are generated using the ES256 algorithm.
+Passkeys stored in the vault are generated using the ES256 algorithm.
 
 ### Vault health reports
 
@@ -6505,9 +6604,9 @@ Vault health reports can be used to evaluate the security of the data stored in 
 
 ### Data protection in transit
 
-Bitwarden uses TLS/SSL to secure communications between Bitwarden clients and user devices to the Bitwarden cloud. Bitwarden’s TLS implementation uses X.509 certificates for server authentication and key exchange and a strong cipher suite for bulk encryption. Bitwarden servers are configured to reject weak ciphers and protocols.
+Bitwarden uses TLS/SSL to secure communications between Bitwarden clients on user devices and the Bitwarden cloud. Bitwarden’s TLS implementation uses X.509 certificates for server authentication and key exchange and a strong cipher suite for bulk encryption. Bitwarden servers are configured to reject weak ciphers and protocols.
 
-Bitwarden also implements HTTP Security headers such as HTTP Strict Transport Security (HSTS), which will force all connections to use TLS. This additional layer of protection with HSTS mitigates the risks of downgrade attacks and misconfiguration.
+Bitwarden also implements HTTP security headers such as HTTP Strict Transport Security (HSTS), which will force all connections to use TLS. This additional layer of protection with HSTS mitigates the risks of downgrade attacks and misconfiguration.
 
 ### Data protection at rest
 
@@ -6515,12 +6614,12 @@ Bitwarden always encrypts and/or hashes your data on your local device before it
 
 AES is a standard in cryptography and used by the U.S. government and other government agencies around the world for protecting top-secret data. With proper implementation and a strong encryption key, AES is considered unbreakable.
 
-A password based key-derivation function is used to derive an intermediate key from your master password. This key is then salted and hashed for authenticating with the Bitwarden servers. The default iteration count used with PBKDF2 is 600,000 iterations on the client (this client-side iteration count is configurable from your account settings.)
+A password-based key derivation function is used to derive an intermediate key from your master password. This key is then salted and hashed for authenticating with the Bitwarden servers. The default iteration count used with PBKDF2 is 600,000 iterations on the client (this client-side iteration count is configurable from your account settings).
 
 > [!NOTE] PBKDF by default, but Argon available
 > Though user accounts are initiated with PBKDF2, users may elect to change their key derivation function to [Argon2id](https://bitwarden.com/help/what-encryption-is-used/#argon2id/) after the account has been created. Learn how to [change the KDF algorithm](https://bitwarden.com/help/kdf-algorithms/#changing-kdf-algorithm/).
 
-The Bitwarden cloud database stores your encrypted vault and is hosted within the secure Microsoft Azure cloud infrastructure. It is configured with an encryption-at-rest technology provided by Azure called Transparent Data Encryption (TDE). TDE performs real-time encryption and decryption of the entire Bitwarden cloud database, associated backup data, and transaction log files when they’re not in-use. Azure handles the encryption keys for TDE, which only authorized Bitwarden server components are able to access. Read more about Azure’s Transparent Data Encryption [here](https://learn.microsoft.com/en-us/azure/azure-sql/database/transparent-data-encryption-tde-overview?view=azuresql&tabs=azure-portal).
+The Bitwarden cloud database stores your encrypted vault and is hosted within the secure Microsoft Azure cloud infrastructure. It is configured with an encryption-at-rest technology provided by Azure called Transparent Data Encryption (TDE). TDE performs real-time encryption and decryption of the entire Bitwarden cloud database, associated backup data, and transaction log files when they’re not in use. Azure handles the encryption keys for TDE, which only authorized Bitwarden server components are able to access. Read more about Azure’s Transparent Data Encryption [here](https://learn.microsoft.com/en-us/azure/azure-sql/database/transparent-data-encryption-tde-overview?view=azuresql&tabs=azure-portal).
 
 Additionally, Bitwarden server applications perform their own encryption of sensitive database columns related to your user account. Master password hashes and protected user keys are encrypted on the fly as they move in and out of the Bitwarden cloud database. These column-level encryption operations are performed with keys that Bitwarden manages in a strictly controlled key management service (KMS).
 
@@ -6538,9 +6637,9 @@ Data Retention of Vault Data: You may add, modify, and delete Vault Data at any 
 
 (ii) Administrative Data
 
-Bitwarden obtains Personal Information in connection with your account creation, usage of the Bitwarden Service and support, and payments for the Bitwarden Service such as names, emails address, phone and other contact information for users of the Bitwarden Service and the number of items in your Bitwarden Service account ("Administrative Data"). Bitwarden uses Administrative Data to provide the Bitwarden Service to you. We retain Administrative Data for as long as you are a customer of Bitwarden and as required by law. If you terminate your relationship with Bitwarden, we will delete your Personal Information in accordance with our data retention policies.
+Bitwarden obtains Personal Information in connection with your account creation, usage of the Bitwarden Service and support, and payments for the Bitwarden Service such as names, emails address, phone numbers, and other contact information for users of the Bitwarden Service and the number of items in your Bitwarden Service account ("Administrative Data"). Bitwarden uses Administrative Data to provide the Bitwarden Service to you. We retain Administrative Data for as long as you are a customer of Bitwarden and as required by law. If you terminate your relationship with Bitwarden, we will delete your Personal Information in accordance with our data retention policies.
 
-When you use the website or communicate with us (e.g., via email) you will provide, and Bitwarden will collect certain Personal Information such as:
+When you use the website or communicate with us (e.g., via email) you will provide, and Bitwarden will collect, certain Personal Information such as:
 
 - Name
 - Business name and address
@@ -6550,7 +6649,7 @@ When you use the website or communicate with us (e.g., via email) you will provi
 - Any customer testimonial you have given us consent to share.
 - Information you provide to the Site's Interactive Areas, such as fillable forms or text boxes, training, webinars or event registration.
 - Information about the device you are using, comprising the hardware model, operating system and version, unique device identifiers, network information, IP address, and/or Bitwarden Service information when interacting with the Site.
-- If you interact with the Bitwarden Community or training, or registered for an exam or event, we may collect biographical information and the content that you share.
+- If you interact with the Bitwarden Community or training, or register for an exam or event, we may collect biographical information and the content that you share.
 - Information gathered via cookies, pixel tags, logs, or other similar technologies.
 
 Please refer to the [Bitwarden Privacy Policy](https://bitwarden.com/privacy/) for additional information.
@@ -6574,7 +6673,7 @@ Azure Kubernetes Services is a managed Kubernetes service provided by Microsoft 
 
 #### Azure Kubernetes Services (AKS)
 
-Microsoft provides patches, new node images, and new Kubernetes versions for their AKS service. The team at Bitwarden manages and monitors the AKS environment and follows the upgrade recommendations from Microsoft and vulnerability reports to ensure that Node OS security patches, Node image version upgrades, and the Kubernetes version (cluster upgrades) are applied. In addition, the Bitwarden team applies updates and patches to maintain the container security for the docker imagers and running containers in AKS.
+Microsoft provides patches, new node images, and new Kubernetes versions for their AKS service. The team at Bitwarden manages and monitors the AKS environment and follows the upgrade recommendations from Microsoft and vulnerability reports to ensure that Node OS security patches, Node image version upgrades, and the Kubernetes version (cluster upgrades) are applied. In addition, the Bitwarden team applies updates and patches to maintain the container security for the Docker images and running containers in AKS.
 
 ### Control of production systems
 
@@ -6602,7 +6701,7 @@ Bitwarden maintains documented runbooks for all production systems that cover de
 
 ### Threat prevention and response
 
-Bitwarden performs continuous security monitoring of our networks, assets, data, and services leveraging services and tools including but not limited to Security Information Event Management (SIEM), established Security Operations Center (SOC), Vulnerability Management, Data Loss Prevention (DLP), and Endpoint Detection and Response (EDR). Bitwarden maintains a Security Incident Response policy and plan which is designed to minimize the overall impact of cyber incidents and includes the following as part of the Incident Response Lifecycle:
+Bitwarden performs continuous security monitoring of our networks, assets, data, and services leveraging services and tools including but not limited to Security Information and Event Management (SIEM), established Security Operations Center (SOC), Vulnerability Management, Data Loss Prevention (DLP), and Endpoint Detection and Response (EDR). Bitwarden maintains a Security Incident Response policy and plan which is designed to minimize the overall impact of cyber incidents and includes the following as part of the Incident Response Lifecycle:
 
 - Preparation and Planning
 - Detection and Analysis
@@ -6639,19 +6738,19 @@ At a high-level, the development, release, testing, and approval process include
 
 - Develop, build, and iterate using pull requests in GitHub.
 - Get features to a point where they are testable.
-- Engineering performs functional testing of the feature and/ or product as they are developing and building.
-- Unit testing build and static application security testing (SAST) are automated as part of Bitwarden Continuous Integration (CI) pipelines.
+- Engineering performs functional testing of the feature and/or product as they are developing and building.
+- Unit testing, builds, and static application security testing (SAST) are automated as part of Bitwarden Continuous Integration (CI) pipelines.
 - Some testing is also performed by the Customer Success team.
 - Engineering management assists with review and helps to formalize the process, including documentation updates.
-- CTO Provides Final Go / No-Go Approval
+- CTO Provides Final Go/No-Go Approval
 
-**Meeting Attendance**: To ensure successful review, approval implementation and closure of change requests, each core Operation and IT service staff should be represented during the meeting to review and discuss the change request.
+**Meeting Attendance**: To ensure successful review, approval, implementation, and closure of change requests, each core Operation and IT service staff should be represented during the meeting to review and discuss the change request.
 
-Emergency deployment and hotfixes get escalated priority, and review and approval of the change is received from a manager or director prior to the change being made and is subsequently reviewed, communicated and closed during the next scheduled change meeting. This is normally in a service outage, system down or in an urgent outage prevention situation.
+Emergency deployment and hotfixes get escalated priority, and review and approval of the change is received from a manager or director prior to the change being made and is subsequently reviewed, communicated and closed during the next scheduled change meeting. This is normally in a service outage, system down events, or in an urgent outage prevention situation.
 
 ### Auditability and compliance
 
-The Bitwarden Security and Compliance Program is based on the ISO-27001 Information Security Management System (ISMS). Bitwarden staff have defined policies that govern security and processes, and continually update the security program to be consistent with applicable legal, industry, and regulatory requirements for services that are provided to you under our [Terms of Service Agreement](https://bitwarden.com/terms/).
+The Bitwarden Security and Compliance Program is based on, and has achieved certification for, the ISO-27001 Information Security Management System (ISMS). Bitwarden staff have defined policies that govern security and processes, and continually update the security program to be consistent with applicable legal, industry, and regulatory requirements for services that are provided to you under our [Terms of Service Agreement](https://bitwarden.com/terms/).
 
 Bitwarden complies with industry-standard application security guidelines that include a dedicated security engineering team and include regular reviews of application source code and IT infrastructure to detect, validate, and remediate any security vulnerabilities.
 
@@ -6665,11 +6764,11 @@ Bitwarden certifications include:
 
 - SOC2 Type II (renewed annually)
 - SOC3 (renewed annually)
-- ISO 27001
+- ISO-27001
 
 According to the AICPA, the use of the Systems and Organization Controls (SOC), SOC 2 Type II report is restricted. For SOC 2 report inquiries, please [contact us](https://bitwarden.com/contact/).
 
-Read More: [Bitwarden achieves SOC2 certification](https://bitwarden.com/blog/bitwarden-achieves-soc-2-certification/)
+Read more: [Bitwarden achieves SOC2 certification](https://bitwarden.com/blog/bitwarden-achieves-soc-2-certification/)
 
 The SOC 3 report provides a summary of the SOC 2 report and is distributed publicly. According to the AICPA, SOC 3 is the SOC for service organizations to report on trust services criteria for general use. Bitwarden makes a copy of the SOC 3 report [available here](https://bitwarden.com/assets/4nGworevQqsF1ZStDgiyQg/35f7c3e8acf2badb9bd85cb9ddab1d8f/Bitwarden_-_2026_SOC_3_Report.pdf) and the summary demonstrates our commitment to security and privacy standards.
 
@@ -6689,7 +6788,7 @@ Bitwarden follows a risk-based approach to designing secure services and systems
 
 #### Bitwarden clients
 
-Users primarily interact with Bitwarden through client applications such as mobile, desktop, web application, browser and/or command line interfaces. The security of these devices, workstations, and web browsers is critical because if one or more of these devices are compromised an attacker may be able to install malware such as a keylogger which would capture all information entered on these devices including any of your passwords and secrets. You, as the end-user and/or device owner, are responsible for ensuring that your devices are secured and protected from non-authorized access.
+Users primarily interact with Bitwarden through client applications such as mobile, desktop, web application, browser and/or command line interfaces. The security of these devices, workstations, and web browsers is critical because if one or more of these devices are compromised, an attacker may be able to install malware such as a keylogger which would capture all information entered on these devices including any of your passwords and secrets. You, as the end-user and/or device owner, are responsible for ensuring that your devices are secured and protected from unauthorized access.
 
 #### HTTPS TLS and web browser crypto end-to-end encryption
 
@@ -6715,6 +6814,7 @@ If you have any questions, please [contact us](https://bitwarden.com/contact/).
 
 | Date published | Summary of changes |
 |------|------|
+| November 23, 2026 | Restructured and expanded encryption content, including account encryption versions, XAES-GCM, ML-DSA digital signatures, and key lifespan. |
 | October 9, 2025 | Added information on source code scanning. |
 | June 30, 2025 | Various clarifications added regarding encryption process. |
 | May 21, 2025 | Corrected a statement about our policy that prohibits disabling users' 2FA. |
@@ -7308,7 +7408,7 @@ Organizations relate Bitwarden users and vault items together for secure sharing
 
 Members of a Business Unit organization will find shared items in the **Vaults** view alongside individually-owned items, as well as several methods for filtering the item list to only organization items or items in particular collections:
 
-![Organization-enabled vault](https://bitwarden.com/assets/4D2tlh9YKPzDY20SYGVKcG/dff56b66549d29405b1af211860f698e/2024-12-03_14-07-28.png)
+![Access a shared vault](https://bitwarden.com/assets/4D2tlh9YKPzDY20SYGVKcG/f4278fb2fb94bd4dc358b5bacb00c9ce/2026-10-05_11-42-22.png)
 
 ## Create a Business Unit organization
 
@@ -7356,7 +7456,7 @@ With the infrastructure for secure and scalable sharing of credentials in place,
 
 1. **For smaller units**, you can send email invitations to users from the Admin Console 🎚️ **Members** view:
 
-![Invite member to an organization](https://bitwarden.com/assets/7AJjR4oqEnCH3A89YYoWpH/498d594fa9703bee9c5f49e2af9f83d0/Invite_member_to_an_organization.png)
+![Invite a member](https://bitwarden.com/assets/7AJjR4oqEnCH3A89YYoWpH/d65070b547df1c2338723f2a3290e809/2026-10-13_16-48-57.png)
 2. **For larger units**who leverage an IdP such as Azure AD, Okta, OneLogin, or JumpCloud, use [SCIM](https://bitwarden.com/help/about-scim/) to automatically provision users.
 3. **For larger units** who leverage a directory service (Active Directory, LDAP, Okta, and more), use [Directory Connector](https://bitwarden.com/help/directory-sync/) to sync organization users from the source directory and automatically issue invitations.
 
@@ -7416,9 +7516,9 @@ Organizations relate Bitwarden users and vault items together for [secure sharin
 
 ![Access business unit collections](https://bitwarden.com/assets/556sezsEi94WR2UMFWaXY0/4e1fb093daf9cf130d44464ea60474b9/2025-04-23_08-52-47.png)
 
-Members of a business unit will find shared items in their **Vaults** view alongside individually-owned items, as well as several methods for filtering the item list to only organization items or items in particular [collections](https://bitwarden.com/help/about-collections/):
+Members of a business unit will find shared items in their **Vaults** view alongside individually-owned items, as well as several methods for filtering the item list to only organization items or items in particular [collections](https://bitwarden.com/help/about-shared-folders/):
 
-![Organization-enabled vault](https://bitwarden.com/assets/4D2tlh9YKPzDY20SYGVKcG/dff56b66549d29405b1af211860f698e/2024-12-03_14-07-28.png)
+![Access a shared vault](https://bitwarden.com/assets/4D2tlh9YKPzDY20SYGVKcG/f4278fb2fb94bd4dc358b5bacb00c9ce/2026-10-05_11-42-22.png)
 
 Once you have [contacted us](https://bitwarden.com/contact-sales/) and been setup with access by a member of the Bitwarden team, [start a Business Unit organization](https://bitwarden.com/help/client-org-setup/).
 ---
@@ -8659,7 +8759,7 @@ bw receive --password passwordforaccess https://vault.bitwarden.com/#/send/yawoi
 
 ### Organization IDs
 
-Accessing an organization from the CLI requires knowledge of an ID for your organization, as well as IDs for individual [members](https://bitwarden.com/help/managing-users/) and [collections](https://bitwarden.com/help/about-collections/).
+Accessing an organization from the CLI requires knowledge of an ID for your organization, as well as IDs for individual [members](https://bitwarden.com/help/managing-users/) and [collections](https://bitwarden.com/help/about-shared-folders/).
 
 Retrieve this information directly from the CLI using `bw list`, for example:
 
@@ -9433,7 +9533,7 @@ URL: https://bitwarden.com/help/collection-management/
 ---
 # Collection Settings
 
-[Collection](https://bitwarden.com/help/about-collections/) management settings are a set of organization-wide rules that interact directly with [member roles](https://bitwarden.com/help/user-types-access-control/) and [collection permissions](https://bitwarden.com/help/collection-permissions/) to allow or limit certain actions for certain user populations. These settings can only be set by an organization owner from the Admin Console's **Settings **→ **Organization info** view.
+[Collection](https://bitwarden.com/help/about-shared-folders/) management settings are a set of organization-wide rules that interact directly with [member roles](https://bitwarden.com/help/user-types-access-control/) and [collection permissions](https://bitwarden.com/help/collection-permissions/) to allow or limit certain actions for certain user populations. These settings can only be set by an organization owner from the Admin Console's **Settings **→ **Organization info** view.
 
 > [!NOTE] Roles, settings, and permissions overview
 > These member permissions work together to determine collection access:
@@ -9552,7 +9652,7 @@ The following table lists what each collection permission allows and when collec
 
 ## Next steps
 
-- [Learn about collections](https://bitwarden.com/help/about-collections/) at a conceptual level.
+- [Learn about collections](https://bitwarden.com/help/about-shared-folders/) at a conceptual level.
 - [Create a collection](https://bitwarden.com/help/create-collections/) that you can add shared items to.
 - [Share items with organization members](https://bitwarden.com/help/sharing/) through your new collection.
 - [Assign groups and members](https://bitwarden.com/help/assign-users-to-collections/) access to your new collection.
@@ -9761,7 +9861,7 @@ When importing this file, select **Bitwarden (json)** as your file format.
 
 ### Import to existing collections
 
-By conditioning your organization .`json` file appropriately, you can import new login items to pre-existing [collections](https://bitwarden.com/help/about-collections/). 
+By conditioning your organization .`json` file appropriately, you can import new login items to pre-existing [collections](https://bitwarden.com/help/about-shared-folders/). 
 
 The following example demonstrates the proper format for importing a single item into a pre-existing collection. Note that you will need to:
 
@@ -11471,7 +11571,7 @@ As an owner or admin, you might be responsible for managing access to **vault it
 
 ![Assign to collections in bulk](https://bitwarden.com/assets/1u6EPNgAlCnvC9DcmUIosQ/e403afa9610a8fc26176d9f4223d8392/Assign_to_collections_in_bulk_edited.png)
 
-Speaking of [**collections**](https://bitwarden.com/help/about-collections/), they're an important construct for grouping together related logins, notes, cards, and identities for secure sharing with your organization:
+Speaking of [**collections**](https://bitwarden.com/help/about-shared-folders/), they're an important construct for grouping together related logins, notes, cards, and identities for secure sharing with your organization:
 
 - Organizations can define access to collections, allowing users to access only the items they need.
 - Items stored in an organization's collections(s) do not belong to any individual user, but rather to the organization.
@@ -13076,7 +13176,7 @@ Deleting a collection won't delete any vault items included in it. The collectio
 
 ## Next steps
 
-- [Learn more about collections](https://bitwarden.com/help/about-collections/).
+- [Learn more about collections](https://bitwarden.com/help/about-shared-folders/).
 - [Share items with organization members](https://bitwarden.com/help/sharing/).
 - [Assign groups and members to collections](https://bitwarden.com/help/assign-users-to-collections/).
 - [Configure collection permissions](https://bitwarden.com/help/collection-permissions/).
@@ -15828,7 +15928,7 @@ Anyone with a free or premium Bitwarden account on the same [Bitwarden server](h
 ## How it works
 
 > [!NOTE] WP: See encryption section
-> The following information references encryption key names and processes that are discussed in [hashing, key derivation, and encryption](https://bitwarden.com/help/bitwarden-security-white-paper/#hashing-key-derivation-and-encryption/). Consider reading those details first.
+> The following information references encryption key names and processes that are discussed in [hashing, key derivation, and encryption](https://bitwarden.com/help/bitwarden-security-white-paper/#user-account-architecture/). Consider reading those details first.
 
 Emergency access uses public key exchange and encryption/decryption to allow users to give a trusted emergency contact permission to access vault data in a zero-knowledge encryption environment:
 
@@ -16295,7 +16395,7 @@ This article includes the onboarding emails sent to new Bitwarden Enterprise and
 > 
 > Hi there,
 > 
-> Share items and logins with team members using collections, which are like shared folders to which you can assign access for other members or groups - they allow you to share items between yourself and your team members. Today, [share a login](https://bitwarden.com/help/sharing/) with your team by adding it to a [shared collection](https://bitwarden.com/help/about-collections/).
+> Share items and logins with team members using collections, which are like shared folders to which you can assign access for other members or groups - they allow you to share items between yourself and your team members. Today, [share a login](https://bitwarden.com/help/sharing/) with your team by adding it to a [shared collection](https://bitwarden.com/help/about-shared-folders/).
 > 
 > ![Share](https://bitwarden.com/assets/4LhwocsJ5hpLsU4lPguSUV/b84e87bdbc1b3b9c85ffd2ff2fc81e35/email4.gif)
 > 
@@ -16366,7 +16466,7 @@ This document describes and references the features available to [Bitwarden Ente
 | SCIM support | Use the SCIM protocol to manage and provision Bitwarden users, groups, and group associations from your Identity Provider or directory service for easy onboarding and employee succession. [Learn more](https://bitwarden.com/help/about-scim/). |
 | Organization invite link | Generate shareable [organization invite links](https://bitwarden.com/help/managing-users/#tab-invite-by-link-1FpWqHUBGbhM3aGLCHtK6P/) that can be restricted to trusted domains and rotated for additional security. |
 | Account recovery | Designated administrators can reset and assign a master password of end-user accounts if an employee loses access. [Learn more](https://bitwarden.com/help/admin-reset/). |
-| Collections with curated access and role-based access control (RBAC) | Create an unlimited amount of password collections containing an unlimited amount of passwords. Collections can be assigned to groups or individual users. [Learn more](https://bitwarden.com/help/about-collections/). |
+| Collections with curated access and role-based access control (RBAC) | Create an unlimited amount of password collections containing an unlimited amount of passwords. Collections can be assigned to groups or individual users. [Learn more](https://bitwarden.com/help/about-shared-folders/). |
 | Enterprise policies | Enforce security rules for all users, for example mandating use of Two-step Login. [Learn more](https://bitwarden.com/help/policies/). |
 | Claimed domains and accounts | Admins can claim ownership of email domains, giving the organization control over Bitwarden accounts registered with company email addresses, even before those users are formally onboarded. [Learn more.](https://bitwarden.com/help/claimed-domains/) |
 | Temporary password sharing and generation | Create and share ephemeral data using Bitwarden Send. [Learn more](https://bitwarden.com/help/about-send/). |
@@ -16457,7 +16557,7 @@ If you already have a Bitwarden account, complete the following steps to start y
 
 1. Log in to the Bitwarden web app and select the **New organization**button:
 
-![New organization](https://bitwarden.com/assets/3eSqWiTIuPSFxXdo5AAjT9/248b0fa7bb381add0d71682acd244a63/2024-12-03_13-57-58.png)
+![Add a plan](https://bitwarden.com/assets/3eSqWiTIuPSFxXdo5AAjT9/a56345c66867dc93f60cf4c7bb655534/2026-10-05_11-57-32.png)
 2. On the **New organization** screen, enter an **Organization name** for your new organization and the **Billing email** we can reach you at.
 
 > [!NOTE] Seven day trial charge
@@ -16484,7 +16584,7 @@ If you already have a Bitwarden account, complete the following steps to start y
 Now that you have created your trial Enterprise organization, we recommend that you:
 
 - [Add users to your organization](https://bitwarden.com/help/managing-users/)
-- [Create a collection](https://bitwarden.com/help/about-collections/)
+- [Create a collection](https://bitwarden.com/help/about-shared-folders/)
 - Set up [login with SSO](https://bitwarden.com/help/about-sso/)
 - See [self-hosting an organization](https://bitwarden.com/help/self-host-an-organization/)
 ---
@@ -17562,7 +17662,7 @@ URL: https://bitwarden.com/help/folders/
 
 Folders are structures used to organize your individual vault by gathering together logins, cards, identities, and secure notes. Using folders is a great way to make your vault items easy to find and are listed in alphabetical order in Bitwarden apps. 
 
-Any vault item can be added to a folder, including [items shared with you from an organization](https://bitwarden.com/help/sharing/). If you're sharing items through an organization, it's important note that folders only organize vault items for you personally; other organization members can setup different folder layouts. Learn more about [how folders differ from collections](https://bitwarden.com/help/about-collections/).
+Any vault item can be added to a folder, including [items shared with you from an organization](https://bitwarden.com/help/sharing/). If you're sharing items through an organization, it's important note that folders only organize vault items for you personally; other organization members can setup different folder layouts. Learn more about [how folders differ from collections](https://bitwarden.com/help/about-shared-folders/).
 
 > [!NOTE] Folders deleted items 
 > Items added to a folder will still appear in your vault when **All vaults** is selected from the filter menu, and deleting a folder **will not** delete the items in that folder. Deleting a folder is permanent, and the folder cannot be recovered once deleted.
@@ -18679,7 +18779,7 @@ This article will help you get started with a **free two-person organization** s
 
 Bitwarden organizations relate users and vault items together for [secure sharing](https://bitwarden.com/help/sharing/) of logins, notes, cards, and identities owned by the organization. Organizations could be a family, team, company or any group of people that requires secure shared data. Organizations have a unique view, the Admin Console, where [administrators](https://bitwarden.com/help/user-types-access-control/) can manage the organization's items and users, run reports, and configure organization settings:
 
-![Free organization Admin Console](https://bitwarden.com/assets/hzBuypc5ISzqC3jUmYbea/edcb03ce3d3071cea4f9afb6c7f8eca9/2024-12-03_13-46-09.png)
+![Admin Console in dropdown](https://bitwarden.com/assets/hzBuypc5ISzqC3jUmYbea/b9cc66b907935cc98349964d1d22105f/Admin_Console.png)
 
 Unless an organization you're a member of uses [policies](https://bitwarden.com/help/policies/#single-organization/) to restrict you to membership in a single organization, you can be a member of as many as you'd like.
 
@@ -18719,7 +18819,7 @@ To setup your organization:
 
 1. In the Bitwarden [web app](https://bitwarden.com/help/getting-started-webvault/), select the + **New organization** button:
 
-![New organization](https://bitwarden.com/assets/3eSqWiTIuPSFxXdo5AAjT9/248b0fa7bb381add0d71682acd244a63/2024-12-03_13-57-58.png)
+![Add a plan](https://bitwarden.com/assets/3eSqWiTIuPSFxXdo5AAjT9/a56345c66867dc93f60cf4c7bb655534/2026-10-05_11-57-32.png)
 2. Enter an **Organization name** and a **Billing email** we can reach you at. In this guide we are setting up a free organization, so you won't be billed for anything!
 3. **Choose your plan**. Bitwarden offers organizations suited to any need, but in this case select **Free**.
 4. Scroll down and select **Submit** to finish creating your organization.
@@ -18728,7 +18828,7 @@ To setup your organization:
 
 Once created, you'll land in the Admin Console, which is the central hub for all things sharing and organization administration. As the [organization owner](https://bitwarden.com/help/user-types-access-control/), you'll be able to see your **Vault**items and [collections](https://bitwarden.com/help/getting-started-organizations/#get-to-know-collections/), to manage **Members,** run **Reports**, change **Billing**settings, and configure other organization **Settings**:
 
-![Free organization Admin Console](https://bitwarden.com/assets/hzBuypc5ISzqC3jUmYbea/edcb03ce3d3071cea4f9afb6c7f8eca9/2024-12-03_13-46-09.png)
+![Admin Console in dropdown](https://bitwarden.com/assets/hzBuypc5ISzqC3jUmYbea/b9cc66b907935cc98349964d1d22105f/Admin_Console.png)
 
 Users with access to the Admin Console can get to it from any time in the web app using the left-hand navigation:
 
@@ -18756,7 +18856,7 @@ As the organization owner, invite a new member:
 
 1. In the Admin Console, select **Members** from the navigation and use the + **Invite member** button:
 
-![Invite member to an organization](https://bitwarden.com/assets/7AJjR4oqEnCH3A89YYoWpH/498d594fa9703bee9c5f49e2af9f83d0/Invite_member_to_an_organization.png)
+![Invite a member](https://bitwarden.com/assets/7AJjR4oqEnCH3A89YYoWpH/d65070b547df1c2338723f2a3290e809/2026-10-13_16-48-57.png)
 2. In the **Role**tab, enter the **Email** of your second member, which should match the email they [signed up for Bitwarden](https://bitwarden.com/help/getting-started-organizations/#sign-up-for-bitwarden-again/) with. Then, select a [Member role](https://bitwarden.com/help/user-types-access-control/#user-types/). In many cases, it's a good idea to add a second user with the **Owner** role to the organization.
 3. In the **Collections**tab, select which collections to allow this user access to, as well as what the level of [permission](https://bitwarden.com/help/user-types-access-control/#access-control/) for each to give them.
 4. Select **Save** to send the invitation to the designated email address.
@@ -18792,7 +18892,7 @@ Each fingerprint phrase is unique to its account, and ensures a final layer of o
 
 Part of the magic of Bitwarden organizations is that items that belong to you and items that [belong to the organization](https://bitwarden.com/help/getting-started-organizations/#shared-items/) are accessible side-by-side from your **Vaults** view. You can filter between your individual items (**My vault**) and organization items (**My Organization**):
 
-![Organization-enabled vault](https://bitwarden.com/assets/4D2tlh9YKPzDY20SYGVKcG/dff56b66549d29405b1af211860f698e/2024-12-03_14-07-28.png)
+![Access a shared vault](https://bitwarden.com/assets/4D2tlh9YKPzDY20SYGVKcG/f4278fb2fb94bd4dc358b5bacb00c9ce/2026-10-05_11-42-22.png)
 
 ### Items shared from an organization
 
@@ -18887,9 +18987,9 @@ Organizations relate Bitwarden users and vault items together for [secure sharin
 
 ![Client organization vault ](https://bitwarden.com/assets/5fXREt9aHmnVgLLRPBs8yg/dbecd580231e8ea2f4eec2be224a1e64/2025-02-25_15-20-08.png)
 
-Members of a client organization (your customer's end-users) will find shared items in their **Vaults** view alongside individually-owned items, as well as several methods for filtering the item list to only organization items or items in particular [collections](https://bitwarden.com/help/about-collections/):
+Members of a client organization (your customer's end-users) will find shared items in their **Vaults** view alongside individually-owned items, as well as several methods for filtering the item list to only organization items or items in particular [collections](https://bitwarden.com/help/about-shared-folders/):
 
-![Organization-enabled vault](https://bitwarden.com/assets/4D2tlh9YKPzDY20SYGVKcG/dff56b66549d29405b1af211860f698e/2024-12-03_14-07-28.png)
+![Access a shared vault](https://bitwarden.com/assets/4D2tlh9YKPzDY20SYGVKcG/f4278fb2fb94bd4dc358b5bacb00c9ce/2026-10-05_11-42-22.png)
 
 ### Create a client organization
 
@@ -18980,7 +19080,7 @@ The Bitwarden web app provides the richest Bitwarden experience for personal use
 > [!TIP] vault.bitwarden.com vs. configured domain
 > The web app is accessible from any modern web browser at [vault.bitwarden.com](https://vault.bitwarden.com) and [vault.bitwarden.eu](https://vault.bitwarden.eu). If you are**self-hosting**Bitwarden, access to the web app will be located at your [configured domain](https://bitwarden.com/help/install-on-premise-linux/), for example `https://my.bitwarden.server.com`.
 
-![Password Manager web app](https://bitwarden.com/assets/2xTpSA11EOCzx8VIuVffcF/d3bc18e7fc3c3cb0bf1779fad9262cd3/2024-12-02_13-42-14.png)
+![Password Manager web app](https://bitwarden.com/assets/2xTpSA11EOCzx8VIuVffcF/0fa785431000dece4cb16f84139fca3f/2026-10-12_15-45-22.png)
 
 When you first log in to your web app, you'll land on the **All vaults** view. This space will list all vault items, including [logins, cards, identities, and secure notes](https://bitwarden.com/help/managing-items/).
 
@@ -19955,7 +20055,7 @@ Organization users (not [admins or owners](https://bitwarden.com/help/user-types
 
 ### Organization can only have a maximum of two collections
 
-Free organizations can have up to two [collections](https://bitwarden.com/help/about-collections/). If you try importing a file that specifies more than two collections, an import error will appear. There are a few options to correct this:
+Free organizations can have up to two [collections](https://bitwarden.com/help/about-shared-folders/). If you try importing a file that specifies more than two collections, an import error will appear. There are a few options to correct this:
 
 - If you are trying to import a `.csv` or `.json`, [edit the file](https://bitwarden.com/help/condition-bitwarden-import/) to remove the additional collections.
 - Upgrade your plan so you can create more collections and import your file as-is.
@@ -20881,7 +20981,7 @@ To import a `.kdbx` file to your Bitwarden vault:
  - To save data in an organization's vault, select the organization's name. (Optional) Choose a [Collection](https://bitwarden.com/help/create-collections/) to organize the imported items and share with other members. (You can only choose a collection where you have [**can manage**](https://bitwarden.com/help/about-collections/#collections-permissions/) permission.)
 
 > [!NOTE] Import KeePass groups as collections, org-vault
-> When you import KeePass data to an organization vault, any KeePass groups you may have set up will be migrated as Bitwarden [collections](https://bitwarden.com/help/about-collections/), nested within the collection you chose as a destination for the import.
+> When you import KeePass data to an organization vault, any KeePass groups you may have set up will be migrated as Bitwarden [collections](https://bitwarden.com/help/about-shared-folders/), nested within the collection you chose as a destination for the import.
 3. From the **File format** dropdown menu, select **KeePass (kdbx)**.
 4. Enter your **KeePass master password**.
 5. If you added a key file within your KeePass database security settings:
@@ -20915,7 +21015,7 @@ To import your KeePass data:
  - To save data in an organization's vault, select the organization's name. (Optional) Choose a [Collection](https://bitwarden.com/help/create-collections/) to organize the imported items and share with other members. (You can only choose a collection where you have [**can manage**](https://bitwarden.com/help/about-collections/#collections-permissions/) permission.)
 
 > [!NOTE] Import KeePass groups as collections, org-vault
-> When you import KeePass data to an organization vault, any KeePass groups you may have set up will be migrated as Bitwarden [collections](https://bitwarden.com/help/about-collections/), nested within the collection you chose as a destination for the import.
+> When you import KeePass data to an organization vault, any KeePass groups you may have set up will be migrated as Bitwarden [collections](https://bitwarden.com/help/about-shared-folders/), nested within the collection you chose as a destination for the import.
 3. From the **File format** dropdown menu, select **KeePass (csv)** or **KeePass (xml)**.
 4. Select **Choose File** and pick the exported file from your computer.
 5. Select **Import**.
@@ -21290,7 +21390,7 @@ If an "Import error" message appears, no data was added to your vault. [Fix the 
 
 ### Organization can only have a maximum of two collections
 
-Free Bitwarden organizations can have up to two [collections](https://bitwarden.com/help/about-collections/) to organize items. When importing data, Bitwarden treats LastPass `grouping` values like collections. If your LastPass export contains three or more `grouping` values and you're part of a [free Bitwarden organization](https://bitwarden.com/help/password-manager-plans/), you'll receive a "This organization can only have a maximum of two collections" import error. The following `.csv`, for example, would cause this error:
+Free Bitwarden organizations can have up to two [collections](https://bitwarden.com/help/about-shared-folders/) to organize items. When importing data, Bitwarden treats LastPass `grouping` values like collections. If your LastPass export contains three or more `grouping` values and you're part of a [free Bitwarden organization](https://bitwarden.com/help/password-manager-plans/), you'll receive a "This organization can only have a maximum of two collections" import error. The following `.csv`, for example, would cause this error:
 
 ```
 url,username,password,totp,extra,name,grouping,fav
@@ -24457,7 +24557,7 @@ Collections can organize secure items in many ways, including by business functi
 
 Shared folders from LastPass can be imported as collections into Bitwarden by using the organization import template found [here](https://bitwarden.com/assets/4DdJLATeuhMYlE581pPErF/ef60b56917b58f59141ae9aa58b5a46d/bitwarden_export_org.csv) and placing the name of the shared folder in the `collections` column.
 
-Collections can be shared with both groups and individual users. Limiting the number of individual users that can access a collection will make management more efficient for admins. Learn more [here](https://bitwarden.com/help/about-collections/).
+Collections can be shared with both groups and individual users. Limiting the number of individual users that can access a collection will make management more efficient for admins. Learn more [here](https://bitwarden.com/help/about-shared-folders/).
 
 > [!NOTE] Nested collection permissions
 > Nested collections do not inherit the permissions of the top level collection. See [using groups](https://bitwarden.com/help/about-groups/#using-groups/) to designate permissions.
@@ -26290,8 +26390,8 @@ Choose a method to invite a user to your organization:
 *Product switcher*
 2. Navigate to **Members** and select + **Invite member**:
 
-![Invite member to an organization](https://bitwarden.com/assets/7AJjR4oqEnCH3A89YYoWpH/498d594fa9703bee9c5f49e2af9f83d0/Invite_member_to_an_organization.png)
-*Invite member to an organization*
+![Invite a member](https://bitwarden.com/assets/7AJjR4oqEnCH3A89YYoWpH/d65070b547df1c2338723f2a3290e809/2026-10-13_16-48-57.png)
+*Invite a member*
 3. Select the By email tab:
 
  - Enter the **Email** address where new users should receive invites. You can add multiple users at a time by comma-separating email addresses.
@@ -26321,8 +26421,8 @@ To generate an invite link:
 *Product switcher*
 2. Navigate to **Members** and select + **Invite member**:
 
-![Invite member to an organization](https://bitwarden.com/assets/7AJjR4oqEnCH3A89YYoWpH/498d594fa9703bee9c5f49e2af9f83d0/Invite_member_to_an_organization.png)
-*Invite member to an organization*
+![Invite a member](https://bitwarden.com/assets/7AJjR4oqEnCH3A89YYoWpH/d65070b547df1c2338723f2a3290e809/2026-10-13_16-48-57.png)
+*Invite a member*
 3. Choose the **By link** tab.
 4. Enter one or more **Allowed domains**. While using invite links:
 
@@ -27377,7 +27477,7 @@ To migrate from the cloud to a self-hosted server:
 7. Still in the self-hosted web vault, import your [individual vault data](https://bitwarden.com/help/import-data/), [organization vault data ](https://bitwarden.com/help/import-to-org/), or [secrets data](https://bitwarden.com/help/import-secrets-data/).
 
 > [!NOTE] Organization collections 
-> Importing data to an organization will automatically re-create your [collections](https://bitwarden.com/help/about-collections/) and add the relevant vault items to them.
+> Importing data to an organization will automatically re-create your [collections](https://bitwarden.com/help/about-shared-folders/) and add the relevant vault items to them.
 
 #### Organizations-only next steps
 
@@ -27403,7 +27503,7 @@ To migrate from a self-hosted server to the cloud:
 4. Still in the cloud web vault, import data to your [individual vault](https://bitwarden.com/help/import-data/) or [organization vault](https://bitwarden.com/help/import-to-org/).
 
 > [!NOTE] Importing data collection functionality 
-> Importing data to an organization will automatically re-create your [collections](https://bitwarden.com/help/about-collections/) and add the relevant vault items to them.
+> Importing data to an organization will automatically re-create your [collections](https://bitwarden.com/help/about-shared-folders/) and add the relevant vault items to them.
 5. Manually upload [file attachments](https://bitwarden.com/help/attachments/) to your individual or organization vault.
 
 #### Organizations-only next steps
@@ -27627,7 +27727,7 @@ Once the policy has been enabled by an owner or admin, **My Items** will be adde
 
 - Items in **My Items** are owned by the organization. These items are not directly accessible by anyone except that member, but is subject to [event logging](https://bitwarden.com/help/event-logs/) and organization [health reports](https://bitwarden.com/help/reports/).
 - Members can't share items in **My Items** with other member without first [assigning them to a collection](https://bitwarden.com/help/sharing/).
-- Items shared with a member via a [collection](https://bitwarden.com/help/about-collections/) can't be moved or added to **My Items**.
+- Items shared with a member via a [collection](https://bitwarden.com/help/about-shared-folders/) can't be moved or added to **My Items**.
 - When the member account is [removed](https://bitwarden.com/help/remove-users/) or [deleted ](https://bitwarden.com/help/delete-member-accounts/) from the organization, items in **My Items** is transferred to organization administrators.
 
 ## Locating My Items
@@ -28488,11 +28588,11 @@ Families, Teams, and Enterprise organizations automatically provide members indi
 
 Anyone can start an organization directly from the web app:
 
-![New organization](https://bitwarden.com/assets/3eSqWiTIuPSFxXdo5AAjT9/248b0fa7bb381add0d71682acd244a63/2024-12-03_13-57-58.png)
+![Add a plan](https://bitwarden.com/assets/3eSqWiTIuPSFxXdo5AAjT9/a56345c66867dc93f60cf4c7bb655534/2026-10-05_11-57-32.png)
 
 Once created, you'll land in the Admin Console, which is the central hub for all things sharing and organization administration. Whoever launches the organization will be the [owner](https://bitwarden.com/help/user-types-access-control/), giving them full control to oversee the vault, to manage items, members, [collections](https://bitwarden.com/help/onboarding-and-succession/#collections/), and [groups](https://bitwarden.com/help/onboarding-and-succession/#groups/), to run reporting, and configure settings like [policies](https://bitwarden.com/help/onboarding-and-succession/#enterprise-policies/):
 
-![Free organization Admin Console](https://bitwarden.com/assets/hzBuypc5ISzqC3jUmYbea/edcb03ce3d3071cea4f9afb6c7f8eca9/2024-12-03_13-46-09.png)
+![Admin Console in dropdown](https://bitwarden.com/assets/hzBuypc5ISzqC3jUmYbea/b9cc66b907935cc98349964d1d22105f/Admin_Console.png)
 
 ### Collections
 
@@ -28780,7 +28880,7 @@ Use this onboarding checklist to track progress and make sure nothing is missed 
 
 **Support links:**
 
-- [Understanding collections](https://bitwarden.com/help/about-collections/)
+- [Understanding collections](https://bitwarden.com/help/about-shared-folders/)
 - [Collection access management](https://bitwarden.com/help/teams-enterprise-migration-guide/#step-5-configure-access-to-collections-and-items/)
 
 ## Features beyond password management
@@ -29386,7 +29486,7 @@ This article contains Frequently Asked Questions (FAQs) regarding organizations.
 For more high-level information about organizations, refer to the following articles:
 
 - [About Organizations](https://bitwarden.com/help/about-organizations/)
-- [About Collections](https://bitwarden.com/help/about-collections/)
+- [About Collections](https://bitwarden.com/help/about-shared-folders/)
 - [About Groups](https://bitwarden.com/help/about-groups/)
 
 ## Organizations general
@@ -29487,7 +29587,7 @@ As your renewal date approaches, we recommend confirming your [payment method](h
 > 
 > **Organization-owned vault items**
 > 
-> [Owners](https://bitwarden.com/help/user-types-access-control/) will retain access to [shared vault items](https://bitwarden.com/help/sharing/), however all other users will lose access to these items. Organization vault items and existing [collections](https://bitwarden.com/help/about-collections/) **will not be deleted**.
+> [Owners](https://bitwarden.com/help/user-types-access-control/) will retain access to [shared vault items](https://bitwarden.com/help/sharing/), however all other users will lose access to these items. Organization vault items and existing [collections](https://bitwarden.com/help/about-shared-folders/) **will not be deleted**.
 > 
 > **Organization members**
 > 
@@ -30772,7 +30872,7 @@ You may have completed most or all of these steps, but we recommend double check
 | Step | Duration (hrs) | Action | Description |
 |------|------|------|------|
 | 4a | 0.5 | Import your data | [Import all shared data](https://bitwarden.com/help/import-to-org/) to your production organization. |
-| 4b | 0.5 | Audit collections | Ensure that your [collections](https://bitwarden.com/help/about-collections/) contain the right vault items before granting broader access. |
+| 4b | 0.5 | Audit collections | Ensure that your [collections](https://bitwarden.com/help/about-shared-folders/) contain the right vault items before granting broader access. |
 | 4c | 0.5 | Audit groups | Ensure that your [groups](https://bitwarden.com/help/about-groups/) are assigned to the right collections before assigning more users. |
 
 Additionally, now is a good time to check the privileges you're granting to individual users on your administrative team. Defining good practices for member roles and permissions now will make promoting users easier once you begin onboarding more employees:
@@ -31245,7 +31345,7 @@ This guide is designed by our Product, Implementation, and Sales specialists at 
 | **Self-hosting only** Download a license file for your self-hosted installation | Organization Owner | If you're self-hosting Bitwarden, a license file enables Enterprise functionality and the right number of seats for your instance. | [License Paid Features](https://bitwarden.com/help/licensing-on-premise/#organization-license/) | 0.1 |
 | **Self-hosting only** Install self-hosted instance | Organization Owner / IT Team | Setup your Bitwarden server. We recommend deploying on Linux for optimal performance and lowest total cost of ownership. | [Install and Deploy](https://bitwarden.com/help/install-on-premise/) | 2.5 |
 | Add administrators | Organization Owners + Admins | Onboard [Admins](https://bitwarden.com/help/user-types-access-control/) to Bitwarden, who can manage *most *Organization structures. We also recommend adding a second Owner for redundancy. | [User Management](https://bitwarden.com/help/managing-users/) | 0.2 |
-| Create Collections for vault items | Organization Owners + Admins | Collections gather items for secure sharing with Groups of users. | [Collections](https://bitwarden.com/help/about-collections/) | 0.25 |
+| Create Collections for vault items | Organization Owners + Admins | Collections gather items for secure sharing with Groups of users. | [Collections](https://bitwarden.com/help/about-shared-folders/) | 0.25 |
 | Create Groups to assign users to | Organization Owners + Admins | Groups gather users for scalable assignment of permissions and access to Collections. If you decide to sync Groups and users from your Identity Provider or Directory Service, you may need to reconfigure user and Group assignments later. | [Groups](https://bitwarden.com/help/about-groups/) | 0.25 |
 | Assign Groups to Collections | Organization Owners + Admins | Assign Groups to Collections, making shared items available to supersets of users. | [Collections Assignment](https://bitwarden.com/help/about-groups/#edit-collections-assignments/) | 0.25 |
 | Share items to Collections | Organization Owners + Admins | [Add items manually](https://bitwarden.com/help/sharing/#create-an-organization-item/) or [import data](https://bitwarden.com/help/import-to-org/) from another password management application. | [Sharing](https://bitwarden.com/help/sharing/) [Import to an Organization](https://bitwarden.com/help/import-to-org/) | 0.25 |
@@ -31274,7 +31374,7 @@ When evaluating Bitwarden Password Manager be sure to also review the features h
 | **Operational Efficiency** | | |
 | Assign an item to multiple collections | In the admin console, go to Collections, choose any vault item, and click on the three dot menu > Collections. Use the check boxes to add that item to as many collections as you like. Navigate to the collections you assigned the item to and see it there. Make a change to the item, such as the name, and note that the update is reflected in all the other collections the item is assigned to. This makes updating or deleting an item easy and instant, with no need to duplicate items to have it available to multiple user groups. | [Scalable sharing in Bitwarden](https://bitwarden.com/resources/best-for-businesses-the-bitwarden-scalable-sharing-model/) [Move an item between collections](https://bitwarden.com/help/about-collections/#move-an-item-between-collections/) |
 | Offboard a user and regain access to their vault items items | Ensure you have the Centralize organization ownership policy turned on. Log into a test user account and create and store vault items in their My items folder. From an admin account, delete the user from your organization. Notice that their My items folder is now accessible to admins from the Collections pane in the Admin console. This ensures that critical business logins can be retired or reassigned when a user leaves the organization. This is a critical component of credential lifecycle management. | [Centralized ownership in Bitwarden](https://bitwarden.com/resources/best-for-businesses-centralized-ownership-in-bitwarden/) [Centralize organization ownership](https://bitwarden.com/help/policies/#centralize-organization-ownership/) |
-| Restore a deleted item | As a test user, create an item in a shared collection, then delete it. As an admin, navigate to the admin console, go to Collections > Trash, find the item and restore it. Note that it gets restored to the same collections that it was originally assigned to and users immediately regain access to the item. | [Managing collections](https://bitwarden.com/help/about-collections/) |
+| Restore a deleted item | As a test user, create an item in a shared collection, then delete it. As an admin, navigate to the admin console, go to Collections > Trash, find the item and restore it. Note that it gets restored to the same collections that it was originally assigned to and users immediately regain access to the item. | [Managing collections](https://bitwarden.com/help/about-shared-folders/) |
 | Use Account Recovery to test business continuity flows | As a test, begin the account recovery process for an enrolled user. Create a new master password for the user. Send that new master password to the user in a secure channel, such as through a Bitwarden Send, so they can log in and create a new master password. **Note:** in cases where access to the account is needed, the admin can use the new master password to log in and access stored individual vault items. This simple, streamlined process makes it easy to reset account passwords or gain access to accounts for separated employees. | [Account recovery](https://bitwarden.com/help/account-recovery/) |
 | Nested collection | Create a nested collection - one collection within another. In the Admin Console, open a parent collection, and from the New dropdown select Collection. The nested collection is for display purposes for organizing the vault and will not inherit permissions from the parent collection. This prevents accidental access and ensures all access to vault items is intentional. | [Nested collections](https://bitwarden.com/help/about-collections/#nested-collections/) |
 | **Platform Flexibility** | | |
@@ -31542,9 +31642,9 @@ Organizations relate Bitwarden users and vault items together for [secure sharin
 
 ![Client organization vault ](https://bitwarden.com/assets/5fXREt9aHmnVgLLRPBs8yg/dbecd580231e8ea2f4eec2be224a1e64/2025-02-25_15-20-08.png)
 
-Members of a client organization (such as your customer's end-users) will find shared items in their **Vaults** view alongside individually-owned items, as well as several methods for filtering the item list to only organization items or items in particular [collections](https://bitwarden.com/help/about-collections/):
+Members of a client organization (such as your customer's end-users) will find shared items in their **Vaults** view alongside individually-owned items, as well as several methods for filtering the item list to only organization items or items in particular [collections](https://bitwarden.com/help/about-shared-folders/):
 
-![Organization-enabled vault](https://bitwarden.com/assets/4D2tlh9YKPzDY20SYGVKcG/dff56b66549d29405b1af211860f698e/2024-12-03_14-07-28.png)
+![Access a shared vault](https://bitwarden.com/assets/4D2tlh9YKPzDY20SYGVKcG/f4278fb2fb94bd4dc358b5bacb00c9ce/2026-10-05_11-42-22.png)
 
 Once you have [contacted us](https://bitwarden.com/contact/) and been setup with a Provider by a member of the Bitwarden team, [start a client organization](https://bitwarden.com/help/client-org-setup/).
 ---
@@ -32078,7 +32178,7 @@ Bitwarden believes source code transparency is an absolute requirement for secur
 
 #### Security
 
-- ⭐ **Encryption updates for new users**: Starting with version 2026.11.0, new Bitwarden accounts will use updated encryption algorithms for vault data, public-key encryption, and digital signatures. Existing users will be migrated in a future release version. **A new version of the**[**whitepaper**](https://bitwarden.com/help/bitwarden-security-white-paper/)**will be published when this begins rolling out to new users**.
+- ⭐ **Encryption updates for new users**: Starting with version 2026.11.0, new Bitwarden accounts will use [updated encryption algorithms](https://bitwarden.com/help/bitwarden-security-white-paper/#account-encryption-versions/) for vault data, public-key encryption, and digital signatures. Existing users will be migrated in a future release version. **A new version of the**[**whitepaper**](https://bitwarden.com/help/bitwarden-security-white-paper/)**will be published when this begins rolling out to new users**.
 
 ## 2026.10.1
 
@@ -32157,7 +32257,7 @@ Bitwarden believes source code transparency is an absolute requirement for secur
 
 #### Password Manager
 
-- ⭐ **Action bar on desktop**: The action bar is now available on the Bitwarden desktop app. Use the action bar to perform bulk vault activities such as [assigning item(s)](https://bitwarden.com/help/sharing/) to a [collection](https://bitwarden.com/help/about-collections/) or [folder](https://bitwarden.com/help/folders/), and [archiving](https://bitwarden.com/help/managing-items/#archive/) vault items.
+- ⭐ **Action bar on desktop**: The action bar is now available on the Bitwarden desktop app. Use the action bar to perform bulk vault activities such as [assigning item(s)](https://bitwarden.com/help/sharing/) to a [collection](https://bitwarden.com/help/about-shared-folders/) or [folder](https://bitwarden.com/help/folders/), and [archiving](https://bitwarden.com/help/managing-items/#archive/) vault items.
 - **Devices list now available on iOS**: The [Devices list](https://bitwarden.com/help/manage-devices/), used to surface devices that your account has been used on, is now available on iOS.
 - **Import from Delinea**: You can now import `.csv` and `.xml` files from Delinea to quickly transfer your data to Bitwarden.
 
@@ -32699,7 +32799,7 @@ The newest version of Directory Connector includes modernizations and infrastruc
 
 - **Enhanced PIN requirements**: On browser extensions, PINs used for unlock must now be at least 4 characters. This will be updated in other clients in future releases.
 - **Export attachments from web and browser**: On the web app and browser extension, you can now create a `.zip` export that includes file attachments. This will be added to other clients in future releases. Learn more [here](https://bitwarden.com/help/attachments/).
-- **Nested collections in search results**: Nested collections are now included in search results, making it easier to find relevant items. Learn more about collections [here](https://bitwarden.com/help/about-collections/).
+- **Nested collections in search results**: Nested collections are now included in search results, making it easier to find relevant items. Learn more about collections [here](https://bitwarden.com/help/about-shared-folders/).
 
 #### Admin Console
 
@@ -33174,7 +33274,7 @@ This release includes:
 ## 2024.3.1
 
 > [!TIP] Unassigned curfuffle
-> With [recent migrations to a new permissions structure](https://bitwarden.com/help/collection-management/#collection-management-settings/) that brings greater collections management flexibility to your organization, vault items that are not assigned to a specific [collection](https://bitwarden.com/help/about-collections/) are now no longer displayed in your Password Manager **All vaults** view. [Learn how to access these items](https://bitwarden.com/help/unassigned-vault-items-moved-to-admin-console/).
+> With [recent migrations to a new permissions structure](https://bitwarden.com/help/collection-management/#collection-management-settings/) that brings greater collections management flexibility to your organization, vault items that are not assigned to a specific [collection](https://bitwarden.com/help/about-shared-folders/) are now no longer displayed in your Password Manager **All vaults** view. [Learn how to access these items](https://bitwarden.com/help/unassigned-vault-items-moved-to-admin-console/).
 
 This release includes:
 
@@ -33795,7 +33895,7 @@ Offline devices cache a read-only copy of data, including organization items. So
 
 ## What happens to removed members' data
 
-Organizations own all [collections](https://bitwarden.com/help/about-collections/). When you remove the only member with full [Manage collection permission](https://bitwarden.com/help/collection-permissions/) to a collection, owners and admins can grant a current member [access to the collection](https://bitwarden.com/help/assign-users-to-collections/#assign-access-to-un-managed-collections/).
+Organizations own all [collections](https://bitwarden.com/help/about-shared-folders/). When you remove the only member with full [Manage collection permission](https://bitwarden.com/help/collection-permissions/) to a collection, owners and admins can grant a current member [access to the collection](https://bitwarden.com/help/assign-users-to-collections/#assign-access-to-un-managed-collections/).
 
 Items saved in My vault are owned by the individual user. When a member is removed from an organization, the user keeps all items in their My vault.
 
@@ -39694,7 +39794,7 @@ Bitwarden provides two methods for sharing a vault item: add it to an organizati
 Sharing using collections requires membership in an [organization](https://bitwarden.com/help/about-organizations/). Using Bitwarden, sharing an item means two things:
 
 - Adding the item to an [organization](https://bitwarden.com/help/about-organizations/). This transfers ownership of the item to the organization you're sharing it with.
-- Adding the item to one or more [collections](https://bitwarden.com/help/about-collections/). The **Access** settings set on those collections determine who will have access to it.
+- Adding the item to one or more [collections](https://bitwarden.com/help/about-shared-folders/). The **Access** settings set on those collections determine who will have access to it.
 
 Sharing with collections requires organization membership.
 
@@ -39771,8 +39871,8 @@ The previously described method is the most universal and simplified, however th
 
 - **Share from the Admin Console**: As mentioned previously, organization [owners, admins, and some custom users](https://bitwarden.com/help/user-types-access-control/) can streamline sharing by doing so directly from the Admin Console:
 
-![Assign to collections in bulk](https://bitwarden.com/assets/1u6EPNgAlCnvC9DcmUIosQ/e403afa9610a8fc26176d9f4223d8392/Assign_to_collections_in_bulk_edited.png)
-*Assign to collections in bulk*
+![Assign to shared folders in bulk](https://bitwarden.com/assets/1u6EPNgAlCnvC9DcmUIosQ/dc20796df6350c58c981e7da60bf0268/Assign_to_Shared_folder.png)
+*Assign to shared folders in bulk*
 - **Edit an item directly**: If you need to make changes to an individual item prior to sharing it, open the item and, in the **Edit** view, use the **Owner**and **Collections** dropdowns to choose who to share it with while you're making the necessary changes:
 
 ![Change item ownership](https://bitwarden.com/assets/34zUaUOVRSXEv90fQiq5mD/e1e41fb5b40e3efcd974c770b101ad55/2025-01-28_10-40-03.png)
@@ -41321,12 +41421,12 @@ Synchronized unlock is supported on Windows, macOS, and Linux:
 |------|------|------|
 | Chrome | Yes | Yes |
 | Edge | Yes | Yes |
+| Firefox | Yes | No |
 | Safari | No | No |
 
 The following platforms are not currently supported:
 
 - Browsers installed as a Snap on Linux
-- The desktop app, when installed from the Microsoft Store
 - Safari
 - The Bitwarden CLI
 - Mobile apps
@@ -41563,7 +41663,7 @@ into:
 
 ![Migration Import Example](https://bitwarden.com/assets/6urMdzaW8jsmnGIXB4L1o2/681eccdc161cae3d944c4b2a658e814b/bw-import.png)
 
-Collections can be shared with both groups and Individual users. Limiting the number of individual users that can access a collection will make management more efficient for administrators. Learn more [here](https://bitwarden.com/help/about-collections/).
+Collections can be shared with both groups and Individual users. Limiting the number of individual users that can access a collection will make management more efficient for administrators. Learn more [here](https://bitwarden.com/help/about-shared-folders/).
 
 ### Groups
 
@@ -42245,7 +42345,7 @@ URL: https://bitwarden.com/help/unassigned-vault-items-moved-to-admin-console/
 ---
 # Unassigned vault items moved to Admin Console
 
-With [recent migrations to a new permissions structure](https://bitwarden.com/help/collection-management/#collection-management-settings/) that brings greater collections management flexibility to your organization, vault items that are not assigned to a specific [collection](https://bitwarden.com/help/about-collections/) are now no longer displayed in your Password Manager **All vaults** view.
+With [recent migrations to a new permissions structure](https://bitwarden.com/help/collection-management/#collection-management-settings/) that brings greater collections management flexibility to your organization, vault items that are not assigned to a specific [collection](https://bitwarden.com/help/about-shared-folders/) are now no longer displayed in your Password Manager **All vaults** view.
 
 **You haven't lost access to these items!** You can assign these items to collections so that they will be displayed in the **All vaults** view.
 
@@ -42264,8 +42364,8 @@ To view these items and assign them to collections in-bulk:
 *Unassigned vault items*
 3. Select your unassigned vault items and use the action bar to **Assign to collections:**
 
-![Assign to collections in bulk](https://bitwarden.com/assets/1u6EPNgAlCnvC9DcmUIosQ/e403afa9610a8fc26176d9f4223d8392/Assign_to_collections_in_bulk_edited.png)
-*Assign to collections in bulk*
+![Assign to shared folders in bulk](https://bitwarden.com/assets/1u6EPNgAlCnvC9DcmUIosQ/dc20796df6350c58c981e7da60bf0268/Assign_to_Shared_folder.png)
+*Assign to shared folders in bulk*
 4. From the dialogue window, use the drop down to choose the collection(s) to assign these vault items to. Once you've chosen your collection(s), select **Assign**.
 
 As long as you have permission to view the collection(s) and the vault items therein, those items will once again be displayed in your **All vaults** view. If you can’t see those items in your **All vaults** view, double check which permissions you have to the collection(s) in question.
@@ -42661,7 +42761,7 @@ Complete the following steps to start your organization:
 
 1. Log in to the Bitwarden web app and select the **New organization**button:
 
-![New organization](https://bitwarden.com/assets/3eSqWiTIuPSFxXdo5AAjT9/248b0fa7bb381add0d71682acd244a63/2024-12-03_13-57-58.png)
+![Add a plan](https://bitwarden.com/assets/3eSqWiTIuPSFxXdo5AAjT9/a56345c66867dc93f60cf4c7bb655534/2026-10-05_11-57-32.png)
 2. On the New Organization screen, enter an **Organization name** for your new organization and the **Billing email** we can reach you at.
 
 > [!NOTE] Paid org trials
@@ -43043,7 +43143,7 @@ The following tables list the permissions for each default member role. **Custom
 
 ### Items and collections
 
-While every member role can save new items in **My vault** or [My Items](https://bitwarden.com/help/my-items/), access to [collections](https://bitwarden.com/help/about-collections/) is determined by three types of permissions that interact.
+While every member role can save new items in **My vault** or [My Items](https://bitwarden.com/help/my-items/), access to [collections](https://bitwarden.com/help/about-shared-folders/) is determined by three types of permissions that interact.
 
 > [!NOTE] Roles, settings, and permissions overview
 > These member permissions work together to determine collection access:

@@ -50,12 +50,12 @@ Synchronized unlock is supported on Windows, macOS, and Linux:
 |------|------|------|
 | Chrome | Yes | Yes |
 | Edge | Yes | Yes |
+| Firefox | Yes | No |
 | Safari | No | No |
 
 The following platforms are not currently supported:
 
 - Browsers installed as a Snap on Linux
-- The desktop app, when installed from the Microsoft Store
 - Safari
 - The Bitwarden CLI
 - Mobile apps

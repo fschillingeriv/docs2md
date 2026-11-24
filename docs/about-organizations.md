@@ -8,11 +8,11 @@ URL: https://bitwarden.com/help/about-organizations/
 
 Organizations relate Bitwarden users and vault items together for [secure sharing](https://bitwarden.com/help/sharing/) of logins, notes, cards, and identities. Organizations have a unique view, the Admin Console, where [administrators](https://bitwarden.com/help/user-types-access-control/) can manage the organization's items and members, run reporting, and configure organization settings:
 
-![Free organization Admin Console](https://bitwarden.com/assets/hzBuypc5ISzqC3jUmYbea/edcb03ce3d3071cea4f9afb6c7f8eca9/2024-12-03_13-46-09.png)
+![Admin Console in dropdown](https://bitwarden.com/assets/hzBuypc5ISzqC3jUmYbea/b9cc66b907935cc98349964d1d22105f/Admin_Console.png)
 
-Members of an organization will find shared items in their **Vaults** view alongside personal items, as well as several methods for filtering the item list to only organization items or items in particular [collections](https://bitwarden.com/help/about-collections/):
+Members of an organization will find shared items in their **Vaults** view alongside personal items, as well as several methods for filtering the item list to only organization items or items in particular [collections](https://bitwarden.com/help/about-shared-folders/):
 
-![Organization-enabled vault](https://bitwarden.com/assets/4D2tlh9YKPzDY20SYGVKcG/dff56b66549d29405b1af211860f698e/2024-12-03_14-07-28.png)
+![Access a shared vault](https://bitwarden.com/assets/4D2tlh9YKPzDY20SYGVKcG/f4278fb2fb94bd4dc358b5bacb00c9ce/2026-10-05_11-42-22.png)
 
 ### Types of organizations
 
@@ -20,10 +20,10 @@ Bitwarden offers a variety of organizations to meet your business's or family's 
 
 | **Type** | **Description** |
 |------|------|
-| Free organizations | Free organizations allow two users to securely share in up to two [collections](https://bitwarden.com/help/about-collections/). |
-| Families organizations | Families organizations allow six users to securely share in unlimited [collections](https://bitwarden.com/help/about-collections/). |
-| Teams organizations | Teams organizations allow unlimited users (billed per user per month) to securely share in unlimited [collections](https://bitwarden.com/help/about-collections/) and offer a suite of operational tools such as [event logs](https://bitwarden.com/help/event-logs/). |
-| Enterprise organizations | Enterprise organizations allow unlimited users (billed per user per month) to securely share in unlimited [collections](https://bitwarden.com/help/about-collections/) and add enterprise-only features such as [login with SSO](https://bitwarden.com/help/about-sso/) and [policies](https://bitwarden.com/help/policies/) to Bitwarden's suite of operational tools. |
+| Free organizations | Free organizations allow two users to securely share in up to two [collections](https://bitwarden.com/help/about-shared-folders/). |
+| Families organizations | Families organizations allow six users to securely share in unlimited [collections](https://bitwarden.com/help/about-shared-folders/). |
+| Teams organizations | Teams organizations allow unlimited users (billed per user per month) to securely share in unlimited [collections](https://bitwarden.com/help/about-shared-folders/) and offer a suite of operational tools such as [event logs](https://bitwarden.com/help/event-logs/). |
+| Enterprise organizations | Enterprise organizations allow unlimited users (billed per user per month) to securely share in unlimited [collections](https://bitwarden.com/help/about-shared-folders/) and add enterprise-only features such as [login with SSO](https://bitwarden.com/help/about-sso/) and [policies](https://bitwarden.com/help/policies/) to Bitwarden's suite of operational tools. |
 
 ### Comparing organizations with premium
 
@@ -41,7 +41,7 @@ Organizations are created and managed from the [web app](https://bitwarden.com/h
 
 1. Select the **New organization** button in the Bitwarden web app:
 
-![New organization](https://bitwarden.com/assets/3eSqWiTIuPSFxXdo5AAjT9/248b0fa7bb381add0d71682acd244a63/2024-12-03_13-57-58.png)
+![Add a plan](https://bitwarden.com/assets/3eSqWiTIuPSFxXdo5AAjT9/a56345c66867dc93f60cf4c7bb655534/2026-10-05_11-57-32.png)
 
 Enter an **Organization name** and a **Billing email** we can reach you at. [Learn what the holder of your billing email is allowed to do](https://bitwarden.com/help/update-billing-info/#update-billing-email/).
 2. **Choose your plan**. Bitwarden offers organizations suited to any need. Check out the [feature-by-feature breakdown](https://bitwarden.com/help/password-manager-plans/#compare-business-plans/) to figure out which is best for you.
@@ -58,7 +58,7 @@ Enter an **Organization name** and a **Billing email** we can reach you at. [Lea
 > [!NOTE] Tip
 > New Families, Teams, and Enterprise organization have a 14 day free trial built in! We won't charge you until your trial is over, and you can cancel your subscription at any time from the organization **Settings** tab.
 
-Once you have created your organization, create a [collection](https://bitwarden.com/help/about-collections/), [invite users](https://bitwarden.com/help/managing-users/), and [start sharing](https://bitwarden.com/help/sharing/).
+Once you have created your organization, create a [collection](https://bitwarden.com/help/about-shared-folders/), [invite users](https://bitwarden.com/help/managing-users/), and [start sharing](https://bitwarden.com/help/sharing/).
 
 ## Collections and groups
 
@@ -72,7 +72,7 @@ Collections are a way to associate and share items, similar to a shared folder. 
 - Areas of responsibility (social media, software development)
 - Functions (compliance reporting, customer outreach)
 
-To get started with collections, see [here](https://bitwarden.com/help/about-collections/).
+To get started with collections, see [here](https://bitwarden.com/help/about-shared-folders/).
 
 #### Groups
 

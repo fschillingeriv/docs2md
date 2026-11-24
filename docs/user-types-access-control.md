@@ -35,7 +35,7 @@ The following tables list the permissions for each default member role. **Custom
 
 ### Items and collections
 
-While every member role can save new items in **My vault** or [My Items](https://bitwarden.com/help/my-items/), access to [collections](https://bitwarden.com/help/about-collections/) is determined by three types of permissions that interact.
+While every member role can save new items in **My vault** or [My Items](https://bitwarden.com/help/my-items/), access to [collections](https://bitwarden.com/help/about-shared-folders/) is determined by three types of permissions that interact.
 
 > [!NOTE] Roles, settings, and permissions overview
 > These member permissions work together to determine collection access:
