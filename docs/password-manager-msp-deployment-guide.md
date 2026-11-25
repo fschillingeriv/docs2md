@@ -45,7 +45,7 @@ Define technical requirements and onboarding strategy for your customer's Bitwar
 | 4 | Provisioning strategy | Select provisioning strategy like SCIM, directory connector, or manual provisioning. | [Managing users](https://bitwarden.com/help/managing-users/#add-new-members/) | 0.25 |
 | 5 | User identification | Identify users, teams, or departments for rollout groups | | 0.25 |
 | 6 | Training strategy | Identify groups and internal advocates who will attend training. Example: end users, service desk, admins | | 0.5 |
-| 7 | Document collection (sharing) strategy | Determine how collections will be configured. Considerations include: Will users be allowed to create collections? Will collections be configured by department, project, function? Will data be imported from another application, which often defines structure? Do Admin and Owner users get access to all shared items, or only the Managers of delegated Collections? | [About collections](https://bitwarden.com/help/about-collections/) | 1 |
+| 7 | Document collection (sharing) strategy | Determine how collections will be configured. Considerations include: Will users be allowed to create collections? Will collections be configured by department, project, function? Will data be imported from another application, which often defines structure? Do Admin and Owner users get access to all shared items, or only the Managers of delegated Collections? | [About collections](https://bitwarden.com/help/about-shared-folders/) | 1 |
 | 8 | Policy planning | Select policies to be configured at launch | [Policies](https://bitwarden.com/help/policies/) | 0.5 |
 | 9 | Rollout timeline | Determine invitation and onboarding mechanisms and timing | | 0.5 |
 | 10 | Internal communication | Create internal messaging or memo about Bitwarden rollout. Review Bitwarden templates to get a sense of the communications | [Welcome email templates](https://bitwarden.com/help/welcome-email-templates/) | 1 |
@@ -75,7 +75,7 @@ Deploy Bitwarden across your customer's teams and functions.
 | Step | Topic | Action | Resources | Duration (hours) |
 |------|------|------|------|------|
 | 22 | Technical cadence meeting | Plan implementation phase 3 with client | | 0.5 |
-| 23 | Add items to collections | Add items manually to production collections or import data from another password management application | [About collections](https://bitwarden.com/help/about-collections/) | 0.25 |
+| 23 | Add items to collections | Add items manually to production collections or import data from another password management application | [About collections](https://bitwarden.com/help/about-shared-folders/) | 0.25 |
 | 24 | Enterprise policies | Enterprise Policies can be used to tailor your Bitwarden Organization to fit your security needs. Enable and configure desired policies before user onboarding begins | [Policies](https://bitwarden.com/help/policies/) | 0.1 |
 | 25 | Centralize organization ownership | To take full advantage of reporting like Access Intelligence, consider turning on the Centralize organization ownership policy. This ensures all items saved to Bitwarden are owned by the organization. | [Centralize organization ownership ](https://bitwarden.com/help/policies/#centralize-organization-ownership/) | 0.1 |
 | 26 | Login with SSO | If applicable, configure Bitwarden to authenticate using your SAML 2.0 or OIDC Identity Provider | [About SSO](https://bitwarden.com/help/about-sso/) | 1.5 |

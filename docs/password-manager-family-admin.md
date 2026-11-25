@@ -25,7 +25,7 @@ During sign-up, you'll create a master password for logging in to Bitwarden. It'
 
 [Create your organization](https://bitwarden.com/help/about-organizations/#create-an-organization/) today by selecting the **New organization** button in the Bitwarden web app:
 
-![New organization](https://bitwarden.com/assets/3eSqWiTIuPSFxXdo5AAjT9/248b0fa7bb381add0d71682acd244a63/2024-12-03_13-57-58.png)
+![Add a plan](https://bitwarden.com/assets/3eSqWiTIuPSFxXdo5AAjT9/a56345c66867dc93f60cf4c7bb655534/2026-10-05_11-57-32.png)
 
 ### Or join an existing organization (1 min)
 
@@ -35,15 +35,15 @@ If your organization has already been created, ask the other member of your orga
 
 Once created, you'll land in the Admin Console, which is the central hub for all things sharing and organization administration. As the organization owner, you'll be able to see your **Vault**items and [collections](https://bitwarden.com/help/getting-started-organizations/#get-to-know-collections/), to manage **Members,** run **Reports**, change **Billing**settings, and configure other organization **Settings**:
 
-![Free organization Admin Console](https://bitwarden.com/assets/hzBuypc5ISzqC3jUmYbea/edcb03ce3d3071cea4f9afb6c7f8eca9/2024-12-03_13-46-09.png)
+![Admin Console in dropdown](https://bitwarden.com/assets/hzBuypc5ISzqC3jUmYbea/b9cc66b907935cc98349964d1d22105f/Admin_Console.png)
 
 ### Managing vault items and collections (3 min)
 
 As an owner or admin, you might be responsible for managing access to **vault items**, like shared credentials, for your family. You can create directly from the web app and assign them to collections in order to share them with your family: 
 
-![Assign to collections in bulk](https://bitwarden.com/assets/1u6EPNgAlCnvC9DcmUIosQ/e403afa9610a8fc26176d9f4223d8392/Assign_to_collections_in_bulk_edited.png)
+![Assign to shared folders in bulk](https://bitwarden.com/assets/1u6EPNgAlCnvC9DcmUIosQ/dc20796df6350c58c981e7da60bf0268/Assign_to_Shared_folder.png)
 
-Speaking of [**collections**](https://bitwarden.com/help/about-collections/), they're an important construct for grouping together related logins, notes, cards, and identities for secure sharing with your organization:
+Speaking of [**collections**](https://bitwarden.com/help/about-shared-folders/), they're an important construct for grouping together related logins, notes, cards, and identities for secure sharing with your organization:
 
 - Organizations can define access to collections, allowing users to access only the items they need.
 - Items stored in an organization's collections(s) do not belong to any individual user, but rather to the organization.
@@ -56,7 +56,7 @@ Speaking of [**collections**](https://bitwarden.com/help/about-collections/), th
 
 As an owner or admin, you might be responsible for managing members of your family more broadly. Members can be added to your organization directly from the Admin Console's **Members** page ([learn more](https://bitwarden.com/help/managing-users/#invite/)):
 
-![Invite member to an organization](https://bitwarden.com/assets/7AJjR4oqEnCH3A89YYoWpH/498d594fa9703bee9c5f49e2af9f83d0/Invite_member_to_an_organization.png)
+![Invite a member](https://bitwarden.com/assets/7AJjR4oqEnCH3A89YYoWpH/d65070b547df1c2338723f2a3290e809/2026-10-13_16-48-57.png)
 
 ### Help your family stay protected (3 min)
 
@@ -69,13 +69,8 @@ Now that you're setup to securely share data with your family through Bitwarden,
 
 ### Web App (1 min)
 
-[![Vimeo Video](https://vumbnail.com/1145638406.jpg)](https://vimeo.com/1145638406)
-*[Watch on Vimeo](https://vimeo.com/1145638406)*
-
-**Video Chapters:**
-Learn how to import passwords into your organization using the Admin Console in the Bitwarden Web App.
-
-[Embedded content componentCtaLink]
+[![Vimeo Video](https://vumbnail.com/1246397580.jpg)](https://vimeo.com/1246397580)
+*[Watch on Vimeo](https://vimeo.com/1246397580)*
 
 ### Browser Extension (1 min)
 
@@ -84,6 +79,11 @@ Learn how to import passwords into your organization using the Admin Console in 
 
 **Video Chapters:**
 Learn [how to import](https://bitwarden.com/help/import-data/#tab-browser-extension-5ALQx9afSqWXX9jfXsY5sb/) your passwords and other data with the Bitwarden Browser Extension. 
+
+### Desktop (1 min)
+
+[![Vimeo Video](https://vumbnail.com/1246397600.jpg)](https://vimeo.com/1246397600)
+*[Watch on Vimeo](https://vimeo.com/1246397600)*
 
 ### Mobile app - Includes direct import/export on iOS for compatible apps (1 min)
 

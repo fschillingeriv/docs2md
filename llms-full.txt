@@ -5149,17 +5149,17 @@ URL: https://bitwarden.com/help/bitwarden-glossary/
 |   Account switching | The Bitwarden feature for desktop and mobile clients that enables you to easily switch between multiple accounts, such as your personal or work accounts. [<u>Learn more</u>](https://bitwarden.com/help/account-switching/).  |
 |   Personal account | A personal Bitwarden account is the record defined by your username and master password (which only you know) that is not associated with an Organizational vault or related to a company or business entity. A personal account is generally set up with a personal email address and contains vault items over which only you have ownership and control. |
 |   Business account | A business Bitwarden account is the record defined by your username and master password (which only you know) that is associated with an Organization related to a company or business entity. A business account is generally set up with a business email address. A business account is governed by the associated organization. Any vault items or secrets contained within a business account should be considered proprietary to the related company or business entity. |
-| Admin | A user role within a Bitwarden Organization that has elevated permissions to manage users, collections, and organization settings. Admins can perform most administrative tasks but have more restrictions than Owners, such as not being able to manage billing or delete the organization. |
-| Admin Console | The administrative interface for managing a Bitwarden Organization. The Admin Console allows Owners and Admins to manage members, collections, groups, policies, integrations, billing, and other organization-wide settings. |
+| Admin | A user role within a Bitwarden Organization that has elevated permissions to manage users, shared folders, and organization settings. Admins can perform most administrative tasks but have more restrictions than Owners, such as not being able to manage billing or delete the organization. |
+| Admin Console | The administrative interface for managing a Bitwarden Organization. The Admin Console allows Owners and Admins to manage members, shared folders, groups, policies, integrations, billing, and other organization-wide settings. |
 | API key | The application programming interface (API) key is a specific identifying code for a user or program. The API key can be used to integrate other applications with Bitwarden for the uses of automation, monitoring, and more. The API key is a sensitive secret and should be handled carefully. |
 | Bitwarden Authenticator | A standalone mobile application that generates time-based one-time passwords (TOTP) for two-factor authentication. Bitwarden Authenticator can sync verification codes with Bitwarden Password Manager and works independently to secure accounts across any service. [Learn More.](https://bitwarden.com/products/authenticator/) |
 | Clients / Bitwarden client | The client, or client application, is the application that logs into Bitwarden. This includes the web, mobile, and desktop apps, the Bitwarden CLI, and browser extensions. Clients may be downloaded from the [<u>Downloads page</u>](https://bitwarden.com/download/). |
 | Claimed domains | The process of an organization proving their ownership of a specific internet domain (eg. mycompany.com). Domain verification allows for additional features to be activated, such as users being able to skip inputting the SSO identifier during the login process. [<u>Learn more.</u>](https://bitwarden.com/help/claimed-domains/) |
 | Cross-platform | The ability to access Bitwarden across multiple operating systems and devices including Windows, macOS, Linux, iOS, Android, and web browsers. Cross-platform compatibility ensures users can securely access their vault data from any device. |
 | Directory Connector | An application to sync users and groups from a directory service to a Bitwarden Organization. The Bitwarden Directory Connector automatically provisions and deprovisions users, groups, and group associations from the source directory. [<u>Learn more.</u>](https://bitwarden.com/help/directory-sync-desktop/#sync-with-directory-connector/) |
-| Groups | A set of Organization members. Groups relate users together, and provide a scalable way to assign permissions, such as access to Collections, projects, or secrets, as well as permissions within each separate Collection. When provisioning new users, add them to a Group to have them automatically inherit that Group’s configured permissions. |
+| Groups | A set of Organization members. Groups relate users together, and provide a scalable way to assign permissions, such as access to shared folders, projects, or secrets, as well as permissions within each separate shared folder. When provisioning new users, add them to a Group to have them automatically inherit that Group’s configured permissions. |
 | Master password | Also known as a Bitwarden password, main password, account password, or vault password. The primary method (or key) for accessing your Bitwarden account and data, the master password is used both for authenticating your identity to the Bitwarden service and for decrypting your sensitive data such as vault items or secrets. Bitwarden encourages users to establish one that is memorable, strong, and unique in that it is used only for Bitwarden. *In 2021, Bitwarden introduced Account Recovery Administration (formerly Admin Password Reset), which enables Enterprise users and organizations to implement a policy that allows Administrators and Owners to reset master passwords for enrolled users. *[*<u>Learn more.</u>*](https://bitwarden.com/help/master-password/) |
-| Organization | An entity (company, institution, group of people) that relates Bitwarden users to shared Organization data such as logins within an Organization vault or a Secrets Manager Project for secure sharing of items. |
+| Organization | An entity (company, institution, group of people) that relates Bitwarden users to shared Organization data such as logins within an shared vault or a Secrets Manager Project for secure sharing of items. |
 | Owner | The highest-level user role within a Bitwarden Organization with full administrative control. Owners can manage all aspects of the organization including billing, user roles, policies, and can delete the organization. Organizations can have multiple Owners for continuity. |
 | Plan | Plans define the services that Bitwarden provides through licensing, including available features and number of users able to use the product. There are multiple types of pre-defined plans available for individuals or organizations to subscribe to. |
 | Policies | Policies are organization-wide controls that help an administrator keep a company secure by enabling additional settings for how their members (also called end users) use Bitwarden. These policies ensure a uniform standard of security. [<u>Learn more.</u>](https://bitwarden.com/help/policies/) |
@@ -5179,16 +5179,16 @@ URL: https://bitwarden.com/help/bitwarden-glossary/
 | Autofill | A software feature that automatically enters previously stored information into a form field. Using Bitwarden, you can autofill logins via browser extensions and mobile devices, and autofill cards and identities via browser extensions. [Learn more.](https://bitwarden.com/help/getting-started-browserext/#auto-fill-a-login/) |
 | Bitwarden Send | A feature for securely transmitting sensitive information to anyone, whether they have a Bitwarden account or not. Send allows users to share text or files with end-to-end encryption, expiration dates, password protection, and automatic deletion options. [Learn more.](https://bitwarden.com/products/send/) |
 | Biometric Unlock | An authentication method that uses biological characteristics such as fingerprint, facial recognition, or other biometric data to unlock your Bitwarden vault. Biometric unlock provides convenient access while maintaining security, and is available after initial login with your master password. |
-| Collections | A unit to store one or more vault items together (logins, notes, cards, and identities for secure sharing) by a business within a Bitwarden Organization. [Learn more.](https://bitwarden.com/help/about-shared-folders/) |
+| Shared folders (formerly Collections) | A unit to store one or more vault items together (logins, notes, cards, and identities for secure sharing) by a business within a Bitwarden Organization. [Learn more.](https://bitwarden.com/help/about-shared-folders/) |
 | Emergency Access | A premium feature that allows trusted emergency contacts to request access to your vault in urgent situations. After a user-defined waiting period, the emergency contact can either view vault items or take over the account, depending on the level of access granted. |
-| Individual vault / My Items | The Individual vault, labeled as My Items, is the protected area for every user to store unlimited logins, notes, cards, and identities. Users can access their Bitwarden Individual vault on any device and platform. **Within a business context** For users that are part of a Bitwarden Teams or Enterprise plan, an Individual vault is connected to their work email address. Individual vaults are often associated with, but separate from, an Organization vault. Note: the Individual vault / My Items location may be moved to be within the Organization vault with an enterprise policy. **Within a personal context** For users that are part of a Bitwarden personal or families plan, an Individual vault is connected to their personal email address. If part of a families plan or free two-person organization, the Individual vault remains separate from the Organization vault, but both are accessible by the user. Bitwarden recommends associating work email addresses with Teams and Enterprise Organizations, and personal email addresses with families organizations. |
+| Individual vault / My Items | The Individual vault, labeled as My Items, is the protected area for every user to store unlimited logins, notes, cards, and identities. Users can access their Bitwarden Individual vault on any device and platform. **Within a business context** For users that are part of a Bitwarden Teams or Enterprise plan, an Individual vault is connected to their work email address. Individual vaults are often associated with, but separate from, a shared vault owned by the organization. Note: the Individual vault / My Items location may be moved to be within the organization's shared vault with an enterprise policy. **Within a personal context** For users that are part of a Bitwarden personal or families plan, an Individual vault is connected to their personal email address. If part of a families plan or free two-person organization, the Individual vault remains separate from the shared vault, but both are accessible by the user. Bitwarden recommends associating work email addresses with Teams and Enterprise Organizations, and personal email addresses with families organizations. |
 | Inline Autofill | A feature that displays suggested vault items directly within fields on web pages, such as username and password, allowing users to fill credentials without opening the Bitwarden extension. Inline autofill provides a streamlined experience by showing relevant logins contextually where they're needed. |
 | Integrated TOTP | The built-in authenticator within Bitwarden Password Manager that generates time-based one-time passwords (TOTP) for two-step login. Integrated TOTP allows Premium and Organization users to store and autofill verification codes directly from their vault items without needing a separate authenticator app. |
 | Items / Vault items | Items are the individual entries that can be saved and shared in Bitwarden Password Manager such as logins, notes, cards, and identities. |
 | Lock / Locked | A vault state where the user remains logged in, but the vault data is encrypted on the device and inaccessible until unlocked. Unlock methods can use the master password, PIN, or biometrics. Locking provides security during periods of inactivity without requiring full re-authentication to the server. |
 | Logged out | A vault state where the user is completely disconnected from the Bitwarden service and must re-enter their email, master password, and two-step login to access their vault. Logging out removes all vault data from the device. |
 | Organization member / Members | An end user such as an employee or family member that has access to shared Organization items within their vaults, alongside individual items within their individual vault. |
-| Organization vault | The protected area for shared items. Every user (also called a “member”) who is part of an Organization can find shared items in their vault view, alongside individually owned items. Organization vaults allow administrators and owners to manage the Organization’s items, users, and settings. |
+| Shared vault (formerly Organization vault) | The protected area for shared items owned by the organization. Every user (also called a “member”) who is part of an organization can find shared items in their vault view, alongside individually owned items. |
 | Two-step login / Two-factor authentication | An additional layer of security during the login process that requires a second form of verification beyond the master password. Two-step login methods include authenticator apps, email, hardware security keys, and other options to protect against unauthorized access even if the master password is compromised. |
 | URI (Uniform Resource Identifier) | The address or identifier associated with a vault item that tells Bitwarden where and when to offer autofill. URIs can be website URLs, mobile app package names, or custom identifiers, and can use different match detection methods to control autofill behavior. |
 | Vault / Vaults view | The secure storage area that provides a unified interface and tight access control to any item. |
@@ -6244,7 +6244,7 @@ When a recovery action is taken:
 
 1. The organization**RSA Private Key** is decrypted with the **Organization Symmetric Key**.
 2. The user's **Account Recovery Key** is decrypted with the decrypted **RSA Private Key**, resulting in the **User Symmetric Key** (referred to as "account encryption key" in-product).
-3. The **User Symmetric Key** is encrypted for the new **Master Password**. Similar to a standard password change, The server-stored encrypted account encryption key, and server authentication hash are replaced.
+3. The **User Symmetric Key** is encrypted for the new **Master Password**. Similar to a standard password change, the server-stored encrypted account encryption key, and server authentication hash are replaced.
 
 ## End-to-end encryption
 
@@ -6333,7 +6333,7 @@ When the new user logs in to their account, the client application uses the decr
 Vault data is protected from brute-force attacks through a key derivation function (KDF) that secures both authentication and decryption with your master password. 
 
 - **Encryption version 1 accounts** use PBKDF2 with 600,000 iterations.
-- **Encryption version 2 accounts** use Argon2id with 6 iterations and 32 MiB of memory, which provides stronger protection through it's memory hard design.
+- **Encryption version 2 accounts** use Argon2id with 6 iterations and 32 MiB of memory, which provides stronger protection through it's memory-hard design.
 
 Both configurations exceed OWASP recommendations and are updated as standards evolve. 
 
@@ -6587,7 +6587,7 @@ This section will cover the measures taken to ensure that data remains secure:
 
 ### How vault data is encrypted
 
-All vault data (logins, passkeys, cards, identities, notes, and secrets) is protected with end-to-end-encryption. Data that you choose to store in Bitwarden is first stored as an object called a Cipher. Ciphers are encrypted locally when a vault item is created, edited, or imported, using a unique, random, 64-byte **per-vault item key**. Each **per-vault item key** is encrypted with either the **User Symmetric Key** or the **Organization Symmetric Key**, depending on whether the item is individually or organizationally owned, before being sent to Bitwarden servers. These encryption operations are performed entirely on the Bitwarden client application.
+All vault data (logins, passkeys, cards, identities, notes, and secrets) is protected with end-to-end encryption. Data that you choose to store in Bitwarden is first stored as an object called a Cipher. Ciphers are encrypted locally when a vault item is created, edited, or imported, using a unique, random, 64-byte **per-vault item key**. Each **per-vault item key** is encrypted with either the **User Symmetric Key** or the **Organization Symmetric Key**, depending on whether the item is individually or organizationally owned, before being sent to Bitwarden servers. These encryption operations are performed entirely on the Bitwarden client application.
 
 When a user logs in to Bitwarden, the client gains access to their **User Symmetric Key** by decrypting their **Protected Symmetric Key** using the **Stretched Master Key**. If they're a member of an organization, the client gains access to the **Organization Symmetric Key** through their **RSA Private Key**. With one of these keys, **per-vault item keys** are locally decrypted and the resultant value is used to decrypt individual or organization vault data.
 
@@ -6644,7 +6644,7 @@ When you use the website or communicate with us (e.g., via email) you will provi
 - Name
 - Business name and address
 - Business telephone number
-- Email address
+- Email addresses
 - IP-address and other online identifiers
 - Any customer testimonial you have given us consent to share.
 - Information you provide to the Site's Interactive Areas, such as fillable forms or text boxes, training, webinars or event registration.
@@ -6718,9 +6718,9 @@ Bitwarden is open source software. All of our source code is hosted on GitHub an
 
 ### Code scanning
 
-In addition to Bitwarden source code being audited by reputable third-party security auditing firms and independent security researchers, Bitwarden source code is scanned by the following set of tools whenever a push is made to any branch in any Bitwarden repository:
+In addition to Bitwarden source code being audited by reputable third-party security auditing firms and independent security researchers, Bitwarden also runs an internal red-teaming program that generates audit reports for resolution. Additionally, Bitwarden source code is scanned by the following set of tools whenever a push is made to any branch in any Bitwarden repository:
 
-- **SonarQube**: Used for code quality analysis to ensure best practices for security, reliability, and maintainability are followed.
+- **Aikido**: Used for security findings, software composition analysis, and code quality analysis to ensure best practices for security, reliability, and maintainability are followed.
 - **Codecov**: Used for test coverage analysis to maximize the amount of code that is included in automated testing.
 - **Linters**: Several security-focused linters are also used to inspect all code changes.
 
@@ -10880,56 +10880,66 @@ This document should be used to provide instructions to your users for signing u
 
 Bitwarden offers free accounts with no limits to the number of devices or number of logins you can use. [Get started today](https://bitwarden.com/go/start-free/).
 
+### Choosing a Bitwarden server
+
+When creating your Bitwarden account, you'll be asked to choose a [server region](https://bitwarden.com/help/server-geographies/): **bitwarden.com** (United States) or **bitwarden.eu** (European Union). This isn't a cosmetic setting; Bitwarden cloud servers are separate and your account only exists in the region where it was created. Your company's Vault will also have its own region, selected the same way when it's set up. When proceeding through the creation process, you'll want to confirm it matches your account's region, even if you plan to [self-host](https://bitwarden.com/help/self-host-bitwarden/) later.
+
 ### Your master password
 
 During sign-up, you'll create a master password for logging in to Bitwarden. It's important that your master password is:
 
 - **Memorable**: Bitwarden employees and systems have **no** knowledge of, way to retrieve, or way to reset your master password. **Do not forget your master password!**
-- **Strong**: A longer, more complex, and less common password is the best way to protect your account. Bitwarden provides a free [password strength testing tool](https://bitwarden.com/password-strength/) to test the strength of some memorable passwords you are considering.
+- **Strong**: A longer, more complex, and unique password is the best way to protect your account. Bitwarden provides a free [password strength testing tool](https://bitwarden.com/password-strength/) to test the strength of some memorable passwords you are considering.
 
 ![Set master password](https://bitwarden.com/assets/2pST1WXY0Xk7GQ4GpwzELn/258a7524e9ecbfe25d2b3a4e455257c0/Set_master_password.png)
 
-### Create an organization (2 min)
+### Add a plan (2 min)
 
-[Create your organization](https://bitwarden.com/help/about-organizations/#create-an-organization/) today by selecting the **New organization** button in the Bitwarden web app:
+[Create your company's Vault](https://bitwarden.com/help/about-organizations/#create-an-organization/) by navigating to **Settings**then **Add plan** in the Bitwarden web app.
 
-![New organization](https://bitwarden.com/assets/3eSqWiTIuPSFxXdo5AAjT9/248b0fa7bb381add0d71682acd244a63/2024-12-03_13-57-58.png)
+![Add a plan](https://bitwarden.com/assets/3eSqWiTIuPSFxXdo5AAjT9/a56345c66867dc93f60cf4c7bb655534/2026-10-05_11-57-32.png)
 
-### Or join an existing organization (1 min)
+### Or join an existing Vault (1 min)
 
-If your organization has already been created, ask the IT team at your company or your manager for information on how you're expected to join Bitwarden. Some organizations send email invitations to your work inbox, others will allow you to enroll by simply logging in with your single sign-on (SSO) account.
+If your company's shared Vault has already been created, ask your IT team or your manager for information on how you're expected to join Bitwarden. There are three ways to gain access to an existing Vault:
+
+- Accepting an [email invitation](https://bitwarden.com/help/getting-started-organizations/#accept/)
+- [Logging in with your sign-on (SSO) account](https://bitwarden.com/help/using-sso/)
+- Clicking a [designated link](https://bitwarden.com/help/managing-users/#tab-invite-by-link-1FpWqHUBGbhM3aGLCHtK6P/)
 
 ### Get to know the Admin Console (2 min)
 
-Once created, you'll land in the Admin Console, which is the central hub for all things sharing and organization administration. As the organization owner, you'll be able to see your **Vault**items and [collections](https://bitwarden.com/help/getting-started-organizations/#get-to-know-collections/), to manage **Members,** run **Reports**, change **Billing**settings, and configure other organization **Settings**:
+Once created, you'll land in the Admin Console, which is the central hub for all things sharing and Vault administration. As the Vault's owner, you'll be able to see your Vault items and [Shared Folders](https://bitwarden.com/help/getting-started-organizations/#get-to-know-collections/), manage [Members](https://bitwarden.com/help/user-types-access-control/)**,** run [Reports](https://bitwarden.com/help/reports/), change [Billing](https://bitwarden.com/help/update-billing-info/) settings, and configure other Vault Settings.
 
-![Free organization Admin Console](https://bitwarden.com/assets/hzBuypc5ISzqC3jUmYbea/edcb03ce3d3071cea4f9afb6c7f8eca9/2024-12-03_13-46-09.png)
+![Admin Console in dropdown](https://bitwarden.com/assets/hzBuypc5ISzqC3jUmYbea/b9cc66b907935cc98349964d1d22105f/Admin_Console.png)
 
-### Managing vault items and collections (3 min)
+### Managing items and Shared folders (3 min)
 
-As an owner or admin, you might be responsible for managing access to **vault items**, like shared credentials, for your company or team. You can create directly from the web app and assign them to collections in order to share them with your team: 
+As an admin or owner, you will likely be responsible for managing initial access to **vault items**, such as logins, cards, or identities for your team members. In Bitwarden, this is accomplished using **Shared folders**. 
 
-![Assign to collections in bulk](https://bitwarden.com/assets/1u6EPNgAlCnvC9DcmUIosQ/e403afa9610a8fc26176d9f4223d8392/Assign_to_collections_in_bulk_edited.png)
+A Shared folder groups related items so you can securely share them with other members of your organization. You can create items and assign them to one or more Shared folders: 
 
-Speaking of [**collections**](https://bitwarden.com/help/about-collections/), they're an important construct for grouping together related logins, notes, cards, and identities for secure sharing with your organization:
+![Assign to shared folders in bulk](https://bitwarden.com/assets/1u6EPNgAlCnvC9DcmUIosQ/dc20796df6350c58c981e7da60bf0268/Assign_to_Shared_folder.png)
 
-- Organizations can define access to collections, allowing users or groups to access only the items they need.
-- Items stored in an organization's collections(s) do not belong to any individual user, but rather to the organization.
-- Organization-owned items **must** be included in at least one collection.
+A few things to know about [**Shared folders**](https://bitwarden.com/help/about-shared-folders/):
+
+- Items in a Shared folder belong to the organization vault, not to any one specific person.
+- Organization-owned items **must** be assigned to at least one Shared folder, but may be assigned to more than one. It remains one item, so an edit shows up everywhere it's shared.
+- Anyone with the **Manage shared folder**permission may decide who else can see the contents of that folder by assigning permissions to other Users or Groups, ensuring people only see the items they need. When you create a new Shared folder, you are automatically assigned this permission.
 
 > [!TIP] Items can also be imported
 > Data can also be imported directly to your organization! Learn how [here](https://bitwarden.com/help/import-to-org/#import-to-your-organization/).
 
 ### Policies, integrations, and more (2 min)
 
-Enterprise Bitwarden organizations provide powerful tools for improving your online security and integrating with existing workflows and tools. Some other things you might manage as an administrator of your organization include:
+Enterprise Shared vaults provide powerful tools for improving your online security and integrating with existing workflows and tools. Some features you may manage as an administrator of your Shared vault include:
 
-- Setting up [policies](https://bitwarden.com/help/policies/) to enforce security rules for users, for example mandating use of two-step login.
-- Auditing what credentials [organization members have access to](https://bitwarden.com/help/reports/#member-access/).
-- Integrating Bitwarden with your existing [SSO](https://bitwarden.com/help/about-sso/) workflow.
-- [Verifying your organization's domain](https://bitwarden.com/help/claimed-domains/) for an seamless login experience.
-- [Setting up](https://bitwarden.com/help/setup-sso-with-trusted-devices/) a system for, or [approving](https://bitwarden.com/help/approve-a-trusted-device/), device trust requirements for members.
-- Integrating Bitwarden with your existing SIEM tool, like [Microsoft Sentinel](https://bitwarden.com/help/microsoft-sentinel-siem/).
+- Setting up [policies](https://bitwarden.com/help/policies/) to enforce security rules for users, such as mandating the use of two-step login
+- Auditing which credentials [members have access to](https://bitwarden.com/help/reports/#member-access/)
+- Integrating Bitwarden with your existing [SSO](https://bitwarden.com/help/about-sso/) workflow
+- [Claiming your company's domain](https://bitwarden.com/help/claimed-domains/) for a seamless login experience
+- [Setting up](https://bitwarden.com/help/setup-sso-with-trusted-devices/) device trust requirements for members or [approving](https://bitwarden.com/help/approve-a-trusted-device/) their devices
+- Integrating Bitwarden with your existing SIEM tool, like [Microsoft Sentinel](https://bitwarden.com/help/microsoft-sentinel-siem/)
 
 ## Import your data
 
@@ -10941,13 +10951,8 @@ Prefer reading? Read the full [documentation](https://bitwarden.com/help/import-
 
 ### Web App (1 min)
 
-[![Vimeo Video](https://vumbnail.com/1145638406.jpg)](https://vimeo.com/1145638406)
-*[Watch on Vimeo](https://vimeo.com/1145638406)*
-
-**Video Chapters:**
-Learn how to import passwords into your organization using the Admin Console in the Bitwarden Web App.
-
-[Embedded content componentCtaLink]
+[![Vimeo Video](https://vumbnail.com/1246397580.jpg)](https://vimeo.com/1246397580)
+*[Watch on Vimeo](https://vimeo.com/1246397580)*
 
 ### Command Line Interface (1 min)
 
@@ -10967,47 +10972,41 @@ Learn [how to import](https://bitwarden.com/help/condition-bitwarden-import/) yo
 
 ### Managing members and groups (2 min)
 
-As an owner or admin, you might be responsible for managing members of your team or your company more broadly. Members can be added to your organization:
+As an owner or admin, you may also be responsible for managing members of your team or your company more broadly. Members can be added to your organization:
 
 - Directly from the Admin Console's **Members** page ([learn more](https://bitwarden.com/help/managing-users/#invite/)).
-- By integrating Bitwarden with your IdP using SCIM ([learn more](https://bitwarden.com/help/about-scim/)).
-- By integrating Bitwarden with your directory service using Directory Connector ([learn more](https://bitwarden.com/help/directory-sync/)).
+- By integrating Bitwarden with your IdP using [SCIM](https://bitwarden.com/help/about-scim/)or with your directory service using [Bitwarden Directory Connector](https://bitwarden.com/help/directory-sync/).
 
-Members can assigned directly to collections in order to regulate what vault data they have access to, but so can [**groups**](https://bitwarden.com/help/about-groups/). Groups relate together individual members and provide a scalable way to assign access to and permissions for specific collections:
+Members can be assigned access to Shared folders in order to control the vault data they have access to and so can [**groups**](https://bitwarden.com/help/about-groups/). Groups relate together individual members and provide a scalable way to assign Shared folder permissions in bulk:
 
-![New group ](https://bitwarden.com/assets/FefJG4qBRiWkTzsxBKfm6/53093b4dd48e534cdde9f3e249d3c382/2024-12-03_14-22-27.png)
+![Create a group](https://bitwarden.com/assets/FefJG4qBRiWkTzsxBKfm6/cb530424f2ae7a583cb2ccd59771785e/2026-10-05_10-56-34.png)
 
 ### SSO with Trusted Devices workflow (2 min)
 
-[![Vimeo Video](https://vumbnail.com/1075687841.jpg)](https://vimeo.com/1075687841)
-*[Watch on Vimeo](https://vimeo.com/1075687841)*
-
-**Video Chapters:**
-Learn more about how users will experience the SSO Login workflow when the Enterprise Organization is configured for [SSO with Trusted Device Encryption](https://bitwarden.com/help/about-trusted-devices/).
+[![Vimeo Video](https://vumbnail.com/1246397611.jpg)](https://vimeo.com/1246397611)
+*[Watch on Vimeo](https://vimeo.com/1246397611)*
 
 ### Claim your domain (2 min)
 
-[![Vimeo Video](https://vumbnail.com/808093301.jpg)](https://vimeo.com/808093301)
-*[Watch on Vimeo](https://vimeo.com/808093301)*
+[![Vimeo Video](https://vumbnail.com/1246397563.jpg)](https://vimeo.com/1246397563)
+*[Watch on Vimeo](https://vimeo.com/1246397563)*
 
 Simplify the SSO process for your team by [claiming your domain](https://bitwarden.com/help/claimed-domains/).
 
 ## Policies
 
-### Data Ownership ( 1 min)
+### Data Ownership: Enhanced reporting & succession ( 1 min)
 
-[![Vimeo Video](https://vumbnail.com/1142581672.jpg)](https://vimeo.com/1142581672)
-*[Watch on Vimeo](https://vimeo.com/1142581672)*
+[![Vimeo Video](https://vumbnail.com/1233855981.jpg)](https://vimeo.com/1233855981)
+*[Watch on Vimeo](https://vimeo.com/1233855981)*
 
 **Video Chapters:**
-Learn how to enable the Enterprise Policy 'Centralize organization ownership' for improved risk analysis and collection management. 
-
-Read more: [https://bitwarden.com/help/policies/#enforce-organization-data-ownership](https://bitwarden.com/help/policies/#enforce-organization-data-ownership/)
+Learn how to enable the Enterprise Policy 'Centralize organization ownership' for improved risk analysis and succession management.
 
 ### Account Recovery (1 min)
 
-[![Vimeo Video](https://vumbnail.com/1190591629.jpg)](https://vimeo.com/1190591629)
-*[Watch on Vimeo](https://vimeo.com/1190591629)*
+[![Vimeo Video](https://vumbnail.com/1246397565.jpg)](https://vimeo.com/1246397565)
+*[Watch on Vimeo](https://vimeo.com/1246397565)*
 
 ### Free Families Plan (2 min)
 
@@ -11025,13 +11024,8 @@ Courses are also available for [individuals](https://bitwarden.com/help/courses/
 
 ### Access Intelligence (2 min)
 
-[![Vimeo Video](https://vumbnail.com/1143606794.jpg)](https://vimeo.com/1143606794)
-*[Watch on Vimeo](https://vimeo.com/1143606794)*
-
-**Video Chapters:**
-Learn how Bitwarden Access Intelligence can help you proactively identify credential risks, prioritize critical applications, guide employees to make password updates, and measure security improvements.
-
-Read more: [https://bitwarden.com/help/access-intelligence/](https://bitwarden.com/help/access-intelligence/)
+[![Vimeo Video](https://vumbnail.com/1246397550.jpg)](https://vimeo.com/1246397550)
+*[Watch on Vimeo](https://vimeo.com/1246397550)*
 
 ## Support
 
@@ -11080,25 +11074,25 @@ Step-by-step videos help you resolve employee issues quickly and keep your compa
 
 ### Using the single sign-on button (1 min)
 
-[![Vimeo Video](https://vumbnail.com/1193617940.jpg)](https://vimeo.com/1193617940)
-*[Watch on Vimeo](https://vimeo.com/1193617940)*
+[![Vimeo Video](https://vumbnail.com/1246397618.jpg)](https://vimeo.com/1246397618)
+*[Watch on Vimeo](https://vimeo.com/1246397618)*
 
 ### Understanding SSO identifiers (1 min)
 
-[![Vimeo Video](https://vumbnail.com/1193629881.jpg)](https://vimeo.com/1193629881)
-*[Watch on Vimeo](https://vimeo.com/1193629881)*
+[![Vimeo Video](https://vumbnail.com/1246397613.jpg)](https://vimeo.com/1246397613)
+*[Watch on Vimeo](https://vimeo.com/1246397613)*
 
 ### Choosing the right server (1 min)
 
-[![Vimeo Video](https://vumbnail.com/1193387322.jpg)](https://vimeo.com/1193387322)
-*[Watch on Vimeo](https://vimeo.com/1193387322)*
+[![Vimeo Video](https://vumbnail.com/1246397552.jpg)](https://vimeo.com/1246397552)
+*[Watch on Vimeo](https://vimeo.com/1246397552)*
 
 ### Approve a device request (1 min)
 
 Learn how to review and approve device access requests in the Admin Console so employees can quickly regain access to their Vault.
 
-[![Vimeo Video](https://vumbnail.com/1191294901.jpg)](https://vimeo.com/1191294901)
-*[Watch on Vimeo](https://vimeo.com/1191294901)*
+[![Vimeo Video](https://vumbnail.com/1246397528.jpg)](https://vimeo.com/1246397528)
+*[Watch on Vimeo](https://vimeo.com/1246397528)*
 
 ## Recovery
 
@@ -11106,8 +11100,8 @@ Learn how to review and approve device access requests in the Admin Console so e
 
 Easily recover a member account for someone who has forgotten their master password or lost all their trusted devices.
 
-[![Vimeo Video](https://vumbnail.com/1190598451.jpg)](https://vimeo.com/1190598451)
-*[Watch on Vimeo](https://vimeo.com/1190598451)*
+[![Vimeo Video](https://vumbnail.com/1246397606.jpg)](https://vimeo.com/1246397606)
+*[Watch on Vimeo](https://vimeo.com/1246397606)*
 
 ## Security
 
@@ -11161,7 +11155,7 @@ During sign-up, you'll create a master password for logging in to Bitwarden. It'
 
 [Create your organization](https://bitwarden.com/help/about-organizations/#create-an-organization/) today by selecting the **New organization** button in the Bitwarden web app:
 
-![New organization](https://bitwarden.com/assets/3eSqWiTIuPSFxXdo5AAjT9/248b0fa7bb381add0d71682acd244a63/2024-12-03_13-57-58.png)
+![Add a plan](https://bitwarden.com/assets/3eSqWiTIuPSFxXdo5AAjT9/a56345c66867dc93f60cf4c7bb655534/2026-10-05_11-57-32.png)
 
 ### Or join an existing organization (1 min)
 
@@ -11171,15 +11165,15 @@ If your organization has already been created, ask the other member of your orga
 
 Once created, you'll land in the Admin Console, which is the central hub for all things sharing and organization administration. As the organization owner, you'll be able to see your **Vault**items and [collections](https://bitwarden.com/help/getting-started-organizations/#get-to-know-collections/), to manage **Members,** run **Reports**, change **Billing**settings, and configure other organization **Settings**:
 
-![Free organization Admin Console](https://bitwarden.com/assets/hzBuypc5ISzqC3jUmYbea/edcb03ce3d3071cea4f9afb6c7f8eca9/2024-12-03_13-46-09.png)
+![Admin Console in dropdown](https://bitwarden.com/assets/hzBuypc5ISzqC3jUmYbea/b9cc66b907935cc98349964d1d22105f/Admin_Console.png)
 
 ### Managing vault items and collections (3 min)
 
 As an owner or admin, you might be responsible for managing access to **vault items**, like shared credentials, for your family. You can create directly from the web app and assign them to collections in order to share them with your family: 
 
-![Assign to collections in bulk](https://bitwarden.com/assets/1u6EPNgAlCnvC9DcmUIosQ/e403afa9610a8fc26176d9f4223d8392/Assign_to_collections_in_bulk_edited.png)
+![Assign to shared folders in bulk](https://bitwarden.com/assets/1u6EPNgAlCnvC9DcmUIosQ/dc20796df6350c58c981e7da60bf0268/Assign_to_Shared_folder.png)
 
-Speaking of [**collections**](https://bitwarden.com/help/about-collections/), they're an important construct for grouping together related logins, notes, cards, and identities for secure sharing with your organization:
+Speaking of [**collections**](https://bitwarden.com/help/about-shared-folders/), they're an important construct for grouping together related logins, notes, cards, and identities for secure sharing with your organization:
 
 - Organizations can define access to collections, allowing users to access only the items they need.
 - Items stored in an organization's collections(s) do not belong to any individual user, but rather to the organization.
@@ -11192,7 +11186,7 @@ Speaking of [**collections**](https://bitwarden.com/help/about-collections/), th
 
 As an owner or admin, you might be responsible for managing members of your family more broadly. Members can be added to your organization directly from the Admin Console's **Members** page ([learn more](https://bitwarden.com/help/managing-users/#invite/)):
 
-![Invite member to an organization](https://bitwarden.com/assets/7AJjR4oqEnCH3A89YYoWpH/498d594fa9703bee9c5f49e2af9f83d0/Invite_member_to_an_organization.png)
+![Invite a member](https://bitwarden.com/assets/7AJjR4oqEnCH3A89YYoWpH/d65070b547df1c2338723f2a3290e809/2026-10-13_16-48-57.png)
 
 ### Help your family stay protected (3 min)
 
@@ -11205,13 +11199,8 @@ Now that you're setup to securely share data with your family through Bitwarden,
 
 ### Web App (1 min)
 
-[![Vimeo Video](https://vumbnail.com/1145638406.jpg)](https://vimeo.com/1145638406)
-*[Watch on Vimeo](https://vimeo.com/1145638406)*
-
-**Video Chapters:**
-Learn how to import passwords into your organization using the Admin Console in the Bitwarden Web App.
-
-[Embedded content componentCtaLink]
+[![Vimeo Video](https://vumbnail.com/1246397580.jpg)](https://vimeo.com/1246397580)
+*[Watch on Vimeo](https://vimeo.com/1246397580)*
 
 ### Browser Extension (1 min)
 
@@ -11220,6 +11209,11 @@ Learn how to import passwords into your organization using the Admin Console in 
 
 **Video Chapters:**
 Learn [how to import](https://bitwarden.com/help/import-data/#tab-browser-extension-5ALQx9afSqWXX9jfXsY5sb/) your passwords and other data with the Bitwarden Browser Extension. 
+
+### Desktop (1 min)
+
+[![Vimeo Video](https://vumbnail.com/1246397600.jpg)](https://vimeo.com/1246397600)
+*[Watch on Vimeo](https://vimeo.com/1246397600)*
 
 ### Mobile app - Includes direct import/export on iOS for compatible apps (1 min)
 
@@ -11267,8 +11261,8 @@ Welcome to the family! This course shows you how to use your Bitwarden account, 
 
 ### Browser extension (4 min)
 
-[![Vimeo Video](https://vumbnail.com/1084695614.jpg)](https://vimeo.com/1084695614)
-*[Watch on Vimeo](https://vimeo.com/1084695614)*
+[![Vimeo Video](https://vumbnail.com/1246397572.jpg)](https://vimeo.com/1246397572)
+*[Watch on Vimeo](https://vimeo.com/1246397572)*
 
 **Video Chapters:**
 See how Bitwarden works in your browser, from saving a password the first time you log in to autofilling your credentials on return visits. Download the browser extension and get set up in minutes.
@@ -11300,7 +11294,7 @@ During sign-up, you'll create a master password for logging in to Bitwarden. It'
 
 The Bitwarden Password Manager web app will list all your vault items, including [logins, cards, identities, and secure notes](https://bitwarden.com/help/managing-items/):
 
-![Password Manager web app](https://bitwarden.com/assets/2xTpSA11EOCzx8VIuVffcF/d3bc18e7fc3c3cb0bf1779fad9262cd3/2024-12-02_13-42-14.png)
+![Password Manager web app](https://bitwarden.com/assets/2xTpSA11EOCzx8VIuVffcF/0fa785431000dece4cb16f84139fca3f/2026-10-12_15-45-22.png)
 
 From the web app, you can fill your vault with information to keep secure, organize your credentials for easy access, and more. Items that you add in any Bitwarden app will sync to other Bitwarden apps you log in to so you can log into accounts from anywhere.
 
@@ -11308,9 +11302,9 @@ From the web app, you can fill your vault with information to keep secure, organ
 
 As a member of your organization, you can securely share information like credit cards and streaming logins with members of your family. Shared items can be accessed through a separate vault that is added to your Bitwarden apps when you join the organization:
 
-![Organization-enabled vault](https://bitwarden.com/assets/4D2tlh9YKPzDY20SYGVKcG/dff56b66549d29405b1af211860f698e/2024-12-03_14-07-28.png)
+![Access a shared vault](https://bitwarden.com/assets/4D2tlh9YKPzDY20SYGVKcG/f4278fb2fb94bd4dc358b5bacb00c9ce/2026-10-05_11-42-22.png)
 
-Shared items are grouped-together into [collections](https://bitwarden.com/help/about-collections/), which your family can organize based on things like who can have access unit (e.g. "Parents Only"), the type of logins they contain (e.g. "Streaming Logins"), and more.
+Shared items are grouped-together into [collections](https://bitwarden.com/help/about-shared-folders/), which your family can organize based on things like who can have access unit (e.g. "Parents Only"), the type of logins they contain (e.g. "Streaming Logins"), and more.
 
 Learn [how to share credentials with your team](https://bitwarden.com/help/sharing/).
 
@@ -11493,7 +11487,7 @@ Long-press in any text field to autofill on iOS (requires keyboard autofill to b
 
 As a member of your organization, you can securely share information like login credentials and credit cards. Shared items are grouped-together into [collections](https://bitwarden.com/help/sharing/).
 
-![Courses - Personal Collections](https://bitwarden.com/assets/7wwt8vRq23ZkVOg4K2eyb9/6064ce43049a04a220386ef071cf8a00/Screenshot_2025-12-13_at_1.22.55â__AM.png)
+![Courses - Personal Collections](https://bitwarden.com/assets/7wwt8vRq23ZkVOg4K2eyb9/eaaa8435a309ab605c17440f1d6ea95c/Shared_folders_-_Filter.png)
 *Courses - Personal Collections*
 
 ## Sharing with Bitwarden Send
@@ -11553,7 +11547,7 @@ During sign-up, you'll create a master password for logging in to Bitwarden. It'
 
 [Create your organization](https://bitwarden.com/help/about-organizations/#create-an-organization/) today by selecting the **New organization** button in the Bitwarden web app:
 
-![New organization](https://bitwarden.com/assets/3eSqWiTIuPSFxXdo5AAjT9/248b0fa7bb381add0d71682acd244a63/2024-12-03_13-57-58.png)
+![Add a plan](https://bitwarden.com/assets/3eSqWiTIuPSFxXdo5AAjT9/a56345c66867dc93f60cf4c7bb655534/2026-10-05_11-57-32.png)
 
 ### Or join an existing organization (1 min)
 
@@ -11563,13 +11557,13 @@ If your organization has already been created, ask the other member of your orga
 
 Once created, you'll land in the Admin Console, which is the central hub for all things sharing and organization administration. As the organization owner, you'll be able to see your **Vault**items and [collections](https://bitwarden.com/help/getting-started-organizations/#get-to-know-collections/), to manage **Members**, and configure other organization **Settings**:
 
-![Free organization Admin Console](https://bitwarden.com/assets/hzBuypc5ISzqC3jUmYbea/edcb03ce3d3071cea4f9afb6c7f8eca9/2024-12-03_13-46-09.png)
+![Admin Console in dropdown](https://bitwarden.com/assets/hzBuypc5ISzqC3jUmYbea/b9cc66b907935cc98349964d1d22105f/Admin_Console.png)
 
 ### Managing vault items and collections (3 min)
 
 As an owner or admin, you might be responsible for managing access to **vault items**, like shared credentials, for your organization. You can create directly from the web app and assign them to collections in order to share them: 
 
-![Assign to collections in bulk](https://bitwarden.com/assets/1u6EPNgAlCnvC9DcmUIosQ/e403afa9610a8fc26176d9f4223d8392/Assign_to_collections_in_bulk_edited.png)
+![Assign to shared folders in bulk](https://bitwarden.com/assets/1u6EPNgAlCnvC9DcmUIosQ/dc20796df6350c58c981e7da60bf0268/Assign_to_Shared_folder.png)
 
 Speaking of [**collections**](https://bitwarden.com/help/about-shared-folders/), they're an important construct for grouping together related logins, notes, cards, and identities for secure sharing with your organization:
 
@@ -11585,19 +11579,14 @@ Speaking of [**collections**](https://bitwarden.com/help/about-shared-folders/),
 
 As an owner, you'll be responsible for inviting the other member to your organization directly from the Admin Console's **Members** page ([learn more](https://bitwarden.com/help/managing-users/#invite/)):
 
-![Invite member to an organization](https://bitwarden.com/assets/7AJjR4oqEnCH3A89YYoWpH/498d594fa9703bee9c5f49e2af9f83d0/Invite_member_to_an_organization.png)
+![Invite a member](https://bitwarden.com/assets/7AJjR4oqEnCH3A89YYoWpH/d65070b547df1c2338723f2a3290e809/2026-10-13_16-48-57.png)
 
 ## Import your data
 
 ### Web App (1 min)
 
-[![Vimeo Video](https://vumbnail.com/1145638406.jpg)](https://vimeo.com/1145638406)
-*[Watch on Vimeo](https://vimeo.com/1145638406)*
-
-**Video Chapters:**
-Learn how to import passwords into your organization using the Admin Console in the Bitwarden Web App.
-
-[Embedded content componentCtaLink]
+[![Vimeo Video](https://vumbnail.com/1246397580.jpg)](https://vimeo.com/1246397580)
+*[Watch on Vimeo](https://vimeo.com/1246397580)*
 
 ### Browser Extension (1 min)
 
@@ -11606,6 +11595,11 @@ Learn how to import passwords into your organization using the Admin Console in 
 
 **Video Chapters:**
 Learn [how to import](https://bitwarden.com/help/import-data/#tab-browser-extension-5ALQx9afSqWXX9jfXsY5sb/) your passwords and other data with the Bitwarden Browser Extension. 
+
+### Desktop (1 min)
+
+[![Vimeo Video](https://vumbnail.com/1246397600.jpg)](https://vimeo.com/1246397600)
+*[Watch on Vimeo](https://vimeo.com/1246397600)*
 
 ### Mobile app - Includes direct import/export on iOS for compatible apps (1 min)
 
@@ -11688,7 +11682,7 @@ Define technical requirements and onboarding strategy for your customer's Bitwar
 | 4 | Provisioning strategy | Select provisioning strategy like SCIM, directory connector, or manual provisioning. | [Managing users](https://bitwarden.com/help/managing-users/#add-new-members/) | 0.25 |
 | 5 | User identification | Identify users, teams, or departments for rollout groups | | 0.25 |
 | 6 | Training strategy | Identify groups and internal advocates who will attend training. Example: end users, service desk, admins | | 0.5 |
-| 7 | Document collection (sharing) strategy | Determine how collections will be configured. Considerations include: Will users be allowed to create collections? Will collections be configured by department, project, function? Will data be imported from another application, which often defines structure? Do Admin and Owner users get access to all shared items, or only the Managers of delegated Collections? | [About collections](https://bitwarden.com/help/about-collections/) | 1 |
+| 7 | Document collection (sharing) strategy | Determine how collections will be configured. Considerations include: Will users be allowed to create collections? Will collections be configured by department, project, function? Will data be imported from another application, which often defines structure? Do Admin and Owner users get access to all shared items, or only the Managers of delegated Collections? | [About collections](https://bitwarden.com/help/about-shared-folders/) | 1 |
 | 8 | Policy planning | Select policies to be configured at launch | [Policies](https://bitwarden.com/help/policies/) | 0.5 |
 | 9 | Rollout timeline | Determine invitation and onboarding mechanisms and timing | | 0.5 |
 | 10 | Internal communication | Create internal messaging or memo about Bitwarden rollout. Review Bitwarden templates to get a sense of the communications | [Welcome email templates](https://bitwarden.com/help/welcome-email-templates/) | 1 |
@@ -11718,7 +11712,7 @@ Deploy Bitwarden across your customer's teams and functions.
 | Step | Topic | Action | Resources | Duration (hours) |
 |------|------|------|------|------|
 | 22 | Technical cadence meeting | Plan implementation phase 3 with client | | 0.5 |
-| 23 | Add items to collections | Add items manually to production collections or import data from another password management application | [About collections](https://bitwarden.com/help/about-collections/) | 0.25 |
+| 23 | Add items to collections | Add items manually to production collections or import data from another password management application | [About collections](https://bitwarden.com/help/about-shared-folders/) | 0.25 |
 | 24 | Enterprise policies | Enterprise Policies can be used to tailor your Bitwarden Organization to fit your security needs. Enable and configure desired policies before user onboarding begins | [Policies](https://bitwarden.com/help/policies/) | 0.1 |
 | 25 | Centralize organization ownership | To take full advantage of reporting like Access Intelligence, consider turning on the Centralize organization ownership policy. This ensures all items saved to Bitwarden are owned by the organization. | [Centralize organization ownership ](https://bitwarden.com/help/policies/#centralize-organization-ownership/) | 0.1 |
 | 26 | Login with SSO | If applicable, configure Bitwarden to authenticate using your SAML 2.0 or OIDC Identity Provider | [About SSO](https://bitwarden.com/help/about-sso/) | 1.5 |
@@ -11812,7 +11806,7 @@ Every all-star Provider needs an all-star team. Start inviting your employees fr
 
 ### Onboard clients (5 min)
 
-As a Provider admin, you'll have the ability to fully manage all aspects of a client organization on behalf of your customers, including setting up their [collection](https://bitwarden.com/help/about-collections/) and [group](https://bitwarden.com/help/about-groups/) structure, [importing data](https://bitwarden.com/help/import-to-org/), and setting up [policies](https://bitwarden.com/help/policies/) and [SSO](https://bitwarden.com/help/about-sso/).
+As a Provider admin, you'll have the ability to fully manage all aspects of a client organization on behalf of your customers, including setting up their [collection](https://bitwarden.com/help/about-shared-folders/) and [group](https://bitwarden.com/help/about-groups/) structure, [importing data](https://bitwarden.com/help/import-to-org/), and setting up [policies](https://bitwarden.com/help/policies/) and [SSO](https://bitwarden.com/help/about-sso/).
 
 Learn how to [create new Client Organizations](https://bitwarden.com/help/client-org-setup/) and take a look at the [first steps toward configuring a successful Client Organization](https://bitwarden.com/help/client-org-setup/#initial-setup-procedure/).
 
@@ -11840,7 +11834,7 @@ Define technical requirements and onboarding strategy for your customer's Bitwar
 | 4 | Provisioning strategy | Select provisioning strategy like SCIM, directory connector, or manual provisioning. | [Managing users](https://bitwarden.com/help/managing-users/#add-new-members/) | 0.25 |
 | 5 | User identification | Identify users, teams, or departments for rollout groups | | 0.25 |
 | 6 | Training strategy | Identify groups and internal advocates who will attend training. Example: end users, service desk, admins | | 0.5 |
-| 7 | Document collection (sharing) strategy | Determine how collections will be configured. Considerations include: Will users be allowed to create collections? Will collections be configured by department, project, function? Will data be imported from another application, which often defines structure? Do Admin and Owner users get access to all shared items, or only the Managers of delegated Collections? | [About collections](https://bitwarden.com/help/about-collections/) | 1 |
+| 7 | Document collection (sharing) strategy | Determine how collections will be configured. Considerations include: Will users be allowed to create collections? Will collections be configured by department, project, function? Will data be imported from another application, which often defines structure? Do Admin and Owner users get access to all shared items, or only the Managers of delegated Collections? | [About collections](https://bitwarden.com/help/about-shared-folders/) | 1 |
 | 8 | Policy planning | Select policies to be configured at launch | [Policies](https://bitwarden.com/help/policies/) | 0.5 |
 | 9 | Rollout timeline | Determine invitation and onboarding mechanisms and timing | | 0.5 |
 | 10 | Internal communication | Create internal messaging or memo about Bitwarden rollout. Review Bitwarden templates to get a sense of the communications | [Welcome email templates](https://bitwarden.com/help/welcome-email-templates/) | 1 |
@@ -11870,7 +11864,7 @@ Deploy Bitwarden across your customer's teams and functions.
 | Step | Topic | Action | Resources | Duration (hours) |
 |------|------|------|------|------|
 | 22 | Technical cadence meeting | Plan implementation phase 3 with client | | 0.5 |
-| 23 | Add items to collections | Add items manually to production collections or import data from another password management application | [About collections](https://bitwarden.com/help/about-collections/) | 0.25 |
+| 23 | Add items to collections | Add items manually to production collections or import data from another password management application | [About collections](https://bitwarden.com/help/about-shared-folders/) | 0.25 |
 | 24 | Enterprise policies | Enterprise Policies can be used to tailor your Bitwarden Organization to fit your security needs. Enable and configure desired policies before user onboarding begins | [Policies](https://bitwarden.com/help/policies/) | 0.1 |
 | 25 | Centralize organization ownership | To take full advantage of reporting like Access Intelligence, consider turning on the Centralize organization ownership policy. This ensures all items saved to Bitwarden are owned by the organization. | [Centralize organization ownership ](https://bitwarden.com/help/policies/#centralize-organization-ownership/) | 0.1 |
 | 26 | Login with SSO | If applicable, configure Bitwarden to authenticate using your SAML 2.0 or OIDC Identity Provider | [About SSO](https://bitwarden.com/help/about-sso/) | 1.5 |
@@ -11949,7 +11943,7 @@ The Provider Portal is an all-in-one management experience that enabled provider
 
 ### Onboard clients (5 min)
 
-As a service user, you'll have the ability to set up your customer’s [collection](https://bitwarden.com/help/about-collections/) and [group](https://bitwarden.com/help/about-groups/) structure, [import data](https://bitwarden.com/help/import-to-org/), and set up [policies](https://bitwarden.com/help/policies/) and SSO. Learn how to take the first steps toward configuring a [successful Client Organization](https://bitwarden.com/help/client-org-setup/#initial-setup-procedure/).
+As a service user, you'll have the ability to set up your customer’s [collection](https://bitwarden.com/help/about-shared-folders/) and [group](https://bitwarden.com/help/about-groups/) structure, [import data](https://bitwarden.com/help/import-to-org/), and set up [policies](https://bitwarden.com/help/policies/) and SSO. Learn how to take the first steps toward configuring a [successful Client Organization](https://bitwarden.com/help/client-org-setup/#initial-setup-procedure/).
 
 ### Learn about client administration (5 min)
 
@@ -11999,8 +11993,8 @@ Ready to finally get your passwords under control? This course walks you through
 
 ### Browser extension (4 min)
 
-[![Vimeo Video](https://vumbnail.com/1084695614.jpg)](https://vimeo.com/1084695614)
-*[Watch on Vimeo](https://vimeo.com/1084695614)*
+[![Vimeo Video](https://vumbnail.com/1246397572.jpg)](https://vimeo.com/1246397572)
+*[Watch on Vimeo](https://vimeo.com/1246397572)*
 
 **Video Chapters:**
 See how Bitwarden works in your browser, from saving a password the first time you log in to autofilling your credentials on return visits. Download the browser extension and get set up in minutes.
@@ -12015,8 +12009,8 @@ Join a free 30-minute live session hosted by the Bitwarden team. See the product
 
 ### Sign up for Bitwarden (3 min)
 
-[![Vimeo Video](https://vumbnail.com/1168625816.jpg)](https://vimeo.com/1168625816)
-*[Watch on Vimeo](https://vimeo.com/1168625816)*
+[![Vimeo Video](https://vumbnail.com/1246397573.jpg)](https://vimeo.com/1246397573)
+*[Watch on Vimeo](https://vimeo.com/1246397573)*
 
 Bitwarden offers free accounts with no limits to the number of devices or number of logins you can use. [Why wait?](https://bitwarden.com/go/start-free/) Learn more about creating your Bitwarden account [here](https://bitwarden.com/help/create-bitwarden-account/).
 
@@ -12047,7 +12041,7 @@ The Bitwarden [Security Readiness Kit ](https://bitwarden.com/resources/bitwarde
 
 The Bitwarden Password Manager web app will list all your vault items, including [logins, cards, identities, and secure notes](https://bitwarden.com/help/managing-items/):
 
-![Password Manager web app](https://bitwarden.com/assets/2xTpSA11EOCzx8VIuVffcF/d3bc18e7fc3c3cb0bf1779fad9262cd3/2024-12-02_13-42-14.png)
+![Password Manager web app](https://bitwarden.com/assets/2xTpSA11EOCzx8VIuVffcF/0fa785431000dece4cb16f84139fca3f/2026-10-12_15-45-22.png)
 
 From the web app, you can fill your vault with information you want to keep secure, organize your credentials for easy access, and more. Your vault syncs across every Bitwarden app you log in to, so items you add on one device are available on all of them. 
 
@@ -12235,13 +12229,13 @@ Long-press in any text field to autofill on iOS (requires keyboard autofill to b
 
 ### Change the default language (2 min)
 
-[![Vimeo Video](https://vumbnail.com/795737043.jpg)](https://vimeo.com/795737043)
-*[Watch on Vimeo](https://vimeo.com/795737043)*
+[![Vimeo Video](https://vumbnail.com/1246397554.jpg)](https://vimeo.com/1246397554)
+*[Watch on Vimeo](https://vimeo.com/1246397554)*
 
 ### Get Bitwarden for all your devices (1 min)
 
-[![Vimeo Video](https://vumbnail.com/796410440.jpg)](https://vimeo.com/796410440)
-*[Watch on Vimeo](https://vimeo.com/796410440)*
+[![Vimeo Video](https://vumbnail.com/1246397553.jpg)](https://vimeo.com/1246397553)
+*[Watch on Vimeo](https://vimeo.com/1246397553)*
 
 Download Bitwarden apps for all your devices [here](https://bitwarden.com/download/).
 
@@ -12252,8 +12246,8 @@ Download Bitwarden apps for all your devices [here](https://bitwarden.com/downlo
 
 ### Using Custom Fields (2 min)
 
-[![Vimeo Video](https://vumbnail.com/821402921.jpg)](https://vimeo.com/821402921)
-*[Watch on Vimeo](https://vimeo.com/821402921)*
+[![Vimeo Video](https://vumbnail.com/1246397616.jpg)](https://vimeo.com/1246397616)
+*[Watch on Vimeo](https://vimeo.com/1246397616)*
 
 **Video Chapters:**
 Learn more about using custom fields [here](https://bitwarden.com/help/custom-fields/).
@@ -12295,8 +12289,8 @@ This course walks you through getting started with Bitwarden as an Enterprise us
 
 ### Browser extension (4 min)
 
-[![Vimeo Video](https://vumbnail.com/1084695614.jpg)](https://vimeo.com/1084695614)
-*[Watch on Vimeo](https://vimeo.com/1084695614)*
+[![Vimeo Video](https://vumbnail.com/1246397572.jpg)](https://vimeo.com/1246397572)
+*[Watch on Vimeo](https://vimeo.com/1246397572)*
 
 **Video Chapters:**
 See how Bitwarden works in your browser, from saving a password the first time you log in to autofilling your credentials on return visits. Download the browser extension and get set up in minutes.
@@ -12317,10 +12311,10 @@ There are a few different ways to join a Bitwarden organization; the one you'll 
 
 If you're not sure, ask the IT team at your company or your manager for information on how you're expected to join Bitwarden.
 
-[![Vimeo Video](https://vumbnail.com/1086379394.jpg)](https://vimeo.com/1086379394)
-*[Watch on Vimeo](https://vimeo.com/1086379394)*
+[![Vimeo Video](https://vumbnail.com/1246397603.jpg)](https://vimeo.com/1246397603)
+*[Watch on Vimeo](https://vimeo.com/1246397603)*
 
-### Master password vs trusted devices (2 min)
+### Using a Bitwarden master password or Single Sign-on with Trusted Devices (2 min)
 
 ### Your master password
 
@@ -12335,17 +12329,14 @@ In most cases, but not all, you'll create a master password for logging in to Bi
 
 In other cases, logging in to Bitwarden will require that the device you're logging in from be registered as a trusted one. When you join the organization, the device you use to join will automatically be registered as trusted, but you should [acquaint yourself with the process for adding more trusted devices](https://bitwarden.com/help/add-a-trusted-device/) so you can securely access company credentials on-the-go.
 
-[![Vimeo Video](https://vumbnail.com/1075687841.jpg)](https://vimeo.com/1075687841)
-*[Watch on Vimeo](https://vimeo.com/1075687841)*
-
-**Video Chapters:**
-Learn more about how users will experience the SSO Login workflow when the Enterprise Organization is configured for [SSO with Trusted Device Encryption](https://bitwarden.com/help/about-trusted-devices/).
+[![Vimeo Video](https://vumbnail.com/1246397611.jpg)](https://vimeo.com/1246397611)
+*[Watch on Vimeo](https://vimeo.com/1246397611)*
 
 ### Get to know your vault (2 min)
 
 The Bitwarden Password Manager web app will list all your vault items, including [logins, cards, identities, and secure notes](https://bitwarden.com/help/managing-items/):
 
-![Password Manager web app](https://bitwarden.com/assets/2xTpSA11EOCzx8VIuVffcF/d3bc18e7fc3c3cb0bf1779fad9262cd3/2024-12-02_13-42-14.png)
+![Password Manager web app](https://bitwarden.com/assets/2xTpSA11EOCzx8VIuVffcF/0fa785431000dece4cb16f84139fca3f/2026-10-12_15-45-22.png)
 
 From the web app, you can fill your vault with information to keep secure, organize your credentials for easy access, and more. Items that you add in any Bitwarden app will sync to other Bitwarden apps you log in to so you can log into accounts from anywhere.
 
@@ -12556,20 +12547,20 @@ Security anywhere is security everywhere! Get the Bitwarden mobile app so you ca
 
 ### Get Bitwarden for all your devices (1 min)
 
-[![Vimeo Video](https://vumbnail.com/796410440.jpg)](https://vimeo.com/796410440)
-*[Watch on Vimeo](https://vimeo.com/796410440)*
+[![Vimeo Video](https://vumbnail.com/1246397553.jpg)](https://vimeo.com/1246397553)
+*[Watch on Vimeo](https://vimeo.com/1246397553)*
 
 Download Bitwarden apps for all your devices [here](https://bitwarden.com/download/).
 
 ### Change the default language (2 min)
 
-[![Vimeo Video](https://vumbnail.com/795737043.jpg)](https://vimeo.com/795737043)
-*[Watch on Vimeo](https://vimeo.com/795737043)*
+[![Vimeo Video](https://vumbnail.com/1246397554.jpg)](https://vimeo.com/1246397554)
+*[Watch on Vimeo](https://vimeo.com/1246397554)*
 
 ### Using Custom Fields (2 min)
 
-[![Vimeo Video](https://vumbnail.com/821402921.jpg)](https://vimeo.com/821402921)
-*[Watch on Vimeo](https://vimeo.com/821402921)*
+[![Vimeo Video](https://vumbnail.com/1246397616.jpg)](https://vimeo.com/1246397616)
+*[Watch on Vimeo](https://vimeo.com/1246397616)*
 
 **Video Chapters:**
 Learn more about using custom fields [here](https://bitwarden.com/help/custom-fields/).
@@ -12659,9 +12650,9 @@ During sign-up, you'll create a master password for logging in to Bitwarden. It'
 
 [Create your organization](https://bitwarden.com/help/about-organizations/#create-an-organization/) today by selecting the **New organization** button in the Bitwarden web app:
 
-![New organization](https://bitwarden.com/assets/3eSqWiTIuPSFxXdo5AAjT9/248b0fa7bb381add0d71682acd244a63/2024-12-03_13-57-58.png)
+![Add a plan](https://bitwarden.com/assets/3eSqWiTIuPSFxXdo5AAjT9/a56345c66867dc93f60cf4c7bb655534/2026-10-05_11-57-32.png)
 
-### Or join and existing organization (1 min)
+### Or join an existing organization (1 min)
 
 If your organization has already been created, ask the other member of your organization to send you an invite.
 
@@ -12669,15 +12660,15 @@ If your organization has already been created, ask the other member of your orga
 
 Once created, you'll land in the Admin Console, which is the central hub for all things sharing and organization administration. As the organization owner, you'll be able to see your **Vault**items and [collections](https://bitwarden.com/help/getting-started-organizations/#get-to-know-collections/), to manage **Members,** run **Reports**, change **Billing**settings, and configure other organization **Settings**:
 
-![Free organization Admin Console](https://bitwarden.com/assets/hzBuypc5ISzqC3jUmYbea/edcb03ce3d3071cea4f9afb6c7f8eca9/2024-12-03_13-46-09.png)
+![Admin Console in dropdown](https://bitwarden.com/assets/hzBuypc5ISzqC3jUmYbea/b9cc66b907935cc98349964d1d22105f/Admin_Console.png)
 
 ### Managing vault items and collections (3 min)
 
 As an owner or admin, you might be responsible for managing access to **vault items**, like shared credentials, for your company or team. You can create directly from the web app and assign them to collections in order to share them with your team: 
 
-![Assign to collections in bulk](https://bitwarden.com/assets/1u6EPNgAlCnvC9DcmUIosQ/e403afa9610a8fc26176d9f4223d8392/Assign_to_collections_in_bulk_edited.png)
+![Assign to shared folders in bulk](https://bitwarden.com/assets/1u6EPNgAlCnvC9DcmUIosQ/dc20796df6350c58c981e7da60bf0268/Assign_to_Shared_folder.png)
 
-Speaking of [**collections**](https://bitwarden.com/help/about-collections/), they're an important construct for grouping together related logins, notes, cards, and identities for secure sharing with your organization:
+Speaking of [**collections**](https://bitwarden.com/help/about-shared-folders/), they're an important construct for grouping together related logins, notes, cards, and identities for secure sharing with your organization:
 
 - Organizations can define access to collections, allowing users or groups to access only the items they need.
 - Items stored in an organization's collections(s) do not belong to any individual user, but rather to the organization.
@@ -12696,7 +12687,7 @@ As an owner or admin, you might be responsible for managing members of your team
 
 Members can assigned directly to collections in order to regulate what vault data they have access to, but so can [**groups**](https://bitwarden.com/help/about-groups/). Groups relate together individual members and provide a scalable way to assign access to and permissions for specific collections:
 
-![New group ](https://bitwarden.com/assets/FefJG4qBRiWkTzsxBKfm6/53093b4dd48e534cdde9f3e249d3c382/2024-12-03_14-22-27.png)
+![Create a group](https://bitwarden.com/assets/FefJG4qBRiWkTzsxBKfm6/cb530424f2ae7a583cb2ccd59771785e/2026-10-05_10-56-34.png)
 
 ### Integrations and more (1 min)
 
@@ -12715,13 +12706,8 @@ Prefer reading? Read the full [documentation](https://bitwarden.com/help/import-
 
 ### Web App (1 min)
 
-[![Vimeo Video](https://vumbnail.com/1145638406.jpg)](https://vimeo.com/1145638406)
-*[Watch on Vimeo](https://vimeo.com/1145638406)*
-
-**Video Chapters:**
-Learn how to import passwords into your organization using the Admin Console in the Bitwarden Web App.
-
-[Embedded content componentCtaLink]
+[![Vimeo Video](https://vumbnail.com/1246397580.jpg)](https://vimeo.com/1246397580)
+*[Watch on Vimeo](https://vimeo.com/1246397580)*
 
 ### Command Line Interface (1 min)
 
@@ -12765,8 +12751,8 @@ Get up to speed on using Bitwarden as a team member. This course shows you how t
 
 ### Browser extension (4 min)
 
-[![Vimeo Video](https://vumbnail.com/1084695614.jpg)](https://vimeo.com/1084695614)
-*[Watch on Vimeo](https://vimeo.com/1084695614)*
+[![Vimeo Video](https://vumbnail.com/1246397572.jpg)](https://vimeo.com/1246397572)
+*[Watch on Vimeo](https://vimeo.com/1246397572)*
 
 **Video Chapters:**
 See how Bitwarden works in your browser, from saving a password the first time you log in to autofilling your credentials on return visits. Download the browser extension and get set up in minutes.
@@ -12778,15 +12764,6 @@ Join a free 30-minute live session hosted by the Bitwarden team. See the product
 [Embedded content componentCtaLink]
 
 ## Get started
-
-### Join your team (3 min)
-
-Check your inbox for an invitation to your new organization! If you already have an existing account, great! All you need to do is accept the invitation. If you don’t, you will be prompted to create an account after you accept the invitation:
-
-![Organization invitation](https://bitwarden.com/assets/4Fe96NuWb7yRe6muKf7UbZ/bcb1a8df0bc2ffdecbcd86b82d16c9a3/2025-09-03_10-41-25.png)
-
-[![Vimeo Video](https://vumbnail.com/1086379394.jpg)](https://vimeo.com/1086379394)
-*[Watch on Vimeo](https://vimeo.com/1086379394)*
 
 ### Your master password (1 min)
 
@@ -12801,7 +12778,7 @@ During sign-up, you'll create a master password for logging in to Bitwarden. It'
 
 The Bitwarden Password Manager web app will list all your vault items, including [logins, cards, identities, and secure notes](https://bitwarden.com/help/managing-items/):
 
-![Password Manager web app](https://bitwarden.com/assets/2xTpSA11EOCzx8VIuVffcF/d3bc18e7fc3c3cb0bf1779fad9262cd3/2024-12-02_13-42-14.png)
+![Password Manager web app](https://bitwarden.com/assets/2xTpSA11EOCzx8VIuVffcF/0fa785431000dece4cb16f84139fca3f/2026-10-12_15-45-22.png)
 
 From the web app, you can fill your vault with information to keep secure, organize your credentials for easy access, and more. Items that you add in any Bitwarden app will sync to other Bitwarden apps you log in to so you can log into accounts from anywhere.
 
@@ -13004,20 +12981,20 @@ Security anywhere is security everywhere! Get the Bitwarden mobile app so you ca
 
 ### Get Bitwarden for all your devices (1 min)
 
-[![Vimeo Video](https://vumbnail.com/796410440.jpg)](https://vimeo.com/796410440)
-*[Watch on Vimeo](https://vimeo.com/796410440)*
+[![Vimeo Video](https://vumbnail.com/1246397553.jpg)](https://vimeo.com/1246397553)
+*[Watch on Vimeo](https://vimeo.com/1246397553)*
 
 Download Bitwarden apps for all your devices [here](https://bitwarden.com/download/).
 
 ### Change the default language (2 min)
 
-[![Vimeo Video](https://vumbnail.com/795737043.jpg)](https://vimeo.com/795737043)
-*[Watch on Vimeo](https://vimeo.com/795737043)*
+[![Vimeo Video](https://vumbnail.com/1246397554.jpg)](https://vimeo.com/1246397554)
+*[Watch on Vimeo](https://vimeo.com/1246397554)*
 
 ### Using Custom Fields (2 min)
 
-[![Vimeo Video](https://vumbnail.com/821402921.jpg)](https://vimeo.com/821402921)
-*[Watch on Vimeo](https://vimeo.com/821402921)*
+[![Vimeo Video](https://vumbnail.com/1246397616.jpg)](https://vimeo.com/1246397616)
+*[Watch on Vimeo](https://vimeo.com/1246397616)*
 
 **Video Chapters:**
 Learn more about using custom fields [here](https://bitwarden.com/help/custom-fields/).

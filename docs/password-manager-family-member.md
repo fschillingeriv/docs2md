@@ -10,8 +10,8 @@ Welcome to the family! This course shows you how to use your Bitwarden account, 
 
 ### Browser extension (4 min)
 
-[![Vimeo Video](https://vumbnail.com/1084695614.jpg)](https://vimeo.com/1084695614)
-*[Watch on Vimeo](https://vimeo.com/1084695614)*
+[![Vimeo Video](https://vumbnail.com/1246397572.jpg)](https://vimeo.com/1246397572)
+*[Watch on Vimeo](https://vimeo.com/1246397572)*
 
 **Video Chapters:**
 See how Bitwarden works in your browser, from saving a password the first time you log in to autofilling your credentials on return visits. Download the browser extension and get set up in minutes.
@@ -43,7 +43,7 @@ During sign-up, you'll create a master password for logging in to Bitwarden. It'
 
 The Bitwarden Password Manager web app will list all your vault items, including [logins, cards, identities, and secure notes](https://bitwarden.com/help/managing-items/):
 
-![Password Manager web app](https://bitwarden.com/assets/2xTpSA11EOCzx8VIuVffcF/d3bc18e7fc3c3cb0bf1779fad9262cd3/2024-12-02_13-42-14.png)
+![Password Manager web app](https://bitwarden.com/assets/2xTpSA11EOCzx8VIuVffcF/0fa785431000dece4cb16f84139fca3f/2026-10-12_15-45-22.png)
 
 From the web app, you can fill your vault with information to keep secure, organize your credentials for easy access, and more. Items that you add in any Bitwarden app will sync to other Bitwarden apps you log in to so you can log into accounts from anywhere.
 
@@ -51,9 +51,9 @@ From the web app, you can fill your vault with information to keep secure, organ
 
 As a member of your organization, you can securely share information like credit cards and streaming logins with members of your family. Shared items can be accessed through a separate vault that is added to your Bitwarden apps when you join the organization:
 
-![Organization-enabled vault](https://bitwarden.com/assets/4D2tlh9YKPzDY20SYGVKcG/dff56b66549d29405b1af211860f698e/2024-12-03_14-07-28.png)
+![Access a shared vault](https://bitwarden.com/assets/4D2tlh9YKPzDY20SYGVKcG/f4278fb2fb94bd4dc358b5bacb00c9ce/2026-10-05_11-42-22.png)
 
-Shared items are grouped-together into [collections](https://bitwarden.com/help/about-collections/), which your family can organize based on things like who can have access unit (e.g. "Parents Only"), the type of logins they contain (e.g. "Streaming Logins"), and more.
+Shared items are grouped-together into [collections](https://bitwarden.com/help/about-shared-folders/), which your family can organize based on things like who can have access unit (e.g. "Parents Only"), the type of logins they contain (e.g. "Streaming Logins"), and more.
 
 Learn [how to share credentials with your team](https://bitwarden.com/help/sharing/).
 
@@ -236,7 +236,7 @@ Long-press in any text field to autofill on iOS (requires keyboard autofill to b
 
 As a member of your organization, you can securely share information like login credentials and credit cards. Shared items are grouped-together into [collections](https://bitwarden.com/help/sharing/).
 
-![Courses - Personal Collections](https://bitwarden.com/assets/7wwt8vRq23ZkVOg4K2eyb9/6064ce43049a04a220386ef071cf8a00/Screenshot_2025-12-13_at_1.22.55â__AM.png)
+![Courses - Personal Collections](https://bitwarden.com/assets/7wwt8vRq23ZkVOg4K2eyb9/eaaa8435a309ab605c17440f1d6ea95c/Shared_folders_-_Filter.png)
 *Courses - Personal Collections*
 
 ## Sharing with Bitwarden Send

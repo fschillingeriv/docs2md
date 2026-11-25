@@ -10,8 +10,8 @@ Get up to speed on using Bitwarden as a team member. This course shows you how t
 
 ### Browser extension (4 min)
 
-[![Vimeo Video](https://vumbnail.com/1084695614.jpg)](https://vimeo.com/1084695614)
-*[Watch on Vimeo](https://vimeo.com/1084695614)*
+[![Vimeo Video](https://vumbnail.com/1246397572.jpg)](https://vimeo.com/1246397572)
+*[Watch on Vimeo](https://vimeo.com/1246397572)*
 
 **Video Chapters:**
 See how Bitwarden works in your browser, from saving a password the first time you log in to autofilling your credentials on return visits. Download the browser extension and get set up in minutes.
@@ -23,15 +23,6 @@ Join a free 30-minute live session hosted by the Bitwarden team. See the product
 [Embedded content componentCtaLink]
 
 ## Get started
-
-### Join your team (3 min)
-
-Check your inbox for an invitation to your new organization! If you already have an existing account, great! All you need to do is accept the invitation. If you don’t, you will be prompted to create an account after you accept the invitation:
-
-![Organization invitation](https://bitwarden.com/assets/4Fe96NuWb7yRe6muKf7UbZ/bcb1a8df0bc2ffdecbcd86b82d16c9a3/2025-09-03_10-41-25.png)
-
-[![Vimeo Video](https://vumbnail.com/1086379394.jpg)](https://vimeo.com/1086379394)
-*[Watch on Vimeo](https://vimeo.com/1086379394)*
 
 ### Your master password (1 min)
 
@@ -46,7 +37,7 @@ During sign-up, you'll create a master password for logging in to Bitwarden. It'
 
 The Bitwarden Password Manager web app will list all your vault items, including [logins, cards, identities, and secure notes](https://bitwarden.com/help/managing-items/):
 
-![Password Manager web app](https://bitwarden.com/assets/2xTpSA11EOCzx8VIuVffcF/d3bc18e7fc3c3cb0bf1779fad9262cd3/2024-12-02_13-42-14.png)
+![Password Manager web app](https://bitwarden.com/assets/2xTpSA11EOCzx8VIuVffcF/0fa785431000dece4cb16f84139fca3f/2026-10-12_15-45-22.png)
 
 From the web app, you can fill your vault with information to keep secure, organize your credentials for easy access, and more. Items that you add in any Bitwarden app will sync to other Bitwarden apps you log in to so you can log into accounts from anywhere.
 
@@ -249,20 +240,20 @@ Security anywhere is security everywhere! Get the Bitwarden mobile app so you ca
 
 ### Get Bitwarden for all your devices (1 min)
 
-[![Vimeo Video](https://vumbnail.com/796410440.jpg)](https://vimeo.com/796410440)
-*[Watch on Vimeo](https://vimeo.com/796410440)*
+[![Vimeo Video](https://vumbnail.com/1246397553.jpg)](https://vimeo.com/1246397553)
+*[Watch on Vimeo](https://vimeo.com/1246397553)*
 
 Download Bitwarden apps for all your devices [here](https://bitwarden.com/download/).
 
 ### Change the default language (2 min)
 
-[![Vimeo Video](https://vumbnail.com/795737043.jpg)](https://vimeo.com/795737043)
-*[Watch on Vimeo](https://vimeo.com/795737043)*
+[![Vimeo Video](https://vumbnail.com/1246397554.jpg)](https://vimeo.com/1246397554)
+*[Watch on Vimeo](https://vimeo.com/1246397554)*
 
 ### Using Custom Fields (2 min)
 
-[![Vimeo Video](https://vumbnail.com/821402921.jpg)](https://vimeo.com/821402921)
-*[Watch on Vimeo](https://vimeo.com/821402921)*
+[![Vimeo Video](https://vumbnail.com/1246397616.jpg)](https://vimeo.com/1246397616)
+*[Watch on Vimeo](https://vimeo.com/1246397616)*
 
 **Video Chapters:**
 Learn more about using custom fields [here](https://bitwarden.com/help/custom-fields/).

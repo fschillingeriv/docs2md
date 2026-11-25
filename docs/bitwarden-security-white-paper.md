@@ -135,7 +135,7 @@ When a recovery action is taken:
 
 1. The organization**RSA Private Key** is decrypted with the **Organization Symmetric Key**.
 2. The user's **Account Recovery Key** is decrypted with the decrypted **RSA Private Key**, resulting in the **User Symmetric Key** (referred to as "account encryption key" in-product).
-3. The **User Symmetric Key** is encrypted for the new **Master Password**. Similar to a standard password change, The server-stored encrypted account encryption key, and server authentication hash are replaced.
+3. The **User Symmetric Key** is encrypted for the new **Master Password**. Similar to a standard password change, the server-stored encrypted account encryption key, and server authentication hash are replaced.
 
 ## End-to-end encryption
 
@@ -224,7 +224,7 @@ When the new user logs in to their account, the client application uses the decr
 Vault data is protected from brute-force attacks through a key derivation function (KDF) that secures both authentication and decryption with your master password. 
 
 - **Encryption version 1 accounts** use PBKDF2 with 600,000 iterations.
-- **Encryption version 2 accounts** use Argon2id with 6 iterations and 32 MiB of memory, which provides stronger protection through it's memory hard design.
+- **Encryption version 2 accounts** use Argon2id with 6 iterations and 32 MiB of memory, which provides stronger protection through it's memory-hard design.
 
 Both configurations exceed OWASP recommendations and are updated as standards evolve. 
 
@@ -478,7 +478,7 @@ This section will cover the measures taken to ensure that data remains secure:
 
 ### How vault data is encrypted
 
-All vault data (logins, passkeys, cards, identities, notes, and secrets) is protected with end-to-end-encryption. Data that you choose to store in Bitwarden is first stored as an object called a Cipher. Ciphers are encrypted locally when a vault item is created, edited, or imported, using a unique, random, 64-byte **per-vault item key**. Each **per-vault item key** is encrypted with either the **User Symmetric Key** or the **Organization Symmetric Key**, depending on whether the item is individually or organizationally owned, before being sent to Bitwarden servers. These encryption operations are performed entirely on the Bitwarden client application.
+All vault data (logins, passkeys, cards, identities, notes, and secrets) is protected with end-to-end encryption. Data that you choose to store in Bitwarden is first stored as an object called a Cipher. Ciphers are encrypted locally when a vault item is created, edited, or imported, using a unique, random, 64-byte **per-vault item key**. Each **per-vault item key** is encrypted with either the **User Symmetric Key** or the **Organization Symmetric Key**, depending on whether the item is individually or organizationally owned, before being sent to Bitwarden servers. These encryption operations are performed entirely on the Bitwarden client application.
 
 When a user logs in to Bitwarden, the client gains access to their **User Symmetric Key** by decrypting their **Protected Symmetric Key** using the **Stretched Master Key**. If they're a member of an organization, the client gains access to the **Organization Symmetric Key** through their **RSA Private Key**. With one of these keys, **per-vault item keys** are locally decrypted and the resultant value is used to decrypt individual or organization vault data.
 
@@ -535,7 +535,7 @@ When you use the website or communicate with us (e.g., via email) you will provi
 - Name
 - Business name and address
 - Business telephone number
-- Email address
+- Email addresses
 - IP-address and other online identifiers
 - Any customer testimonial you have given us consent to share.
 - Information you provide to the Site's Interactive Areas, such as fillable forms or text boxes, training, webinars or event registration.
@@ -609,9 +609,9 @@ Bitwarden is open source software. All of our source code is hosted on GitHub an
 
 ### Code scanning
 
-In addition to Bitwarden source code being audited by reputable third-party security auditing firms and independent security researchers, Bitwarden source code is scanned by the following set of tools whenever a push is made to any branch in any Bitwarden repository:
+In addition to Bitwarden source code being audited by reputable third-party security auditing firms and independent security researchers, Bitwarden also runs an internal red-teaming program that generates audit reports for resolution. Additionally, Bitwarden source code is scanned by the following set of tools whenever a push is made to any branch in any Bitwarden repository:
 
-- **SonarQube**: Used for code quality analysis to ensure best practices for security, reliability, and maintainability are followed.
+- **Aikido**: Used for security findings, software composition analysis, and code quality analysis to ensure best practices for security, reliability, and maintainability are followed.
 - **Codecov**: Used for test coverage analysis to maximize the amount of code that is included in automated testing.
 - **Linters**: Several security-focused linters are also used to inspect all code changes.
 

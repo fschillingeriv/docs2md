@@ -10,8 +10,8 @@ This course walks you through getting started with Bitwarden as an Enterprise us
 
 ### Browser extension (4 min)
 
-[![Vimeo Video](https://vumbnail.com/1084695614.jpg)](https://vimeo.com/1084695614)
-*[Watch on Vimeo](https://vimeo.com/1084695614)*
+[![Vimeo Video](https://vumbnail.com/1246397572.jpg)](https://vimeo.com/1246397572)
+*[Watch on Vimeo](https://vimeo.com/1246397572)*
 
 **Video Chapters:**
 See how Bitwarden works in your browser, from saving a password the first time you log in to autofilling your credentials on return visits. Download the browser extension and get set up in minutes.
@@ -32,10 +32,10 @@ There are a few different ways to join a Bitwarden organization; the one you'll 
 
 If you're not sure, ask the IT team at your company or your manager for information on how you're expected to join Bitwarden.
 
-[![Vimeo Video](https://vumbnail.com/1086379394.jpg)](https://vimeo.com/1086379394)
-*[Watch on Vimeo](https://vimeo.com/1086379394)*
+[![Vimeo Video](https://vumbnail.com/1246397603.jpg)](https://vimeo.com/1246397603)
+*[Watch on Vimeo](https://vimeo.com/1246397603)*
 
-### Master password vs trusted devices (2 min)
+### Using a Bitwarden master password or Single Sign-on with Trusted Devices (2 min)
 
 ### Your master password
 
@@ -50,17 +50,14 @@ In most cases, but not all, you'll create a master password for logging in to Bi
 
 In other cases, logging in to Bitwarden will require that the device you're logging in from be registered as a trusted one. When you join the organization, the device you use to join will automatically be registered as trusted, but you should [acquaint yourself with the process for adding more trusted devices](https://bitwarden.com/help/add-a-trusted-device/) so you can securely access company credentials on-the-go.
 
-[![Vimeo Video](https://vumbnail.com/1075687841.jpg)](https://vimeo.com/1075687841)
-*[Watch on Vimeo](https://vimeo.com/1075687841)*
-
-**Video Chapters:**
-Learn more about how users will experience the SSO Login workflow when the Enterprise Organization is configured for [SSO with Trusted Device Encryption](https://bitwarden.com/help/about-trusted-devices/).
+[![Vimeo Video](https://vumbnail.com/1246397611.jpg)](https://vimeo.com/1246397611)
+*[Watch on Vimeo](https://vimeo.com/1246397611)*
 
 ### Get to know your vault (2 min)
 
 The Bitwarden Password Manager web app will list all your vault items, including [logins, cards, identities, and secure notes](https://bitwarden.com/help/managing-items/):
 
-![Password Manager web app](https://bitwarden.com/assets/2xTpSA11EOCzx8VIuVffcF/d3bc18e7fc3c3cb0bf1779fad9262cd3/2024-12-02_13-42-14.png)
+![Password Manager web app](https://bitwarden.com/assets/2xTpSA11EOCzx8VIuVffcF/0fa785431000dece4cb16f84139fca3f/2026-10-12_15-45-22.png)
 
 From the web app, you can fill your vault with information to keep secure, organize your credentials for easy access, and more. Items that you add in any Bitwarden app will sync to other Bitwarden apps you log in to so you can log into accounts from anywhere.
 
@@ -271,20 +268,20 @@ Security anywhere is security everywhere! Get the Bitwarden mobile app so you ca
 
 ### Get Bitwarden for all your devices (1 min)
 
-[![Vimeo Video](https://vumbnail.com/796410440.jpg)](https://vimeo.com/796410440)
-*[Watch on Vimeo](https://vimeo.com/796410440)*
+[![Vimeo Video](https://vumbnail.com/1246397553.jpg)](https://vimeo.com/1246397553)
+*[Watch on Vimeo](https://vimeo.com/1246397553)*
 
 Download Bitwarden apps for all your devices [here](https://bitwarden.com/download/).
 
 ### Change the default language (2 min)
 
-[![Vimeo Video](https://vumbnail.com/795737043.jpg)](https://vimeo.com/795737043)
-*[Watch on Vimeo](https://vimeo.com/795737043)*
+[![Vimeo Video](https://vumbnail.com/1246397554.jpg)](https://vimeo.com/1246397554)
+*[Watch on Vimeo](https://vimeo.com/1246397554)*
 
 ### Using Custom Fields (2 min)
 
-[![Vimeo Video](https://vumbnail.com/821402921.jpg)](https://vimeo.com/821402921)
-*[Watch on Vimeo](https://vimeo.com/821402921)*
+[![Vimeo Video](https://vumbnail.com/1246397616.jpg)](https://vimeo.com/1246397616)
+*[Watch on Vimeo](https://vimeo.com/1246397616)*
 
 **Video Chapters:**
 Learn more about using custom fields [here](https://bitwarden.com/help/custom-fields/).

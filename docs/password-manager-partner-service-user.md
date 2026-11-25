@@ -27,7 +27,7 @@ The Provider Portal is an all-in-one management experience that enabled provider
 
 ### Onboard clients (5 min)
 
-As a service user, you'll have the ability to set up your customer’s [collection](https://bitwarden.com/help/about-collections/) and [group](https://bitwarden.com/help/about-groups/) structure, [import data](https://bitwarden.com/help/import-to-org/), and set up [policies](https://bitwarden.com/help/policies/) and SSO. Learn how to take the first steps toward configuring a [successful Client Organization](https://bitwarden.com/help/client-org-setup/#initial-setup-procedure/).
+As a service user, you'll have the ability to set up your customer’s [collection](https://bitwarden.com/help/about-shared-folders/) and [group](https://bitwarden.com/help/about-groups/) structure, [import data](https://bitwarden.com/help/import-to-org/), and set up [policies](https://bitwarden.com/help/policies/) and SSO. Learn how to take the first steps toward configuring a [successful Client Organization](https://bitwarden.com/help/client-org-setup/#initial-setup-procedure/).
 
 ### Learn about client administration (5 min)
 

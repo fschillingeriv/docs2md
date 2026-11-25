@@ -13,8 +13,8 @@ Ready to finally get your passwords under control? This course walks you through
 
 ### Browser extension (4 min)
 
-[![Vimeo Video](https://vumbnail.com/1084695614.jpg)](https://vimeo.com/1084695614)
-*[Watch on Vimeo](https://vimeo.com/1084695614)*
+[![Vimeo Video](https://vumbnail.com/1246397572.jpg)](https://vimeo.com/1246397572)
+*[Watch on Vimeo](https://vimeo.com/1246397572)*
 
 **Video Chapters:**
 See how Bitwarden works in your browser, from saving a password the first time you log in to autofilling your credentials on return visits. Download the browser extension and get set up in minutes.
@@ -29,8 +29,8 @@ Join a free 30-minute live session hosted by the Bitwarden team. See the product
 
 ### Sign up for Bitwarden (3 min)
 
-[![Vimeo Video](https://vumbnail.com/1168625816.jpg)](https://vimeo.com/1168625816)
-*[Watch on Vimeo](https://vimeo.com/1168625816)*
+[![Vimeo Video](https://vumbnail.com/1246397573.jpg)](https://vimeo.com/1246397573)
+*[Watch on Vimeo](https://vimeo.com/1246397573)*
 
 Bitwarden offers free accounts with no limits to the number of devices or number of logins you can use. [Why wait?](https://bitwarden.com/go/start-free/) Learn more about creating your Bitwarden account [here](https://bitwarden.com/help/create-bitwarden-account/).
 
@@ -61,7 +61,7 @@ The Bitwarden [Security Readiness Kit ](https://bitwarden.com/resources/bitwarde
 
 The Bitwarden Password Manager web app will list all your vault items, including [logins, cards, identities, and secure notes](https://bitwarden.com/help/managing-items/):
 
-![Password Manager web app](https://bitwarden.com/assets/2xTpSA11EOCzx8VIuVffcF/d3bc18e7fc3c3cb0bf1779fad9262cd3/2024-12-02_13-42-14.png)
+![Password Manager web app](https://bitwarden.com/assets/2xTpSA11EOCzx8VIuVffcF/0fa785431000dece4cb16f84139fca3f/2026-10-12_15-45-22.png)
 
 From the web app, you can fill your vault with information you want to keep secure, organize your credentials for easy access, and more. Your vault syncs across every Bitwarden app you log in to, so items you add on one device are available on all of them. 
 
@@ -249,13 +249,13 @@ Long-press in any text field to autofill on iOS (requires keyboard autofill to b
 
 ### Change the default language (2 min)
 
-[![Vimeo Video](https://vumbnail.com/795737043.jpg)](https://vimeo.com/795737043)
-*[Watch on Vimeo](https://vimeo.com/795737043)*
+[![Vimeo Video](https://vumbnail.com/1246397554.jpg)](https://vimeo.com/1246397554)
+*[Watch on Vimeo](https://vimeo.com/1246397554)*
 
 ### Get Bitwarden for all your devices (1 min)
 
-[![Vimeo Video](https://vumbnail.com/796410440.jpg)](https://vimeo.com/796410440)
-*[Watch on Vimeo](https://vimeo.com/796410440)*
+[![Vimeo Video](https://vumbnail.com/1246397553.jpg)](https://vimeo.com/1246397553)
+*[Watch on Vimeo](https://vimeo.com/1246397553)*
 
 Download Bitwarden apps for all your devices [here](https://bitwarden.com/download/).
 
@@ -266,8 +266,8 @@ Download Bitwarden apps for all your devices [here](https://bitwarden.com/downlo
 
 ### Using Custom Fields (2 min)
 
-[![Vimeo Video](https://vumbnail.com/821402921.jpg)](https://vimeo.com/821402921)
-*[Watch on Vimeo](https://vimeo.com/821402921)*
+[![Vimeo Video](https://vumbnail.com/1246397616.jpg)](https://vimeo.com/1246397616)
+*[Watch on Vimeo](https://vimeo.com/1246397616)*
 
 **Video Chapters:**
 Learn more about using custom fields [here](https://bitwarden.com/help/custom-fields/).

@@ -67,9 +67,9 @@ During sign-up, you'll create a master password for logging in to Bitwarden. It'
 
 [Create your organization](https://bitwarden.com/help/about-organizations/#create-an-organization/) today by selecting the **New organization** button in the Bitwarden web app:
 
-![New organization](https://bitwarden.com/assets/3eSqWiTIuPSFxXdo5AAjT9/248b0fa7bb381add0d71682acd244a63/2024-12-03_13-57-58.png)
+![Add a plan](https://bitwarden.com/assets/3eSqWiTIuPSFxXdo5AAjT9/a56345c66867dc93f60cf4c7bb655534/2026-10-05_11-57-32.png)
 
-### Or join and existing organization (1 min)
+### Or join an existing organization (1 min)
 
 If your organization has already been created, ask the other member of your organization to send you an invite.
 
@@ -77,15 +77,15 @@ If your organization has already been created, ask the other member of your orga
 
 Once created, you'll land in the Admin Console, which is the central hub for all things sharing and organization administration. As the organization owner, you'll be able to see your **Vault**items and [collections](https://bitwarden.com/help/getting-started-organizations/#get-to-know-collections/), to manage **Members,** run **Reports**, change **Billing**settings, and configure other organization **Settings**:
 
-![Free organization Admin Console](https://bitwarden.com/assets/hzBuypc5ISzqC3jUmYbea/edcb03ce3d3071cea4f9afb6c7f8eca9/2024-12-03_13-46-09.png)
+![Admin Console in dropdown](https://bitwarden.com/assets/hzBuypc5ISzqC3jUmYbea/b9cc66b907935cc98349964d1d22105f/Admin_Console.png)
 
 ### Managing vault items and collections (3 min)
 
 As an owner or admin, you might be responsible for managing access to **vault items**, like shared credentials, for your company or team. You can create directly from the web app and assign them to collections in order to share them with your team: 
 
-![Assign to collections in bulk](https://bitwarden.com/assets/1u6EPNgAlCnvC9DcmUIosQ/e403afa9610a8fc26176d9f4223d8392/Assign_to_collections_in_bulk_edited.png)
+![Assign to shared folders in bulk](https://bitwarden.com/assets/1u6EPNgAlCnvC9DcmUIosQ/dc20796df6350c58c981e7da60bf0268/Assign_to_Shared_folder.png)
 
-Speaking of [**collections**](https://bitwarden.com/help/about-collections/), they're an important construct for grouping together related logins, notes, cards, and identities for secure sharing with your organization:
+Speaking of [**collections**](https://bitwarden.com/help/about-shared-folders/), they're an important construct for grouping together related logins, notes, cards, and identities for secure sharing with your organization:
 
 - Organizations can define access to collections, allowing users or groups to access only the items they need.
 - Items stored in an organization's collections(s) do not belong to any individual user, but rather to the organization.
@@ -104,7 +104,7 @@ As an owner or admin, you might be responsible for managing members of your team
 
 Members can assigned directly to collections in order to regulate what vault data they have access to, but so can [**groups**](https://bitwarden.com/help/about-groups/). Groups relate together individual members and provide a scalable way to assign access to and permissions for specific collections:
 
-![New group ](https://bitwarden.com/assets/FefJG4qBRiWkTzsxBKfm6/53093b4dd48e534cdde9f3e249d3c382/2024-12-03_14-22-27.png)
+![Create a group](https://bitwarden.com/assets/FefJG4qBRiWkTzsxBKfm6/cb530424f2ae7a583cb2ccd59771785e/2026-10-05_10-56-34.png)
 
 ### Integrations and more (1 min)
 
@@ -123,13 +123,8 @@ Prefer reading? Read the full [documentation](https://bitwarden.com/help/import-
 
 ### Web App (1 min)
 
-[![Vimeo Video](https://vumbnail.com/1145638406.jpg)](https://vimeo.com/1145638406)
-*[Watch on Vimeo](https://vimeo.com/1145638406)*
-
-**Video Chapters:**
-Learn how to import passwords into your organization using the Admin Console in the Bitwarden Web App.
-
-[Embedded content componentCtaLink]
+[![Vimeo Video](https://vumbnail.com/1246397580.jpg)](https://vimeo.com/1246397580)
+*[Watch on Vimeo](https://vimeo.com/1246397580)*
 
 ### Command Line Interface (1 min)
 
