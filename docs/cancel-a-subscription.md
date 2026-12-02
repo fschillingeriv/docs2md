@@ -4,7 +4,7 @@ URL: https://bitwarden.com/help/cancel-a-subscription/
 
 # Cancel a Subscription
 
-Bitwarden subscriptions renew automatically so you don't lose access to paid features. If you cancel automatic renewal, you can continue using your subscription until the end of your current billing cycle. After your subscription ends, you'll lose access to paid features, but your [account or organization won't be deleted](https://bitwarden.com/help/delete-your-account/). If your subscription is less than 30 days old, [contact us](https://bitwarden.com/contact/) for a refund.
+Bitwarden subscriptions renew automatically so you don't lose access to paid features. If you cancel automatic renewal, you can continue using your subscription until the end of your current billing cycle. After your subscription ends, you'll lose access to paid features, but your [account or organization won't be deleted](https://bitwarden.com/help/delete-your-account/).
 
 > [!NOTE] Deleted accounts will not renew
 > Deleting your account also stops your subscription from renewing at the end of your billing cycle, the same as canceling it. To keep your account but cancel your subscription, follow the steps below.
@@ -25,8 +25,8 @@ To cancel a personal subscription:
 
 ### After personal cancellation
 
-> [!NOTE] Bitwarden refunds 
-> If you cancel a premium subscription **within 30 days of the its creation**, contact us for a refund. Subscriptions older than 30 days are not eligible for a refund.
+> [!NOTE] Premium or Families Refunds
+> If you cancel a premium individual or families subscription within 30 days of creating it, you may be eligible for an **automatic refund**. You do not need to contact support in order to receive a refund, if you are eligible.
 
 When you confirm cancellation, your account will move into a **Pending cancellation**status until the noted **Next charge**date is reached.
 
@@ -64,4 +64,4 @@ When the **Next charge**date is reached, your account will revert to a free indi
 
 - **Organization members**: Existing members and groups **will not** be removed from the organization. If for any reason you'd like to reinstate your subscription, members will not need to take action to regain access.
 - **Premium features**: All members of the organization will lose access to premium features while your your organization is disabled, as described in the **After personal cancellation** section of this page.
-- **Organization-owned items**: Organization-owned items and collections **will not**be deleted. Organization owners will retain access to organization-owned vault items, but all other members will lose access to shared items while your organization is disabled.
+- **Shared vault items**: Shared vault items and shared folders **will not**be deleted. Organization owners will retain access to shared vault items, but all other members will lose access to shared items while your organization is disabled.

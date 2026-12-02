@@ -49,8 +49,8 @@ Complete the following steps to start your organization:
 
 Paid organizations (Families, Teams, or Enterprise) automatically provide all users with access to premium features. If you had a premium individual subscription at the time of creating the organization, you can cancel your premium individual subscription without losing access to premium features.
 
-> [!NOTE] Bitwarden refunds 
-> If you cancel a premium subscription **within 30 days of the its creation**, contact us for a refund. Subscriptions older than 30 days are not eligible for a refund.
+> [!NOTE] Premium or Families Refunds
+> If you cancel a premium individual or families subscription within 30 days of creating it, you may be eligible for an **automatic refund**. You do not need to contact support in order to receive a refund, if you are eligible.
 
 To cancel your premium individual subscription:
 

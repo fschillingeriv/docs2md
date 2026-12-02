@@ -36,6 +36,7 @@ The Bitwarden desktop app is available for Windows, macOS, and Linux through a v
 | Integration with OS | ✓ | ✓ |
 | Startup on Launch | ✓ | ✓ |
 | Direct Importer | ✓ | |
+| Bundled [Safari web extension](https://bitwarden.com/help/install-safari-app-extension/) | | ✓ |
 | Secure Storage | ✓ | ✓ |
 | Process Isolation | ✓ | ✓ |
 
