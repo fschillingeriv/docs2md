@@ -43705,8 +43705,8 @@ In order to enforce integrity and authentication with AES, Bitwarden also uses H
 
 Public Key cryptography, also known as asymmetric cryptography, facilitates secure data sharing features in Bitwarden such as organizations and emergency access. Bitwarden uses the RSA cryptosystem with Optimal Asymmetric Encryption Padding (OAEP) scheme.
 
-> [!NOTE] Bitwarden investigating post-quantim cryptography
-> Bitwarden is currently investigating post-quantum cryptography options.
+> [!NOTE] Post-Quantum
+> Bitwarden is currently implementing post-quantum cryptography that replaces RSA.
 
 ##
 ---
