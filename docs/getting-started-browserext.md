@@ -17,7 +17,7 @@ Let's start your Bitwarden browser extension journey by adding a new login item 
 
 To create a new login item:
 
-1. Navigate to the 🔒 **Vault**tab and select the + **New**icon.
+1. Navigate to the 🔒 **Vault**tab and select the + **Add**icon.
 2. Choose which type of item to create (in this case, select **Login**).
 3. Enter the basic information for this login. For now, give the item:
 
@@ -27,7 +27,7 @@ To create a new login item:
 4. You may select a folder from the [Folders](https://bitwarden.com/help/folders/) dropdown. 
 
 > [!TIP] Selecting Owner if creating an item for an org (browser extension).
-> If you're using Bitwarden in your workplace, you can use the **Owner**dropdown to create this item within your [organization](https://bitwarden.com/help/about-organizations/) instead of in your individual vault.
+> If you're using Bitwarden in your workplace, you can use the **Vault**dropdown to create this item within your [shared vault](https://bitwarden.com/help/about-organizations/) instead of in your individual vault.
 5. In the **Website (URI)**field, enter the URL where you log in to the account (for example, `https://instagram.com/login`).
 6. Nice work! Select **Save**to continue.
 
@@ -39,13 +39,13 @@ Now that you have saved a new login, let's improve its security by replacing you
 
 To autofill, open the Bitwarden browser extension while you're on the website's login page. If the item is listed within the **Autofill suggestions** section on the 🔒 **Vault**view, click on the item to autofill it:
 
-![Click item to autofill](https://bitwarden.com/assets/3tnagVMjtTufvRCrih3ctQ/9277f05114868cf0c37c069c565f2f95/Click_item_to_autofill.png)
+![Click item to autofill](https://bitwarden.com/assets/3tnagVMjtTufvRCrih3ctQ/592b00429018924b9d4a336d19d181a4/2026-10-13_10-30-07.png)
 *Click item to autofill*
 2. Once logged in, find where you can change your password.
 3. On the website's change password form, enter your **Current Password**, which you can copy and paste from Bitwarden using the [clone] **Copy icon**:
 
-![Standard copy icon](https://bitwarden.com/assets/7y8WE9sWACC2KLASo9yASw/d1b1f78084ed20940ec76fc397b25ae8/Standard_copy_icon.png)
-*Standard copy icon*
+![Copy a password](https://bitwarden.com/assets/7y8WE9sWACC2KLASo9yASw/ec527c6f34836768e99d363e818a6911/2026-10-13_10-33-52.png)
+*Copy a password*
 4. Once your old password is filled in, open the login item in Bitwarden and select **Edit**.
 5. In the **Password** box, select [generate] **Generate**and tweak your password settings to your liking. You can use to [generate] icon until you get a password you like and, once you do, select **Use this password**. Moving from `Fido1234` to `X@Ln@x9J@&u@5n##B` can stop a hacker in their tracks.
 6. Select **Save**.
@@ -89,13 +89,13 @@ Do you have multiple Bitwarden accounts, perhaps one for personal use and one fo
 
 To login to an additional account, select the currently logged-in account from the top-right corner of the browser extension:
 
-![Browser extension account switching](https://bitwarden.com/assets/7xbbMZ89zcTHz6ee0cA1MK/8d8972a6b995b3fd7367f248c9c60d69/screenshot_3.png)
-*Browser extension account switching*
+![Account switching on browser extensions](https://bitwarden.com/assets/7xbbMZ89zcTHz6ee0cA1MK/0065d7530679988f5e30bc56249ca22a/2026-10-05_09-45-54.png)
+*Account switching on browser extensions*
 
 Once you have opened the account switching menu, select + **Add account**:
 
-![Browser extension Add account](https://bitwarden.com/assets/343trVk3zLCF7Z12uA5wjO/ac2f56fc907372335f30d1dbf68116a1/screenshot_4.png)
-*Browser extension Add account*
+![Add an account on browser extension](https://bitwarden.com/assets/343trVk3zLCF7Z12uA5wjO/4ac4f579aa638d4e6f91a01078bf8385/2026-10-05_09-52-50.png)
+*Add an account on browser extension*
 
 Once you log in to your second account, you can quickly swap between them from the same menu, which will also show the current status of each account's vault (*locked or unlocked*). If you log out of one of these accounts, it will be removed from this list. 
 
@@ -114,12 +114,14 @@ Most web browsers will automatically save your passwords by default, but experts
 
 There are lots of ways to autofill credentials with Bitwarden browser extensions! The basic method is to open the Bitwarden browser extension while you're on the website's login page and, in the 🔒 **Vault**tab, select the suggested item for your login details to be autofilled:
 
-![Click item to autofill](https://bitwarden.com/assets/3tnagVMjtTufvRCrih3ctQ/9277f05114868cf0c37c069c565f2f95/Click_item_to_autofill.png)
+![Click item to autofill](https://bitwarden.com/assets/3tnagVMjtTufvRCrih3ctQ/592b00429018924b9d4a336d19d181a4/2026-10-13_10-30-07.png)
 *Click item to autofill*
 
-Note that, when you have logins saved for a website you're trying to log in to, Bitwarden browser extensions will overlay a notification bubble reporting the number of logins you have for that website. Those items will appear at the top of your **Autofill suggestions.** You can filter what will appear in the suggestions and what's displayed in the **All items** list using the filter dropdown menus, which can be shown or hidden using the 🎚️ button:
+Note that, when you have logins saved for a website you're trying to log in to, Bitwarden browser extensions will overlay a notification bubble reporting the number of logins you have for that website. Those items will appear at the top of your **Autofill suggestions.** 
 
-![Browser extension filters](https://bitwarden.com/assets/12UsFuA2sxbUCBMIczJsxv/6376ae661b966e4698375c2af2c27c0d/Browser_extension_filters.png)
+You can filter what will appear in the suggestions and what's displayed in the **All items** list using the filter menus, which can be opened using the 🎚️ button:
+
+![Browser extension filters](https://bitwarden.com/assets/12UsFuA2sxbUCBMIczJsxv/ee92113837602e74df323bdeb937c0cf/2026-11-09_13-19-14.png)
 *Browser extension filters*
 
 There are plenty of other methods and ways of customizing autofill from your browser extension, including [context menus and keyboard shortcuts](https://bitwarden.com/help/auto-fill-browser/). Learn more.
@@ -153,7 +155,7 @@ For fast access to your credentials, setup a [PIN](https://bitwarden.com/help/un
 
 The Bitwarden browser extension has a pop-out feature that will allow you to reposition the client while using your internet browser. To pop-out the browser extension, select the icon shown in the following screenshot:
 
-![Browser extension pop-out](https://bitwarden.com/assets/1cbJy0jLBmSQmRumvYzVwp/a9e43f4c154686249056924eb3e56323/pop_out_screenshot.png)
+![Browser extension pop-out](https://bitwarden.com/assets/1cbJy0jLBmSQmRumvYzVwp/5bb7fac0c199da85edb83a8a635c05b6/2026-10-13_10-44-45.png)
 *Browser extension pop-out*
 
 The browser extension will not observe your chosen [vault timeout](https://bitwarden.com/help/vault-timeout/) settings when popped-out.
@@ -162,9 +164,9 @@ The browser extension will not observe your chosen [vault timeout](https://bitwa
 
 The Bitwarden browser extension has a built-in setting to disable your browser's default password manager. To use this setting:
 
-1. Navigate to the ⚙️ **settings** tab in the Bitwarden browser extension and then select **Autofill**.
+1. Navigate to the ⚙️ **Settings** tab in the Bitwarden browser extension and then select **Autofill**.
 2. Click to enable the **Make Bitwarden your default password manager**.
 
-![Make Bitwarden your default](https://bitwarden.com/assets/5fyBdu5X6JCLu2UsaqYUO0/5cbd0a186251fe8916b5a01be1f3efb8/2026-07-14_14-59-21.png)
-*Make Bitwarden your default*
+![Make Bitwarden your default password manager](https://bitwarden.com/assets/5fyBdu5X6JCLu2UsaqYUO0/bc9c3315e2c4617e6e017c578813499b/2026-10-13_10-47-52.png)
+*Make Bitwarden your default password manager*
 3. A dialogue will appear on screen, select **allow** to give Bitwarden permission to make changes to your browser settings.

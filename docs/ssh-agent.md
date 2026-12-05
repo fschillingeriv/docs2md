@@ -14,10 +14,10 @@ See [About SSH](https://bitwarden.com/help/about-ssh/) for additional informatio
 
 ## Enable SSH Agent
 
-To enable the SSH Agent on your Bitwarden desktop app, navigate to **Settings** and **Enable SSH agent**. Then, adjust the **Ask for authorization when using SSH agent** setting. This setting will determine when Bitwarden will require you to authorize access to an SSH key:
+To enable the SSH Agent on your Bitwarden desktop app, navigate to **Settings** → **App settings** and **Enable SSH agent**. Then, adjust the **Ask for authorization when using SSH agent** setting. This setting will determine when Bitwarden will require you to authorize access to an SSH key:
 
-![Enable SSH storage on desktop client](https://bitwarden.com/assets/7Fx7AnfIPXmiJpHq1lFhTx/d151287d040a69dcb52d36fc6a4593b9/Enable_SSH_agent_updated.png)
-*Enable SSH storage on desktop client*
+![Enable SSH storage on desktop](https://bitwarden.com/assets/7Fx7AnfIPXmiJpHq1lFhTx/659e42ca15e297405c64759aff04ca97/Enable_SSH_storage_on_desktop_.png)
+*Enable SSH storage on desktop*
 
 #### Behavior by vault state
 
@@ -258,7 +258,7 @@ git commit -m "This commit is signed using SSH"
 ```
 7. Bitwarden will prompt you to authorize the key usage based on user settings:
 
-![Authorize SSH with client](https://bitwarden.com/assets/0aGz4U3YpB63EHRWVU2YY/d7e7883eb93065205226df80ffebde7c/github_auth_key.png)
+![Authorize SSH with client](https://bitwarden.com/assets/0aGz4U3YpB63EHRWVU2YY/cb38706d26c1d5769f1d7163066418c7/Authorize_SSH_with_client.png)
 *Authorize SSH with client*
 8. Once authorized, the SSH key will be initiated to approve the commit. You may now push the commit:
 

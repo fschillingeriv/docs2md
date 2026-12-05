@@ -4,22 +4,26 @@ URL: https://bitwarden.com/help/filter-your-vault/
 
 # Filter your Vault
 
-Filtering your vault will control which items will be listed in the Vault or Vaults views. To control vault filtering:
+Filtering your vault controls which items are listed in the All items view or in the vault you're currently viewing. To filter your vault:
 
 ### Web app
 
 Either:
 
-- Select a characteristic from the **Filter**column (in the following screenshot, **Login**).
-- Select one of the colored cards next to an item (in the following screenshot, either **Me**or **My Organization**).
+- Select a characteristic from the **Filter**row (in the following screenshot, **Login**).
+- Select a folder from the **Shared folders** or **My folders** columns.
 
-![Web app filtering](https://bitwarden.com/assets/1UhfLlwmahJgbi0bcBtPLT/b4b1875602b0ea555626c98a388779b8/2024-12-02_14-23-39.png)
+![Web app filtering](https://bitwarden.com/assets/1UhfLlwmahJgbi0bcBtPLT/cdf3dc89af47d8617beb0608c75a7599/2026-11-09_14-47-00.png)
+*Web app filtering*
+
+You can control which columns will appear in your items table with the **Customize** button.
 
 ### Browser extension
 
-Use the **Vault**, **Collection**, **Folder**, or **Type** selectors at the top of the 🔒 **Vault** tab. You toggle the visibility of the filter dropdown menus with the 🎚️ button:
+Select the 🎚️ **filter**s icon and select to filter by **Type**, **Vaults**, **Shared folders**, or **My folders**.
 
-![Browser extension filters](https://bitwarden.com/assets/12UsFuA2sxbUCBMIczJsxv/6376ae661b966e4698375c2af2c27c0d/Browser_extension_filters.png)
+![Browser extension filters](https://bitwarden.com/assets/12UsFuA2sxbUCBMIczJsxv/ee92113837602e74df323bdeb937c0cf/2026-11-09_13-19-14.png)
+*Browser extension filters*
 
 ### Mobile
 
@@ -29,11 +33,32 @@ Choose a vault by selecting the **Vault**menu button (⋯ ) on the **Vaults**tab
 
 ### Desktop
 
-Select a filter criterion from the left-most column:
+Select a filter criterion from the filter row:
 
-![Filtering on desktop](https://bitwarden.com/assets/2Lng0L2TRQ177CaU8EUQ1m/650d82f70422611353ce70a347a99c72/2026-04-23_10-14-43.png)
+![Filtering on desktop](https://bitwarden.com/assets/2Lng0L2TRQ177CaU8EUQ1m/b16970941ec551025a06ece59ea8d55a/2026-11-09_14-49-29.png)
 *Filtering on desktop*
+
+You can control which columns will appear in your items table with the **Customize** button.
 
 ### CLI
 
 Use the `bw list` command with the `--organizationid` option, which can take either an organization identifier or `null`, to list items by vault. [Learn more](https://bitwarden.com/help/cli/#list/).
+
+## Applied filters
+
+Filters you apply appear as chips in the header of the item list, so you can always see what's currently applied. Dismiss a chip to remove that filter.
+
+You can combine filters to narrow the list further, for example a **Type** filter with a **Shared folders** filter.
+
+## Filters persist as you navigate
+
+In the web app and desktop app, filters stay applied as you move around your vault during a session. If you leave the item list and come back, your filters are still in place.
+
+In the browser extension, your selected vault is remembered as you move between pages and between sessions, so the extension no longer resets to **All items**. Filters are saved separately for each vault: a filter you apply in one vault isn't applied to your other vaults.
+
+Vault and filter selections aren't shared between Bitwarden apps. For example, a filter applied in the web app isn't applied in the browser extension.
+
+## Keyboard shortcuts
+
+- `Ctrl/Cmd` + `F`: Focus the vault search field. In the web app, this is used instead of your browser's find-in-page tool.
+- `Esc`: In a filter menu, press once to clear the search text, then again to close the menu.

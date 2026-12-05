@@ -54,7 +54,7 @@ Vault data that is encrypted:
  - Send notes
  - Send encryption key ([learn more](https://bitwarden.com/help/send-encryption/))
 - [Folder](https://bitwarden.com/assets/6qRBtIOjOOjDryxVo35sQF/d3412d19a841da5ee13b9c73818f6a4c/folders1.json) names
-- [Collection](https://bitwarden.com/assets/3KT79LDVKbIhF5cpNk5tL/5097c78255b6abd435233163085cda58/collection1.json) names
+- [Shared folder](https://bitwarden.com/assets/3KT79LDVKbIhF5cpNk5tL/5097c78255b6abd435233163085cda58/collection1.json) names
 
 [Secrets Manager](https://bitwarden.com/help/secrets-manager-overview/) data that is encrypted:
 

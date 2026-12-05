@@ -26,7 +26,7 @@ To get started using the Directory Connector desktop app:
  1. On the Login screen, select **Settings**.
  2. In the **Server URL** field, enter the domain name for Bitwarden instance with `https://`. For example, `https://vault.bitwarden.eu` or `https://your.domain.bitwarden.com`.
  3. Select **Save**.
-3. Log in to Directory Connector using your [organization API key](https://bitwarden.com/help/public-api/#authentication/). If you don't have the API key, reach out to an [organization owner](https://bitwarden.com/help/user-types-access-control/).
+3. Log in to Directory Connector using your [organization API key](https://bitwarden.com/help/public-api/#authentication/). If you don't have the API key, reach out to an [owner](https://bitwarden.com/help/user-types-access-control/).
 4. On the ⚙️ **Settings** tab, connect to your directory and configure [sync options](https://bitwarden.com/help/user-group-filters/). This procedure will vary based on the directory in use, so refer to one of the following articles for instruction:
 
  - [Sync with Active Directory or LDAP](https://bitwarden.com/help/ldap-directory/)

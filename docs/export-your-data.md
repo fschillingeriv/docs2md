@@ -40,23 +40,22 @@ No export formats include trash items or [Sends](https://bitwarden.com/help/abou
 ## Export an individual vault
 
 > [!NOTE] Exporting personal data; no org data
-> Individual vault exports do not include organization-owned data. Only admins, owners, and some custom roles can [export organization items](https://bitwarden.com/help/export-organization-items/) via the web app or CLI. Members with **Manage collection** [permission](https://bitwarden.com/help/collection-permissions/) can, however, export data from collections they can access.
+> Individual vault exports do not include shared vault data. Only admins, owners, and some custom roles can [export shared vault items](https://bitwarden.com/help/export-shared-vaults/) via the web app or CLI. Members with **Manage** [permission](https://bitwarden.com/help/shared-folder-permissions/) can, however, export data from shared folders they can access.
 
 ### Web app
 
 To export vault data:
 
-1. Select **Tools**.
-2. Select **Export**:
+1. Select **Settings** > **Export**.
 
-![Export items](https://bitwarden.com/assets/5PUGzasNsQnABG9gtso4o3/4e4880193ff45c22f0474c129e68e4e3/2025-12-17_11-43-59.png)
-*Export items*
-3. From the **Export from** dropdown menu, select which data to download:
+![Export vault items](https://bitwarden.com/assets/5PUGzasNsQnABG9gtso4o3/100b56341aac43f95f9730f03d94320f/2026-10-07_13-15-11.png)
+*Export vault items*
+2. From the **Export from** dropdown menu, select which data to download. 
 
- - Select **My vault** for your individual vault’s items.
- - Select an organization vault’s name, which will include data from collections where you have [**Manage collection**](https://bitwarden.com/help/collection-permissions/) permission.
-4. Select a **File Format**: `.json`, `.csv`, `.json (Encrypted)`, or `.zip (with attachments)`).
-5. (Optional) If you choose `.json (Encrypted)`, select an **Export type**for the [encrypted file](https://bitwarden.com/help/encrypted-export/):
+ - Choose **My vault** for your individual vault items.
+ - Select a shared vault’s name, which will include data from shared folders where you have [**Manage**](https://bitwarden.com/help/shared-folder-permissions/) permission, for shared vault data.
+3. Select a **File Format**: `.json`, `.csv`, `.json (Encrypted)`, or `.zip (with attachments)`).
+4. (*Optional*) If you choose `.json (Encrypted)`, select an **Export type**for the [encrypted file](https://bitwarden.com/help/encrypted-export/):
 
  - **Account restricted:** This file can only be imported to the current Bitwarden account that generated the encrypted export file. 
 
@@ -73,8 +72,8 @@ To export vault data:
 
 > [!TIP] Password generator for export
 > Select [generate] to securely generate a unique password for the export. If you do, be sure to save that password in a safe place.
-6. Select **Export**.
-7. Enter your master password or an email verification code to confirm.
+5. Select **Export**.
+6. Enter your master password or an email verification code to confirm.
 
 Export files will be saved **to the location set by your browser**. By default this is typically a Downloads folder, but you can change it within the web browser.
 
@@ -87,8 +86,8 @@ To export vault data:
 3. Select **Export vault**.
 4. From the **Export from** dropdown menu, select which data to download:
 
- - Select **My vault** for your individual vault’s items.
- - Select an organization vault’s name, which will include data from collections where you have [**Manage collection**](https://bitwarden.com/help/collection-permissions/) permission.
+ - Choose **My vault** for your individual vault items.
+ - Select a shared vault’s name, which will include data from shared folders where you have [**Manage**](https://bitwarden.com/help/shared-folder-permissions/) permission, for shared vault data.
 5. Select a **File Format**: `.json`, `.csv`, `.json (Encrypted)`, or `.zip (with attachments)`).
 6. (Optional) If you choose `.json (Encrypted)`, select an **Export type**for the [encrypted file](https://bitwarden.com/help/encrypted-export/):
 
@@ -117,11 +116,11 @@ Export files will be saved **to the location set by your browser**. By default t
 
 To export vault data:
 
-1. Select **Export** from the navigation menu.
+1. Select **Export** from the menu bar.
 2. From the **Export from** dropdown menu, select which data to download:
 
- - Select **My vault** for your individual vault’s items.
- - Select an organization vault’s name, which will include data from collections where you have [**Manage collection**](https://bitwarden.com/help/collection-permissions/) permission.
+ - Choose **My vault** for your individual vault items.
+ - Select a shared vault’s name, which will include data from shared folders where you have [**Manage**](https://bitwarden.com/help/shared-folder-permissions/) permission, for shared vault data.
 3. Select a **File Format**: `.json`, `.csv`, `.json (Encrypted)`, or `.zip (with attachments)`).
 4. (Optional) If you choose `.json (Encrypted)`, select an **Export type**for the [encrypted file](https://bitwarden.com/help/encrypted-export/):
 

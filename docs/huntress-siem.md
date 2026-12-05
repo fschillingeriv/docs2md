@@ -47,8 +47,8 @@ If your Bitwarden organization is on a Bitwarden cloud server (US or EU):
 6. In Bitwarden, open the Admin Console and navigate to the **Integrations**page and **Event management** tab.
 7. Scroll down to the Huntress card and select the **Connect Huntress** button:
 
-![Integrations page](https://bitwarden.com/assets/1eVEp2giglyZSo8X4tBQ0E/59730bd09ab12bfee9d9a607a971eca0/huntress.png)
-*Integrations page*
+![Admin Console, Event Management](https://bitwarden.com/assets/1eVEp2giglyZSo8X4tBQ0E/6a322073a03aebf00c21be4aaa5bbe23/2026-10-16_11-27-19.png)
+*Admin Console, Event Management*
 8. Copy your **HTTP Event Collector URL**and **HTTP Event Collector Token** from Huntress and paste them into the **Connect Huntress** panel in Bitwarden.
 9. Select **Save**.
 

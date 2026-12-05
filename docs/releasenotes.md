@@ -538,7 +538,7 @@ The newest version of Directory Connector includes modernizations and infrastruc
 
 #### Admin Console
 
-- **Collection settings updates**: Some collection management settings have been renamed and more granular events will now be logged when they're turned on or off. Learn more [here](https://bitwarden.com/help/collection-management/).
+- **Collection settings updates**: Some collection management settings have been renamed and more granular events will now be logged when they're turned on or off. Learn more [here](https://bitwarden.com/help/shared-folder-settings/).
 - **Organization SSH keys**: SSH keys created with the Bitwarden SSH agent can now be stored and shared in organization collections. Learn more about the Bitwarden SSH agent [here](https://bitwarden.com/help/ssh-agent/).
 
 ## 2025.8.1
@@ -676,7 +676,7 @@ The newest version of Directory Connector includes modernizations and infrastruc
 
 - **Organization sponsored Families plan**: Organizations can issue sponsored Families plans directly to employees personal email accounts, including employees that aren't members of the current organization. Learn more about sponsored Families plans [here](https://bitwarden.com/help/organization-sponsored-families-plans/).
 - **Collection permissions update**: The **Can edit** and **Can edit, hidden passwords** permissions will now grant users the ability to delete collection items, unless the new **Limit item deletion to members with the Manage collection permission** has been enabled. Learn more about collection permissions [here](https://bitwarden.com/help/about-collections/#collections-permissions/).
-- **New collection management setting**: To increase privilege customization, a new collection management setting has been added, **Limit item deletion to members with the Manage collection permissions**. Learn more about collection management settings [here](https://bitwarden.com/help/collection-management/).
+- **New collection management setting**: To increase privilege customization, a new collection management setting has been added, **Limit item deletion to members with the Manage collection permissions**. Learn more about collection management settings [here](https://bitwarden.com/help/shared-folder-settings/).
 
 ## 2025.5.0
 
@@ -1071,7 +1071,7 @@ This release includes:
 
 #### Self-hosting
 
-- **Support for more collection management options**: Self-hosted Bitwarden servers now support the **Owners and admins can manage all collections and items** collection management option. Learn more [here](https://bitwarden.com/help/collection-management/).
+- **Support for more collection management options**: Self-hosted Bitwarden servers now support the **Owners and admins can manage all collections and items** collection management option. Learn more [here](https://bitwarden.com/help/shared-folder-settings/).
 
 ## 2024.6.1
 
@@ -1079,7 +1079,7 @@ This release includes:
 
 #### Password Manager
 
-- **Collections management update**: A collection management option has been added that allows you to determine whether admins and owners are automatically provided management permissions to all collections, and the items therein, in your organization. Learn more [here](https://bitwarden.com/help/collection-management/).
+- **Collections management update**: A collection management option has been added that allows you to determine whether admins and owners are automatically provided management permissions to all collections, and the items therein, in your organization. Learn more [here](https://bitwarden.com/help/shared-folder-settings/).
 
 ## 2024.6.0
 
@@ -1122,10 +1122,10 @@ This release includes:
 
 #### Self-hosting
 
-- **Collection management and deprecation of manager role**: Self-hosted servers can now access collections management functionality and will have users with the Manager role migrated to the User role with a new Can manage permission. Learn more [here](https://bitwarden.com/help/collection-management/).
+- **Collection management and deprecation of manager role**: Self-hosted servers can now access collections management functionality and will have users with the Manager role migrated to the User role with a new Can manage permission. Learn more [here](https://bitwarden.com/help/shared-folder-settings/).
 
 > [!TIP] Update license after FC migration
-> If you're self-hosting, set your [collection management settings in your cloud organization](https://bitwarden.com/help/collection-management/) and then [update your self-hosted server's license](https://bitwarden.com/help/licensing-on-premise/#update-organization-license/) to carry those settings over to your self-hosted organization.
+> If you're self-hosting, set your [collection management settings in your cloud organization](https://bitwarden.com/help/shared-folder-settings/) and then [update your self-hosted server's license](https://bitwarden.com/help/licensing-on-premise/#update-organization-license/) to carry those settings over to your self-hosted organization.
 
 ## 2024.4.2
 
@@ -1201,7 +1201,7 @@ This release includes:
 
 #### Admin Console
 
-- **Collection management for end-users**: Organizations now have the option to allow all users to create and manage their own collections. This option, located on the **Organization info** screen, is opt-in for existing organizations and opt-out for organizations created after 2024.2.2 (see [here](https://bitwarden.com/help/collection-management/)).
+- **Collection management for end-users**: Organizations now have the option to allow all users to create and manage their own collections. This option, located on the **Organization info** screen, is opt-in for existing organizations and opt-out for organizations created after 2024.2.2 (see [here](https://bitwarden.com/help/shared-folder-settings/)).
 - **Deprecation of Manager role**: When you turn on collection management, organization users with the Manager role will be migrated to the User role with a new Can manage permission over their assigned collections (see [here](https://bitwarden.com/help/user-types-access-control/)).
 
 #### Secrets Manager

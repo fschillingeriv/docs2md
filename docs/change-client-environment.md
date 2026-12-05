@@ -42,7 +42,7 @@ To connect a mobile app to your self-hosted server:
 
 1. On the login or registration screen, select the **Accessing**dropdown and choose the **Self-hosted**option.
 
-![Region selector on desktop](https://bitwarden.com/assets/3FlU02971dqGGkp86WJJc5/e5c40a136a11ee48c5e74a068bda2405/2026-04-23_09-17-05.png)
+![Region selector on desktop](https://bitwarden.com/assets/3FlU02971dqGGkp86WJJc5/ebb0f04d87ae562aacbbac32e8652288/Region_selector_desktop.png)
 *Region selector on desktop*
 2. In the **Server URL**field, enter the domain name for your server with `https://` (for example, `https://my.bitwarden.domain.com`).
 3. Select **Save**.

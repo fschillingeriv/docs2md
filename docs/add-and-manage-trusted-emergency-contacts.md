@@ -8,7 +8,7 @@ Trusted emergency contacts are the people who you allow to log in to your Bitwar
 
 ## Add a trusted emergency contact
 
-[Adding a trusted emergency contact](https://bitwarden.com/help/add-and-manage-trusted-emergency-contacts/) for emergency access is available to premium users, including members of paid organizations (Families, Teams, and Enterprise). If your organization turned on the [Automatic confirmation policy](https://bitwarden.com/help/policies/#automatic-user-confirmation/), emergency access is **not** available for your account.
+[Adding a trusted emergency contact](https://bitwarden.com/help/add-and-manage-trusted-emergency-contacts/) for emergency access is available to premium users, including members of Families, Teams, and Enterprise plans. If your organization turned on the [Automatic confirmation policy](https://bitwarden.com/help/policies/#automatic-user-confirmation/), emergency access is **not** available for your account.
 
 To designate a trusted emergency contact for emergency access:
 
@@ -19,11 +19,11 @@ As someone who wants to grant emergency access to your vault, invite a trusted e
 1. In the Bitwarden web app, go to **Settings** → **Emergency access**.
 2. Select + **Add emergency contact**:
 
-![Emergency access page](https://bitwarden.com/assets/3gb0Zm4K935RUmzjd62eJq/a3930a8381fe1205b655e7a7bb0eca47/2025-12-31_09-50-39.png)
+![Emergency access page](https://bitwarden.com/assets/3gb0Zm4K935RUmzjd62eJq/0e58731e66cdb36c760787051e10d903/2026-10-21_11-32-48.png)
 *Emergency access page*
 3. Enter the **Email** of your trusted emergency contact. Trusted emergency contacts must have a Bitwarden account (free or premium) and be on the same [server geography](https://bitwarden.com/help/server-geographies/):
 
-![Invite an emergency contact](https://bitwarden.com/assets/2IEldGj87MY2IMDQpty6Vr/f0e9750c278663903be46f4a5d5a4f8c/2025-12-31_09-52-02.png)
+![Invite an emergency contact](https://bitwarden.com/assets/2IEldGj87MY2IMDQpty6Vr/23e06508a810a521ee50b2fa69ff7246/2026-10-21_11-34-34.png)
 *Invite an emergency contact*
 4. Set a [**User Access**](https://bitwarden.com/help/add-and-manage-trusted-emergency-contacts/#user-access/) level for the trusted emergency contact, **View** or **Takeover**.
 5. Set a [**Wait time**](https://bitwarden.com/help/add-and-manage-trusted-emergency-contacts/#wait-time/).
@@ -54,7 +54,7 @@ As someone who wants to grant emergency access to your vault, confirm your new t
 2. When the invited user displays the `Needs Confirmation` status, select the ⋮ **Menu icon**.
 3. Select **Confirm** from the dropdown menu:
 
-![Confirm an emergency contact](https://bitwarden.com/assets/jEvLxG2nmFJRnlTbcpwRO/891f14df501abae6c1e93ce57a527ec4/2025-12-31_09-53-35.png)
+![Confirm an emergency contact](https://bitwarden.com/assets/jEvLxG2nmFJRnlTbcpwRO/acf1d346766dbb4b4e60eb9843d0f210/2026-10-21_11-41-17.png)
 *Confirm an emergency contact*
 4. To verify the identity of the invited user, confirm the displayed [fingerprint phrase](https://bitwarden.com/help/fingerprint-phrase/) with the invited user and then select **Confirm**.
 

@@ -9,11 +9,11 @@ Add and manage your organization members to ensure the right people have access 
 > [!NOTE] Different user provisioning methods
 > This article discusses only one of the available methods to invite users and manage your subscription’s seat count:
 > 
-> - All organizations can [manually invite users](https://bitwarden.com/help/managing-users/) and update the [seat count](https://bitwarden.com/help/manage-subscription-seats-in-your-organization/).
-> - Teams and Enterprise organizations can use [SCIM](https://bitwarden.com/help/about-scim/).
-> - Teams and Enterprise organizations can use [Directory Connector](https://bitwarden.com/help/directory-sync/).
-> - Enterprise organizations can invite members using a shareable [invite link](https://bitwarden.com/help/managing-users/#tab-invite-by-link-1FpWqHUBGbhM3aGLCHtK6P/).
-> - Enterprise organizations can use [just-in-time (JIT)](https://bitwarden.com/help/jit-provisioning/).
+> - All organization plans can [manually invite users](https://bitwarden.com/help/managing-users/) and update the [seat count](https://bitwarden.com/help/manage-subscription-seats-in-your-organization/).
+> - Teams and Enterprise plans can use [SCIM](https://bitwarden.com/help/about-scim/).
+> - Teams and Enterprise plans can use [Directory Connector](https://bitwarden.com/help/directory-sync/).
+> - Enterprise plans can invite members using a shareable [invite link](https://bitwarden.com/help/managing-users/#tab-invite-by-link-1FpWqHUBGbhM3aGLCHtK6P/).
+> - Enterprise plans can use [just-in-time (JIT)](https://bitwarden.com/help/jit-provisioning/).
 
 ## Add new members
 
@@ -30,8 +30,8 @@ Choose a method to invite a user to your organization:
 
 1. Log in to the Bitwarden [web app](https://bitwarden.com/help/getting-started-webvault/) and open the Admin Console using the product switcher:
 
-![Product switcher](https://bitwarden.com/assets/2uxBDdQa6lu0IgIEfcwMPP/e3de3361749b6496155e25edcfdcf08b/2024-12-02_11-19-56.png)
-*Product switcher*
+![Switch between products](https://bitwarden.com/assets/2uxBDdQa6lu0IgIEfcwMPP/44c91811c096d159ede1222f550f4076/2026-10-05_10-53-05.png)
+*Switch between products*
 2. Navigate to **Members** and select + **Invite member**:
 
 ![Invite a member](https://bitwarden.com/assets/7AJjR4oqEnCH3A89YYoWpH/d65070b547df1c2338723f2a3290e809/2026-10-13_16-48-57.png)
@@ -61,8 +61,8 @@ To generate an invite link:
 
 1. Log in to the Bitwarden [web app](https://bitwarden.com/help/getting-started-webvault/) and open the Admin Console using the product switcher:
 
-![Product switcher](https://bitwarden.com/assets/2uxBDdQa6lu0IgIEfcwMPP/e3de3361749b6496155e25edcfdcf08b/2024-12-02_11-19-56.png)
-*Product switcher*
+![Switch between products](https://bitwarden.com/assets/2uxBDdQa6lu0IgIEfcwMPP/44c91811c096d159ede1222f550f4076/2026-10-05_10-53-05.png)
+*Switch between products*
 2. Navigate to **Members** and select + **Invite member**:
 
 ![Invite a member](https://bitwarden.com/assets/7AJjR4oqEnCH3A89YYoWpH/d65070b547df1c2338723f2a3290e809/2026-10-13_16-48-57.png)
@@ -148,13 +148,13 @@ To confirm accepted invitations into your organization:
 
 1. Log in to the Bitwarden [web app](https://bitwarden.com/help/getting-started-webvault/) and open the Admin Console using the product switcher:
 
-![Product switcher](https://bitwarden.com/assets/2uxBDdQa6lu0IgIEfcwMPP/e3de3361749b6496155e25edcfdcf08b/2024-12-02_11-19-56.png)
-*Product switcher*
+![Switch between products](https://bitwarden.com/assets/2uxBDdQa6lu0IgIEfcwMPP/44c91811c096d159ede1222f550f4076/2026-10-05_10-53-05.png)
+*Switch between products*
 2. Navigate to **Members**.
 3. Select any `Accepted` users and use the ⋮ options menu to ✓ **Confirm selected**:
 
-![Confirm member to an organization](https://bitwarden.com/assets/5eRDRAooRSGqRWJYZB5fgz/f3eac670d95664be963d2b38eddf68b5/Confirm_member_to_an_organization.png)
-*Confirm member to an organization*
+![Confirm a member](https://bitwarden.com/assets/5eRDRAooRSGqRWJYZB5fgz/c5e5a893a154a4af44e54d275c1db943/2026-10-13_16-57-19.png)
+*Confirm a member*
 4. Verify that the [fingerprint phrase](https://bitwarden.com/help/fingerprint-phrase/) on your screen matches the one your new member can find in **Settings** → **My account**:
 
 ![Fingerprint phrase ](https://bitwarden.com/assets/6sWPBv5GFAyMcULNxfCCJG/b3115a77e0d8d8d48fcc1f9e24e42d70/fingerprint-phrase.png)
@@ -229,8 +229,8 @@ The member list export includes the following information about each account:
 | Secrets Manager | Shows if the [Secrets Manager](https://bitwarden.com/help/secrets-manager-overview/) is activated for the member |
 | Groups | Lists all groups that include the member |
 
-> [!TIP] Check collection access via Member access report
-> Enterprise organizations can review the [Member access report](https://bitwarden.com/help/reports/#member-access/) to learn which collection(s) members have access to, their level of permission within each assigned collection, and more.
+> [!TIP] Check shared folder access via member access report
+> Enterprise organizations can review the [Member access report](https://bitwarden.com/help/reports/#member-access/) to learn which shared folder(s) members have access to, their level of permission within each, and more.
 
 ### Update members' account email and name
 
@@ -245,7 +245,7 @@ The **Members** page is also where you can withdraw someone from an organization
 - [Delete organization member accounts](https://bitwarden.com/help/delete-member-accounts/)
 
 > [!WARNING] Danger Zone
-> Deleting an account or organization is **permanent, cannot be undone or restored, and will delete all associated vault data**. You may want to export data before proceeding with account or organization delete:
+> Deleting an account or vault is **permanent, cannot be undone or restored, and will delete all associated vault data**. You may want to export data before proceeding with account or vault deletion:
 > 
 > - [Export individual vault data](https://bitwarden.com/help/export-your-data/).
-> - [Export organization vault data](https://bitwarden.com/help/export-organization-items/).
+> - [Export shared vault data](https://bitwarden.com/help/export-shared-vaults/).

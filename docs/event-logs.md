@@ -12,8 +12,8 @@ To review event logs in the Bitwarden web app:
 
 1. Open the Admin Console from the product switcher:
 
-![Product switcher](https://bitwarden.com/assets/2uxBDdQa6lu0IgIEfcwMPP/e3de3361749b6496155e25edcfdcf08b/2024-12-02_11-19-56.png)
-*Product switcher*
+![Switch between products](https://bitwarden.com/assets/2uxBDdQa6lu0IgIEfcwMPP/44c91811c096d159ede1222f550f4076/2026-10-05_10-53-05.png)
+*Switch between products*
 2. Select **Reporting** → **Event logs**.
 3. (Optional) Adjust the date range and select **Update**.
 

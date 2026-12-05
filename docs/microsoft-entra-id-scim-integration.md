@@ -7,9 +7,9 @@ URL: https://bitwarden.com/help/microsoft-entra-id-scim-integration/
 System for cross-domain identity management (SCIM) can be used to automatically provision and de-provision members and groups in your Bitwarden organization. 
 
 > [!NOTE] SCIM vs. BWDC
-> SCIM integrations are available for **Teams and Enterprise organizations**. Customers not using a SCIM-compatible identity provider may consider using [Directory Connector](https://bitwarden.com/help/directory-sync/) as an alternative means of provisioning.
+> SCIM integrations are available for **Teams and Enterprise**. Customers not using a SCIM-compatible identity provider may consider using [Directory Connector](https://bitwarden.com/help/directory-sync/) as an alternative means of provisioning.
 
-This article will help you configure a SCIM integration with Azure. Configuration involves working simultaneously with the Bitwarden web vault and Azure Portal. As you proceed, we recommend having both readily available and completing steps in the order they are documented.
+This article will help you configure a SCIM integration with Azure. Configuration involves working simultaneously with the Bitwarden Admin Console and Azure Portal. As you proceed, we recommend having both readily available and completing steps in the order they are documented.
 
 > [!TIP] Entra ID Soft Guide
 > **Already an expert?** Skip the instructions in this article and download the quick configuration guide to setup SSO and SCIM with Entra ID.
@@ -23,7 +23,8 @@ This article will help you configure a SCIM integration with Azure. Configurati
 
 To start your SCIM integration, open the Admin Console and navigate to **Settings**→ **SCIM provisioning**: 
 
-![SCIM provisioning](https://bitwarden.com/assets/6sw1kuK7GuZ3dfQkkbs6rV/3bdd579c1be5b1ada990036bd9a3a9d8/2026-09-11_09-13-53.png)
+![SCIM in the Admin Console](https://bitwarden.com/assets/6sw1kuK7GuZ3dfQkkbs6rV/590ea807938599b21a5c4dd6e34e6200/2026-10-06_09-04-47.png)
+*SCIM in the Admin Console*
 
 Select the **Enable SCIM**checkbox and take note of your **SCIM URL**and **SCIM API Key**. You will need to use both values in a later step.
 

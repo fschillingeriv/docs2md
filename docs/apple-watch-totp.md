@@ -11,14 +11,16 @@ Our Password Manager [integration authenticator capabilities](https://bitwarden.
 
 ## Setup
 
-1. Have the Bitwarden app installed on your iOS mobile device.
-2. Check your Apple Watch, Bitwarden should be installed on your watch automatically. If you do not see Bitwarden your Apple Watch, You can manually install Bitwarden on the Apple Watch.
+1. Install the Bitwarden app on your iOS mobile device.
+2. Check your Apple Watch, as Bitwarden should be installed on your watch automatically. If you do not see Bitwarden your Apple Watch, You can manually install Bitwarden on the Apple Watch.
 
 ![Apple Watch Bitwarden app](https://bitwarden.com/assets/6pWZMbYpUERAe7wPVKBANZ/eb3046159b774c207510b762947e144d/Screen_Shot_2022-12-02_at_3.53.40_PM__2_.png)
-3. Access your Bitwarden account on the iPhone mobile app and select the ⚙️ **Settings**tab.
-4. Select the **Other**option and toggle on **Connect to Watch**. Once selected, confirm that the setting is **on**in the pop-up window.
+*Apple Watch Bitwarden app*
+3. Access your Bitwarden account on the iPhone mobile app and tap the ⚙️ **Settings**tab.
+4. Select **Other**and toggle on **Connect to Watch**. Once selected, confirm that the setting is **on**in the pop-up window.
 
 ![Connect to an Apple Watch ](https://bitwarden.com/assets/349i1GulSBErWTuDSFOgkW/25a10a9b2a8584fb074c205236311fc8/2025-01-22_10-10-42.png)
+*Connect to an Apple Watch *
 5. Once started, the watch will begin syncing with Bitwarden:
 
 When you log out of an account or switch to a different account, the Apple Watch will wipe the current data. Syncing will occur again when logging back into a Bitwarden account on your iOS mobile device.
@@ -31,19 +33,23 @@ When you log out of an account or switch to a different account, the Apple Watch
 If you are new to enabling TOTP codes for vault items, see [here](https://bitwarden.com/help/authenticator-keys/#generate-totp-codes/). If no items have TOTP setup, the Apple Watch will display this screen:
 
 ![Apple Watch add 2FA screen](https://bitwarden.com/assets/28ELSN09aicT7i20KcFekH/6a062e0391357ae18abcf60cf819db06/2fa.png)
+*Apple Watch add 2FA screen*
 
 ## Using the Apple Watch to access TOTP codes
 
 1. Unlock your Apple Watch by entering your watch PIN if one has been enabled.
-2. Select Bitwarden on your Apple Watch.
+2. Select Bitwarden on your Apple Watch:
 
 ![Apple Watch app selection screens ](https://bitwarden.com/assets/7twiT5CXV1jsizjiVTocGM/abdcfe9af5da2b1712e18a0fed59f338/Screen_Shot_2022-12-12_at_5.06.28_PM.png)
-3. The vault will sync with the active Bitwarden account on your iOS mobile device. The current account can be seen at the top of the vault page. 
+*Apple Watch app selection screens *
+3. The vault will sync with the active Bitwarden account on your iOS mobile device. The current account can be seen at the top of the vault page:
 
 ![Apple Watch vault screen](https://bitwarden.com/assets/6JGjNWcUfjrUkLjxgRnjPD/0a9be44d510816b1edf4ec76b44b8778/vault_view.png)
-4. Select the vault item you wish to access. The TOTP code and timer will be displayed on the Apple Watch screen. 
+*Apple Watch vault screen*
+4. Select the vault item you wish to access. The TOTP code and timer will be displayed on the Apple Watch screen:
 
 ![Apple Watch TOTP screen](https://bitwarden.com/assets/4ENEoPkcwuB2dOb0EHDmhR/efaf2e9278212af2297e5155895865ac/totp_bevel_copy.png)
+*Apple Watch TOTP screen*
 
 ## Bitwarden on Apple Watch security
 
@@ -53,6 +59,6 @@ Bitwarden's zero-knowledge encryption works together with Apple's WatchConnectiv
 - Enabling wrist detection on the Apple Watch so the device will lock automatically once it has been removed from the user's wrist.
 
 > [!NOTE] Unlock with iPhone security
-> If the Unlock with iPhone setting is enabled, unlocking the connected iPhone will automatically unlock your Apple Watch if the device is nearby. This could potentially expose Bitwarden information on the Apple Watch.
+> If the **Unlock with iPhone** setting is enabled, unlocking the connected iPhone will automatically unlock your Apple Watch if the device is nearby. This could potentially expose Bitwarden information on the Apple Watch.
 
 See Apple's [documentation](https://support.apple.com/guide/security/system-security-for-watchos-secc7d85209d/web) for watchOS security to learn more.

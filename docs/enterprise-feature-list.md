@@ -4,7 +4,7 @@ URL: https://bitwarden.com/help/enterprise-feature-list/
 
 # Bitwarden for Enterprise Features Datasheet
 
-This document describes and references the features available to [Bitwarden Enterprise Organizations](https://bitwarden.com/products/business/) in several categories:
+This document describes and references the features available to [Bitwarden Enterprise plan](https://bitwarden.com/products/business/) in several categories:
 
 #### Application Range and Ease-of-use
 
@@ -22,13 +22,13 @@ This document describes and references the features available to [Bitwarden Ente
 | Enterprise Features | Description |
 |------|------|
 | Simple user management | Add or remove seats and onboard or offboard users directly from the web app. [Learn more](https://bitwarden.com/help/managing-users/). |
-| Role based access control | Assign role-based access for Organization users, including a custom role and granular permissions (e.g. Hide Passwords, Read-Only). [Learn more](https://bitwarden.com/help/user-types-access-control/). |
+| Role based access control | Assign role-based access for members, including a custom role and granular permissions (e.g. Hide Passwords, Read-Only). [Learn more](https://bitwarden.com/help/user-types-access-control/). |
 | Directory sync | Synchronize your Bitwarden organization with your existing user directory. Provision and deprovision users, groups, and group associations. [Learn more](https://bitwarden.com/help/directory-sync/). |
 | SCIM support | Use the SCIM protocol to manage and provision Bitwarden users, groups, and group associations from your Identity Provider or directory service for easy onboarding and employee succession. [Learn more](https://bitwarden.com/help/about-scim/). |
-| Organization invite link | Generate shareable [organization invite links](https://bitwarden.com/help/managing-users/#tab-invite-by-link-1FpWqHUBGbhM3aGLCHtK6P/) that can be restricted to trusted domains and rotated for additional security. |
+| Organization invite link | Generate shareable[ invite links](https://bitwarden.com/help/managing-users/#tab-invite-by-link-1FpWqHUBGbhM3aGLCHtK6P/) that can be restricted to trusted domains and rotated for additional security. |
 | Account recovery | Designated administrators can reset and assign a master password of end-user accounts if an employee loses access. [Learn more](https://bitwarden.com/help/admin-reset/). |
-| Collections with curated access and role-based access control (RBAC) | Create an unlimited amount of password collections containing an unlimited amount of passwords. Collections can be assigned to groups or individual users. [Learn more](https://bitwarden.com/help/about-shared-folders/). |
-| Enterprise policies | Enforce security rules for all users, for example mandating use of Two-step Login. [Learn more](https://bitwarden.com/help/policies/). |
+| Shared folders with curated access and role-based access control (RBAC) | Create an unlimited amount of shared folders containing an unlimited amount of passwords. Shared folders can be assigned to groups or individual users. [Learn more](https://bitwarden.com/help/about-shared-folders/). |
+| Enterprise policies | Enforce security rules for all members, for example mandating use of Two-step Login. [Learn more](https://bitwarden.com/help/policies/). |
 | Claimed domains and accounts | Admins can claim ownership of email domains, giving the organization control over Bitwarden accounts registered with company email addresses, even before those users are formally onboarded. [Learn more.](https://bitwarden.com/help/claimed-domains/) |
 | Temporary password sharing and generation | Create and share ephemeral data using Bitwarden Send. [Learn more](https://bitwarden.com/help/about-send/). |
 | Managed client deployment support | Deploy browser extensions, desktop apps, and mobile apps at scale using MDM tools like Microsoft Intune, GPO, and Linux/macOS policy files. [Learn more.](https://bitwarden.com/help/browserext-deploy/) |
@@ -38,7 +38,7 @@ This document describes and references the features available to [Bitwarden Ente
 
 | Enterprise Features | Description |
 |------|------|
-| Access Intelligence | Gain actionable visibility into risky or unusual access patterns within your organization's vault, helping security teams proactively identify and address credential health issues. [Learn more.](https://bitwarden.com/help/access-intelligence/) |
+| Access Intelligence | Gain actionable visibility into risky or unusual access patterns within your shared vault, helping security teams proactively identify and address credential health issues. [Learn more.](https://bitwarden.com/help/access-intelligence/) |
 | Vault health reports | Run reports for Exposed Passwords, Reused Passwords, Weak Passwords, and more. [Learn more](https://bitwarden.com/help/reports/). |
 | Data breach reports | Run reports for data compromised in known breaches (e.g. email addresses, passwords). [Learn more](https://bitwarden.com/help/reports/). |
 | Auditable event logs and SIEM integration | Time stamped records of events that occur within your organization vault for easy use in the web app or ingestion by SIEM tools. Built-in integrations include Splunk, Microsoft Sentinel, Elastic, Rapid7, Panther, and Sumo Logic. Others can be supported via API calls. [Learn more](https://bitwarden.com/help/event-logs/). |
@@ -48,7 +48,7 @@ This document describes and references the features available to [Bitwarden Ente
 | Enterprise Features | Description |
 |------|------|
 | 2FA for individuals | A robust set of 2FA options for any Bitwarden user. [Learn more](https://bitwarden.com/help/setup-two-step-login/). |
-| 2FA at organization-level | Enable 2FA via Duo for your entire organization. [Learn more](https://bitwarden.com/help/setup-two-step-login-duo/). |
+| 2FA at organization-level | Enable 2FA via Duo for your members. [Learn more](https://bitwarden.com/help/setup-two-step-login-duo/). |
 | Biometric authentication | Available for browser extension, desktop and mobile applications. [Learn more](https://bitwarden.com/help/biometrics/). |
 | Log in with device | Users can approve login from a trusted device instead of entering a master password, reducing friction while maintaining security. [Learn more.](https://bitwarden.com/help/log-in-with-device/) |
 | Log in with passkey | Users can log in utilizing a FIDO-compliant passkey supporting the WebAuthn PRF extension in both the web app and browser extensions (for compatible browsers). Logging in with a passkey bypasses the need for two-step login, master password, and login email address, making this method ideal for a break-glass administrator account. [Learn more.](https://bitwarden.com/help/login-with-passkeys/) |

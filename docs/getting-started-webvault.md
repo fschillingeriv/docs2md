@@ -4,18 +4,19 @@ URL: https://bitwarden.com/help/getting-started-webvault/
 
 # Password Manager Web App
 
-The Bitwarden web app provides the richest Bitwarden experience for personal users and organizations. Many important functions such as setting up [two-step login](https://bitwarden.com/help/setup-two-step-login/) or administering an [organization](https://bitwarden.com/help/about-organizations/) must be done from the web app.
+The Bitwarden web app provides the richest Bitwarden experience for personal users and administrators. Many important functions such as setting up [two-step login](https://bitwarden.com/help/setup-two-step-login/) or administering a [shared vault](https://bitwarden.com/help/about-organizations/) must be done from the web app.
 
 > [!TIP] vault.bitwarden.com vs. configured domain
 > The web app is accessible from any modern web browser at [vault.bitwarden.com](https://vault.bitwarden.com) and [vault.bitwarden.eu](https://vault.bitwarden.eu). If you are**self-hosting**Bitwarden, access to the web app will be located at your [configured domain](https://bitwarden.com/help/install-on-premise-linux/), for example `https://my.bitwarden.server.com`.
 
 ![Password Manager web app](https://bitwarden.com/assets/2xTpSA11EOCzx8VIuVffcF/0fa785431000dece4cb16f84139fca3f/2026-10-12_15-45-22.png)
+*Password Manager web app*
 
-When you first log in to your web app, you'll land on the **All vaults** view. This space will list all vault items, including [logins, cards, identities, and secure notes](https://bitwarden.com/help/managing-items/).
+When you first log in to your web app, you'll land on the **All items** view. This space will list all vault items, including [logins, cards, identities, and secure notes](https://bitwarden.com/help/managing-items/).
 
 ## First steps
 
-In the previous screenshot, the **All vaults** view is displaying [filter] **All Items** in all vaults. Members of [organizations](https://bitwarden.com/help/about-organizations/) will have other vaults listed here. Using the **Filters** column, you can organize your vault into **Favorites** and **Folders**.
+In the previous screenshot, the **All item** view is displaying [filter] **All Items** in all vaults, but you may have of [shared vaults](https://bitwarden.com/help/about-organizations/) you can access and filter to from this view. You can also use **Favorites** and **Folders** to customize the way your vaults look.
 
 Let's start by setting up a new folder and adding a new login to it:
 
@@ -23,9 +24,10 @@ Let's start by setting up a new folder and adding a new login to it:
 
 To create a folder:
 
-1. Select the + **New** button and choose **Folder**from the dropdown:
+1. Select the + **Add** button and choose **Folder**from the dropdown:
 
-![New folder](https://bitwarden.com/assets/3BvTWidqL4xWQvFqBSiJIR/d68bc851d44df1b571eed16366159e0c/2024-12-02_13-50-55.png)
+![Add to your vault](https://bitwarden.com/assets/3BvTWidqL4xWQvFqBSiJIR/0331534b2f721b1299a4ca86cb586da9/2026-10-12_15-49-52.png)
+*Add to your vault*
 2. Enter a name (for example, `Important Logins`) for your folder and select **Save**.
 
 > [!TIP] nesting folders
@@ -35,7 +37,7 @@ To create a folder:
 
 To add a new login item:
 
-1. Select the + **New** button and choose **Login**from the dropdown.
+1. Select the + **Add** button and choose **Login**from the dropdown.
 2. Enter an **Item name**. Names will help you easily identify items in your vault, so give this item a recognizable one (for example, `My Gmail Account`).
 3. From the **Folder** dropdown, select the name of the folder you want to add this item to (for example, the `Important Logins` folder we created earlier).
 4. Enter your **Username** and **Password**. For now, enter your existing password. We will help you [replace it with a stronger password](https://bitwarden.com/help/getting-started-webvault/#generate-a-strong-password/) later.
@@ -49,11 +51,11 @@ To add a new login item:
 
 Now that a new login is saved in your vault, improve its security by replacing the existing password with a stronger one:
 
-1. In your vault, select the item you want to secure to open it and select the**Edit** button.
-2. In a new tab or window, open the corresponding website and login to your account.
-
 > [!TIP] launch from web vault
 > If you saved the item with a URI, use the ✗ **Launch** quick action to open the webpage directly from your vault, and skip **Steps 1**and**2**.
+
+1. In your vault, select the item you want to secure to open it and select the**Edit** button.
+2. In a new tab or window, open the corresponding website and login to your account.
 3. On that website, navigate to the area where you can **Change your password**.
 
 Typically, you can find this in a **Your Account**, **Security**, **Sign in Settings**, or **Login Settings** section.
@@ -90,12 +92,9 @@ There are many [available methods](https://bitwarden.com/help/setup-two-step-log
 1. Download Bitwarden Authenticator on your mobile device.
 2. In the Bitwarden web app, select **Settings**→ **Security**→ **Two-step login**from the navigation:
 
-![Two-step login](https://bitwarden.com/assets/2BsKs83g4cmiCUwxf2ad83/b2a90e85355f3d937aeb46139203737e/2024-12-02_10-54-31.png)
-3. Locate the **Authenticator App** option and select **Manage**:
-
-![Two-step login providers](https://bitwarden.com/assets/5GqQynIX94PhzJQ0tVW1aE/5dcea8d04c8a543daa7f96989f220756/2024-12-02_10-55-22.png)
-
-You'll be prompted to enter your master password to continue.
+![Two-step login in the web app](https://bitwarden.com/assets/2BsKs83g4cmiCUwxf2ad83/87157659e83fe03d90e879e8f4dfc826/2026-10-12_15-54-48.png)
+*Two-step login in the web app*
+3. Locate the **Authenticator app** option and select **Manage**. You'll be prompted to enter your master password to continue.
 4. On your mobile device, open Bitwarden Authenticator and tap the + button.
 5. Scan the QR code located in your web app using Bitwarden Authenticator. Once scanned, Bitwarden Authenticator will display a six-digit verification code.
 6. Enter the six-digit verification code into the dialog box in your web app, and select the **Enable** button.
@@ -104,7 +103,8 @@ You'll be prompted to enter your master password to continue.
 Your recovery code can be used in the event that you lose your mobile device. **This is a critical step to ensure you don't ever get locked out of your vault**, so don't skip it!
 8. Enter your master password and select the **Continue** button to get your recovery code.
 
-![Example recovery code](https://bitwarden.com/assets/64piqJsX7vN25To16iRFIp/09e977fae9485c0764f832c6bb4b4b04/2024-12-02_11-24-35.png)
+![Example recovery code](https://bitwarden.com/assets/64piqJsX7vN25To16iRFIp/cfaad20276fbf9022340914a4d122299/2026-10-12_15-58-24.png)
+*Example recovery code*
 
 Save your recovery code in the way that makes the most sense for you. Believe it or not, printing your recovery code and keeping it somewhere safe is one of the best ways to make sure that the code is not vulnerable to theft or inadvertent deletion.
 
@@ -114,20 +114,20 @@ Congratulations on mastering the basics of Bitwarden! We want everyone to be saf
 
 ### Signup for premium
 
-For personal users, we offer a premium subscription for $1.65 / month that unlocks advanced capabilities including:
+For personal users, we offer a premium subscription for [Embedded content price] / month that unlocks advanced capabilities including:
 
 - Advanced two-step login options, like [Duo](https://bitwarden.com/help/setup-two-step-login-duo/) and [YubiKey security keys](https://bitwarden.com/help/setup-two-step-login-yubikey/)
 - Storage space for [encrypted file attachments](https://bitwarden.com/help/attachments/)
-- An integration [temporary one-time password (TOTP) authenticator](https://bitwarden.com/help/integrated-authenticator/)
+- An integrated [temporary one-time password (TOTP) authenticator](https://bitwarden.com/help/integrated-authenticator/)
 - [Emergency access](https://bitwarden.com/help/emergency-access/) to your vault by trusted emergency contacts
 - [Vault health reports](https://bitwarden.com/help/reports/) that report on password and security hygiene
 
 To start a premium subscription, select the **Upgrade your plan**button from your **Vaults**view!
 
-### Start an organization
+### Consider a shared vault
 
 Do you need to share passwords or other vault items with your friends, family, team, or entire business?
 
-Bitwarden organizations let you do just that. We recommend trying out the functionality of password-sharing from organizations by [starting a free two-person organization.](https://bitwarden.com/help/getting-started-organizations/)
+Organizations let you do just that by giving users access to a shared vault. We recommend trying out the functionality of a shared vault by [starting a free two-person plan.](https://bitwarden.com/help/getting-started-organizations/)
 
-Once you have tested an organization, check out our [Bitwarden pricing](https://bitwarden.com/pricing/business/) page to learn about the different organization types you might consider.
+Once you have tested a shared vault, check out our [Bitwarden pricing](https://bitwarden.com/pricing/business/) page to learn about the different plans you might consider.

@@ -50,27 +50,22 @@ You can add up to five passkeys to your Bitwarden account. To create a passkey f
 
 1. In the web app, go to **Settings** → **Security**.
 2. Select **Master password**.
-3. Within the **Log in with passkey**section, select **Turn on** or, if you've already setup a passkey, **New passkey**. You'll be prompted to enter your master password.
-4. Follow prompts from your browser to create a FIDO2 passkey. You can complete user verification using a factor like a biometric or by creating a PIN.
+3. Within the **Log in with passkey**section, select **Turn on** or, if you've already setup a passkey, **New passkey**.
+4. Enter your master password and select **Continue**.
+5. Follow prompts from your browser to create a FIDO2 passkey. You can complete user verification using a factor like a biometric or by creating a PIN.
 
 > [!TIP] Browser might have default passkey prompt.
 > You may need to cancel out of a default authenticator your browser will want you to use, for example if you want to use a hardware security key on a macOS device that will prioritize Touch ID.
-5. Enter a **Name** for your passkey.
-6. (Optional) If your [browser and authenticator are PRF-capable](https://bitwarden.com/help/login-with-passkeys/#unlock-vault-requirements/), the **Use for vault encryption** setting will be checked by default. This allows your passkey to decrypt and unlock your vault. Uncheck this option if you do not want the passkey to unlock your vault:
-
-![Use passkey for vault encryption](https://bitwarden.com/assets/2gsO1o5tDU7s7LXvcpaL7w/56a8a797155760fe6fbd1d2e2d92b59b/2025-12-31_11-19-58.png)
-*Use passkey for vault encryption*
-7. Select **Turn on**.
+6. Enter a **Name** for your passkey.
+7. (Optional) If your [browser and authenticator are PRF-capable](https://bitwarden.com/help/login-with-passkeys/#unlock-vault-requirements/), the **Use for vault encryption** setting will be checked by default. This allows your passkey to decrypt and unlock your vault. Uncheck this option if you do not want the passkey to unlock your vault.
+8. Select **Turn on**.
 
 ### Set up encryption for unlock
 
 If your [browser and authenticator are PRF-capable](https://bitwarden.com/help/login-with-passkeys/#unlock-vault-requirements/), you can decrypt and unlock your vault with a passkey. There are two ways to do this:
 
-- When creating a passkey, keep the **Use for vault encryption** setting checked ([step 6](https://bitwarden.com/help/login-with-passkeys/#create-a-passkey/)).
-- For an existing passkey, go to **Settings** → **Security** → **Master Password** and select **Set up encryption** next to the passkey:
-
-![Passkeys list](https://bitwarden.com/assets/TpXTFNlF2hzRaUaLmxAXr/6710e5ab7c98efcb11547dc6038fdf7d/Passkeys_list.png)
-*Passkeys list*
+- When creating a passkey, keep the **Use for vault encryption** setting checked ([step 7](https://bitwarden.com/help/login-with-passkeys/#create-a-passkey/)).
+- For an existing passkey, go to **Settings** → **Security** → **Master Password**. A list of all saved passkeys on your account will be listed. If a passkey supports PRF, select **Set up encryption** next to it.
 
 Your passkeys list shows the encryption status for each passkey: **Used for encryption**, supported but not active (**Set up encryption**), or **Encryption not supported**.
 
@@ -90,7 +85,7 @@ After you create a passkey, you can use it with the Bitwarden web app and Chromi
 > If you're logging in to the browser extension on **Linux**, you need to pop out the extension before attempting to log in or unlock with a passkey:
 > 
 > 
-> ![Browser extension pop-out](https://bitwarden.com/assets/1cbJy0jLBmSQmRumvYzVwp/a9e43f4c154686249056924eb3e56323/pop_out_screenshot.png)
+> ![Browser extension pop-out](https://bitwarden.com/assets/1cbJy0jLBmSQmRumvYzVwp/5bb7fac0c199da85edb83a8a635c05b6/2026-10-13_10-44-45.png)
 > *Browser extension pop-out*
 
 To log in with a passkey and unlock your vault:

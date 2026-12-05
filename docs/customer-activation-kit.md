@@ -52,7 +52,7 @@ Spread awareness with Bitwarden merch
 
 Stay on-brand and create your own assets
 
-- [Bitwarden brand guidelines and downloads](https://bitwarden.com/brand/)
+- [Bitwarden brand guidelines and downloads](https://bitwarden.com/brand-old/)
 - Product mockups and imagery
 
  - [Bitwarden Password Manager](https://drive.google.com/drive/folders/10LNjuihl6PBWRef-CenXrJNNi1fu-N0P?usp=sharing)

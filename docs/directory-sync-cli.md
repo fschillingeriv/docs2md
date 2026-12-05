@@ -53,7 +53,7 @@ Available **sync options** depend on the directory type in use, so refer to one 
 
 ### login
 
-Use the `login` command to log in to Directory Connector with your [organization API key](https://bitwarden.com/help/public-api/#authentication/). If you don't have the API key, reach out to an [organization owner](https://bitwarden.com/help/user-types-access-control/). There are a few ways to use the `login` command:
+Use the `login` command to log in to Directory Connector with your [organization API key](https://bitwarden.com/help/public-api/#authentication/). If you don't have the API key, reach out to an [owner](https://bitwarden.com/help/user-types-access-control/). There are a few ways to use the `login` command:
 
 - By itself:
 
@@ -105,7 +105,7 @@ bwdc config --help
 
 ### test
 
-The `test` command queries your directory and prints a JSON formatted array of groups and users that would be synced to your Bitwarden organization whenever you run a real sync operation.
+The `test` command queries your directory and prints a JSON formatted array of groups and users that would be synced to your organization whenever you run a real sync operation.
 
 ```
 bwdc test
@@ -125,7 +125,7 @@ The `sync` command runs a live sync operation and pushes data to your Bitwarden 
 bwdc sync
 ```
 
-Synced users and groups will be immediately available in your Bitwarden organization. Newly added users will receive an email invite to your organization.
+Synced users and groups will be immediately available in your Bitwarden organization. Newly added users will receive an email invitation.
 
 > [!NOTE] Teams Starter + BWDC
 > If you're on the Teams Starter plan, you are limited to 10 members. Directory Connector will display an error and stop syncing if you try to sync more than 10 members.

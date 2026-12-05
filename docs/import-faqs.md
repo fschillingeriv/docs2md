@@ -4,15 +4,15 @@ URL: https://bitwarden.com/help/import-faqs/
 
 # Import & Export FAQs
 
-This article contains frequently asked questions (FAQs) regarding import & export.
+This article contains frequently asked questions (FAQs) regarding importing and exporting your items.
 
 ### Q: How do I import my data if I don’t see my service on the import options list?
 
 **A:** If we don't have official support for the service you are using, manually condition a `.csv` or `.json` for import into Bitwarden. For more information about how to do this, see [Condition a Bitwarden .csv or .json](https://bitwarden.com/help/condition-bitwarden-import/).
 
-### Q: How do I import items directly to collections?
+### Q: How do I import items directly to shared folders?
 
-**A:** You can import items into existing collections by appropriately conditioning a `.json` before before importing, or you can define new collections within your import file in order to create new collections when you upload the file. [Learn how](https://bitwarden.com/help/condition-bitwarden-import/).
+**A:** You can import items into existing shared folders by appropriately conditioning a `.json` before importing, or you can define new `collections` (shared folders) within your import file in order to create new shared folders when you upload the file. [Learn how](https://bitwarden.com/help/condition-bitwarden-import/).
 
 ### Q: Why did importing create duplicate vault items?
 
@@ -21,7 +21,7 @@ This article contains frequently asked questions (FAQs) regarding import & expor
 - Editing your import file to only include net-new vault Items.
 - Purging your vault before an import operation.
 
-Individual vaults can be purged from the **Settings** → **My account** page. Organization vaults can be purged from the Organization**Settings** → **Organization info** page.
+Individual vaults can be purged from the **Settings** → **My account** page. Shared vaults can be purged from the Admin Console's**Settings** → **Organization info** page.
 
 ### Q: What file formats does Bitwarden support for import?
 
@@ -62,7 +62,6 @@ Individual vaults can be purged from the **Settings** → **My account** page. O
 - [KeePass (kdbx)](https://bitwarden.com/help/import-from-keepass/#tab-kdbx-3PFJjqwmhvnHuUmUmSjpOv/)
 - [KeePass 2 (xml)](https://bitwarden.com/help/import-from-keepass/#tab-csv-or-xml-3PFJjqwmhvnHuUmUmSjpOv/)
 - [KeePassX (csv)](https://bitwarden.com/help/import-from-keepass/#tab-csv-or-xml-3PFJjqwmhvnHuUmUmSjpOv/)
-- [Keeper (csv)](https://bitwarden.com/help/import-from-keeper/)
 - [Keeper (json)](https://bitwarden.com/help/import-from-keeper/)
 - [LastPass (csv)](https://bitwarden.com/help/import-from-lastpass/)
 - LogMeOnce (csv)

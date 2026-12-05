@@ -11,11 +11,11 @@ Run vault health reports in the Bitwarden browser extension to find and fix any 
 - [Reused passwords](https://bitwarden.com/help/reports/#reused-passwords-report/) are saved in your vault for two or more different login items.
 
 > [!TIP] Access Intelligence instead of health scan
-> If you’re a member of a Teams or Enterprise organization, this option will not appear. Instead, if you're on an Enterprise plan, learn how [Access Intelligence](https://bitwarden.com/help/access-intelligence/) can help identify at-risk credentials across your organization and notify members to update their passwords.
+> If you’re a member of a Teams or Enterprise vault, this option will not appear. Instead, if you're on an Enterprise plan, learn how [Access Intelligence](https://bitwarden.com/help/access-intelligence/) can help identify at-risk credentials across your shared vault and notify members to update their passwords.
 
 # Scan vault for password health
 
-Accounts with a Free, Premium, and Families subscription can view how many exposed, weak, and reused passwords are in their vault. Only items owned by the account doing this scan are reported on. In other words, items shared through collections will not be included in this scan.
+Accounts with a Free, Premium, and Families subscription can view how many exposed, weak, and reused passwords are in their vault. Only items owned by the account doing this scan are reported on. In other words, items shared through shared folders will not be included in this scan.
 
 > [!TIP] Password scan, additional vault health reports
 > Use the Bitwarden web app to run additional [vault health reports](https://bitwarden.com/help/reports/).
@@ -23,12 +23,7 @@ Accounts with a Free, Premium, and Families subscription can view how many expos
 To learn how many passwords saved in your vault are at-risk:
 
 1. Log in to the Bitwarden browser extension.
-2. Select **Health**. If this your first time accessing the **Health** tab, select **Scan my vault**:
-
-![Health reports in browser extension](https://bitwarden.com/assets/hjNDZ9phqDhgp0cqCrQdP/0908df3fdaaa5f8bcd5508dc5eed75f2/Health_scan_in_browser_extension.png)
-*Health reports in browser extension*
-
-The **Health** tab will display the total number of passwords in your vault that are exposed, weak, or reused:
+2. Select **Health**. If this your first time accessing the **Health** tab, select **Scan my vault.**The **Health** tab will display the total number of passwords in your vault that are exposed, weak, or reused:
 
 ![Risks identified in health scan](https://bitwarden.com/assets/2N0fLBOMLg1drYnuQlxAbG/f419cccbac162351c10cee9794ad7c3b/Risks_identified_in_health_scan.png)
 *Risks identified in health scan*

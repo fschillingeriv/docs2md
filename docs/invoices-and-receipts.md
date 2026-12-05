@@ -24,12 +24,12 @@ As the account holder of a Premium individual subscription:
 
 1. Using the web app, go to **Settings** → **Subscription**:
 
-![Subscription page](https://bitwarden.com/assets/3Ru9TSLguhRNYtLe2TLwXk/bec6794eb58efa8780504720d4acb250/2026-03-03_10-24-17.png)
+![Subscription page](https://bitwarden.com/assets/3Ru9TSLguhRNYtLe2TLwXk/b06158d7e96585beeb7662d288583b95/2026-10-15_12-07-55.png)
 *Subscription page*
 2. Select **Billing history**.
 3. Select a line item from **Unpaid Invoices** or **Paid Invoices** to view or download a specific invoice or paid receipt:
 
-![Individual subscription invoice](https://bitwarden.com/assets/4vSHZX44OMs8dPa1c9GNMk/b7b7a7a6c7564a802650afd762212907/2026-03-03_10-24-26.png)
+![Individual subscription invoice](https://bitwarden.com/assets/4vSHZX44OMs8dPa1c9GNMk/6cdfa7a392a318c50c584c49c537817b/2026-10-16_14-16-37.png)
 *Individual subscription invoice*
 
 ### Organization
@@ -40,7 +40,7 @@ As the [owner](https://bitwarden.com/help/user-types-access-control/) of a Famil
 2. Go to **Billing** → **Billing history**.
 3. Select a line item from **Unpaid Invoices** or **Paid Invoices** to view or download a specific invoice or paid receipt:
 
-![Organization invoices](https://bitwarden.com/assets/2GcEwWFCc1KsGOKjazcmeP/88846e28fa4e77c0b5b5cce32cd9caac/2026-03-03_10-38-21.png)
+![Organization invoices](https://bitwarden.com/assets/2GcEwWFCc1KsGOKjazcmeP/b11f4d57f8776061b220da27adb81674/2026-10-16_14-20-34.png)
 *Organization invoices*
 
 ### Provider
@@ -51,7 +51,7 @@ As a [Provider admin](https://bitwarden.com/help/provider-users/#provider-user-t
 2. Go to **Billing** → **Billing history**.
 3. Select a line item from **Unpaid Invoices** or **Paid Invoices** to view or download a specific invoice or paid receipt:
 
-![Provider invoices](https://bitwarden.com/assets/6uYalZ51JW56lFgio37MBv/7df0f55f9b09aa827c1aa8897ebacba4/2026-03-03_14-51-10.png)
+![Provider invoices](https://bitwarden.com/assets/6uYalZ51JW56lFgio37MBv/06ae3e6c6350521c527cd5f2b16e4dc7/2026-10-16_14-24-13.png)
 *Provider invoices*
 
 From this view, you can also download a `.csv` file containing a client-by-client breakdown of assigned seats.

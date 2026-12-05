@@ -4,15 +4,15 @@ URL: https://bitwarden.com/help/microsoft-sentinel-siem/
 
 # Microsoft Sentinel SIEM
 
-Microsoft Sentinel is a security information and event management (SIEM) platform that can be used to monitor Bitwarden organizations. Organizations can monitor [event](https://bitwarden.com/help/event-logs/) activity with the Bitwarden Event Logs app on Microsoft Sentinel.
+Microsoft Sentinel is a security information and event management (SIEM) platform that can be used to monitor Bitwarden organizations. You can monitor [event](https://bitwarden.com/help/event-logs/) activity with the Bitwarden Event Logs app on Microsoft Sentinel.
 
 ## Setup
 
-To setup the Bitwarden integration, an active Azure account with access to a Microsoft Sentinel Workspace is required. Additionally, a Bitwarden [API key](https://bitwarden.com/help/public-api/#authentication/), which can only be retrieved by [organization owners](https://bitwarden.com/help/user-types-access-control/).
+To setup the Bitwarden integration, an active Azure account with access to a Microsoft Sentinel Workspace is required. Additionally, a Bitwarden [API key](https://bitwarden.com/help/public-api/#authentication/), which can only be retrieved by [owners](https://bitwarden.com/help/user-types-access-control/).
 
 ## Install the Bitwarden app to your Microsoft Sentinel dashboard
 
-The Bitwarden Event Logs application can be located in the [Microsoft Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/8bit-solutions-llc.bitwarden-sentinel-integration?tab=Overview). To add the new application to your Workspace:
+The Bitwarden Event Logs application can be located in the [Microsoft Content hub](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/8bit-solutions-llc.bitwarden-sentinel-integration?tab=Overview). To add the new application to your Workspace:
 
 1. Choose the Bitwarden Event Logs plan from the dropdown menu and select **Create**.
 
@@ -29,10 +29,10 @@ Once the Bitwarden Event Logs app has been added to your Microsoft Sentinel Work
 ![Microsoft Sentinel Bitwarden Event Logs app](https://bitwarden.com/assets/7CoeRtrpz1i7JbbF6Tm91e/a6e46ad19099681aa4b93cfc6fb9ed69/2024-10-08_12-45-04.png)
 2. Keep this screen open, on another tab, log in to the Bitwarden web app and open the Admin Console using the product switcher:
 
-![Product switcher](https://bitwarden.com/assets/2uxBDdQa6lu0IgIEfcwMPP/e3de3361749b6496155e25edcfdcf08b/2024-12-02_11-19-56.png)
-3. Navigate to your organization's **Settings** → **Organization info** screen and select the **View API key**button. You will be asked to re-enter your master password in order to access your API key information. 
+![Switch between products](https://bitwarden.com/assets/2uxBDdQa6lu0IgIEfcwMPP/44c91811c096d159ede1222f550f4076/2026-10-05_10-53-05.png)
+3. Navigate to the Admin Console's **Settings** → **Organization info** screen and select the **View API key**button. You will be asked to re-enter your master password in order to access your API key information. 
 
-![Organization api info](https://bitwarden.com/assets/6gHjAyqgeqDj6UPT6agsBK/3a614e043cb3836a41bd68f226835e53/2024-12-04_09-51-07.png)
+![Organization API Key](https://bitwarden.com/assets/6gHjAyqgeqDj6UPT6agsBK/748afa97ebdfcde3cdeba06da96403e3/Organization_api_info.png)
 4. Return to the Microsoft Sentinel tab. On the **Configuration** page, complete the following fields:
 
 | Field | Value |
@@ -52,7 +52,7 @@ Select **Connect** once the required fields have been completed.
 > [!NOTE] Historic event data 
 > Historic event data is not available for the Bitwarden Event Logs app on Microsoft Sentinel at this time. Additionally, it may take up to 1 hour for the first events to appear in Microsoft Sentinel.
 
-Bitwarden organization event logs can be viewed in Microsoft Sentinel using the `BitwardenEventLogs` query function. 
+Bitwarden event logs can be viewed in Microsoft Sentinel using the `BitwardenEventLogs` query function. 
 
 1. From Microsoft Sentinel, select **Logs**. A New Query tab will be created. On the left hand navigation, select **Functions** → **Workspace functions**→**BitwardenEventLogs**.
 2. Before running the query, you may select time frame and add specific parameters to the query. To being the query, select **Run**.

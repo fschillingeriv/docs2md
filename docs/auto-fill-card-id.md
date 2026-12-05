@@ -29,7 +29,10 @@ To include cards and identities in the browser extension's [autofill inline menu
 
 ## Use card & identity autofill
 
-[Embedded content]There are a few different methods you can use to autofill cards or identities:
+> [!NOTE] Policy may block autofilling cards
+> If you have access to a shared vault, a policy may [prevent the use of card items](https://bitwarden.com/help/policies/#remove-card-item-type/) and, in turn, not offer the ability to autofill them.
+
+There are a few different methods you can use to autofill cards or identities:
 
 ### Browser extensions
 
@@ -39,7 +42,7 @@ To enable card and identity autofill using the inline autofill menu, turn on the
 
 Once on, your stored cards and identities will be listed when you click on a form. Select the card or identity you wish to use when filling out a form information:
 
-![Inline Autofill Card](https://bitwarden.com/assets/2IZKkQJjPBvDgT3Z6IZMoR/2d00c6b6789b78addd486fd974720ddd/2024-08-13_13-10-20.png)
+![Inline Autofill Card](https://bitwarden.com/assets/2IZKkQJjPBvDgT3Z6IZMoR/7a0876e25bbffe18b5068e8fb2714c93/2026-10-20_13-57-49.png)
 *Inline Autofill Card*
 
 > [!NOTE] Save new card inline autofill
@@ -51,7 +54,10 @@ To autofill a card or identity from the extension's vault, turn on the **Show ca
 
 Once on, your cards and identities will be available in the **Autofill suggestions**section of the **Vault**view. Click anywhere on the card or identity to autofill:
 
-[Embedded content]The browser extension will find any fields on the web page that map to card or identity information and autofill them.
+![Click a card to autofill](https://bitwarden.com/assets/6pAzbzTCQocsPHEusxtFHJ/ea23812fde63e544ef8428c86b8f3cfd/2026-10-20_14-02-02.png)
+*Click a card to autofill*
+
+The browser extension will find any fields on the web page that map to card or identity information and autofill them.
 
 ### Using the context menu
 

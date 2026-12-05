@@ -22,9 +22,9 @@ Select **Sign Up** or **Continue** and Bitwarden will email you a verification l
 > [!NOTE] Older accounts may need to verify an email
 > If your account is older, you may need to proactively verify your email. Log in to the [web app](https://vault.bitwarden.com/) and select **Verify Email**. If your account email is not verified, then you cannot create [Sends](https://bitwarden.com/help/about-send/).
 
-## Create an account from an organization invite
+## Create an account from an invite
 
-Organizations, like an employer or family member, can invite users to sign up for Bitwarden. If you've been invited to an organization, check your email for an invitation from Bitwarden to join the organization. Open the email before it expires and select **Join Organization Now**.
+Shared vaults, like an employer or family member, can invite users to sign up for Bitwarden. If you've been invited to a shared vault, check your email for an invitation from Bitwarden to join. Open the email before it expires and select **Join Organization Now**.
 
 ![After clicking an emailed link, the invited user is prompted to accept the invitation to the organization](https://bitwarden.com/assets/3rZSnNkT3NPYThquuWqpeb/95516ccdedbb99931be5ee4d207fe2d8/image5.png)
 

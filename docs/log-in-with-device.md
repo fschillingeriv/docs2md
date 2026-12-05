@@ -20,13 +20,13 @@ To set up logging in with a device:
 - Have a recognized account on an approving app (web app, browser extension, mobile or desktop app). Recognizing an account requires you to have successfully logged on to that device at any time.
 
 > [!NOTE] Passwordless + Require SSO
-> If, as a member of an Enterprise organization, you are subject to the [require SSO policy](https://bitwarden.com/help/policies/#require-single-sign-on-authentication/), you won't be able to use the **Log in with device** option. You'll need to [use SSO to log in](https://bitwarden.com/help/using-sso/#login-using-sso/) instead.
+> If, as a member of an Enterprise shared vault, you are subject to the [require SSO policy](https://bitwarden.com/help/policies/#require-single-sign-on-authentication/), you won't be able to use the **Log in with device** option. You'll need to [use SSO to log in](https://bitwarden.com/help/using-sso/#login-using-sso/) instead.
 
 ## Log in with a device
 
 On the login screen of the initiating app, enter your email address and select **Continue**. Then, select the **Log in with device**option:
 
-![Log in with a device](https://bitwarden.com/assets/7owqaTEe9Bo05wfLRZPhn8/38f1d0334964bb3d98a430b80b9d6b95/2025-09-09_10-03-52.png)
+![Log in with a device](https://bitwarden.com/assets/7owqaTEe9Bo05wfLRZPhn8/9b27038fd59f11c5d8b756ec1123f09b/2026-10-27_09-12-52.png)
 
 ### Approve a log in request
 
@@ -87,10 +87,7 @@ To approve a request with the web app:
 
 To approve a request with the desktop app:
 
-1. In the desktop app, wait for a device approval request to be received:
-
-![Approve on desktop](https://bitwarden.com/assets/5cpkevhyuiSg82yfopvmc1/916f1988e815f23d871bc56effbc1247/2026-05-28_14-05-19.png)
-*Approve on desktop*
+1. In the desktop app, wait for a device approval request to be received.
 2. Verify that fingerprint phrase matches and select **Confirm access**.
 
 Note that this is a unique fingerprint that isn't the same as your [account fingerprint phrase](https://bitwarden.com/help/fingerprint-phrase/).

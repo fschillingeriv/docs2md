@@ -4,7 +4,7 @@ URL: https://bitwarden.com/help/setup-two-step-login-yubikey/
 
 # YubiKey OTP Two-Step Login
 
-Two-step login using YubiKey OTP (one-time password) is available for Premium users, including members of paid organizations (Families, Teams, and Enterprise). Any [YubiKey that supports OTP](https://www.yubico.com/products/yubikey-hardware/compare-yubikeys/) can be used. This includes all YubiKey 4 and 5 series devices, as well as YubiKey NEO and YubiKey NFC. You can add up to five YubiKeys to your account. Bitwarden also supports other [passkeys for two-step login](https://bitwarden.com/help/setup-two-step-login-fido/).
+Two-step login using YubiKey OTP (one-time password) is available for Premium users, including members of Families, Teams, and Enterprise plans. Any [YubiKey that supports OTP](https://www.yubico.com/products/yubikey-hardware/compare-yubikeys/) can be used. This includes all YubiKey 4 and 5 series devices, as well as YubiKey NEO and YubiKey NFC. You can add up to five YubiKeys to your account. Bitwarden also supports other [passkeys for two-step login](https://bitwarden.com/help/setup-two-step-login-fido/).
 
 > [!TIP] YubiKey with FIDO2 WebAuthn
 > Most modern YubiKeys, including 5 series keys, support the FIDO2 WebAuthn protocol. If your key supports it, which you can determine using the [Yubico Authenticator](https://www.yubico.com/products/yubico-authenticator/) desktop application, we recommend setting up your key as a FIDO2 WebAuthn device by following [these instructions](https://bitwarden.com/help/setup-two-step-login-fido/).
@@ -21,24 +21,25 @@ To enable two-step login using Yubikey:
 1. Log in to the Bitwarden web app.
 2. Go to **Account Settings** → **Security**→**Two-step login**:
 
-![Two-step login settings](https://bitwarden.com/assets/2IjxRoQwl1powHRhah6Bq/39067a5fe6c53732054f323e4afb431b/Screenshot_2025-12-31_at_1.52.00â__PM.png)
+![Two-step login settings](https://bitwarden.com/assets/2IjxRoQwl1powHRhah6Bq/d6fa71f708e99ea901a3042e1875c2be/2026-11-02_09-36-01.png)
 *Two-step login settings*
-3. Next to **YubiKey OTP Security Key**, select **Manage**. You will be prompted to enter your master password to continue.
-4. Plug the YubiKey into your computer's USB port.
-5. Select the first empty YubiKey input field in the dialog in your web vault.
-6. Touch the Yubikey's button.
-7. (Optional) If you will be using the YubiKey for a NFC-enabled mobile device, check **One of my keys supports NFC**.
-8. Select **Save**. A green `Enabled` message will indicate that two-step login with YubiKey is enabled.
-9. Select **Close** and confirm that the **YubiKey OTP Security Key** option is now enabled, as indicated by a green checkbox ( ✓ ).
+3. Locate the **YubiKey OTP Security Key** option and select **Manage**.
+4. Enter your master password and select **Continue**.
+5. Plug the YubiKey into your computer's USB port.
+6. Select the first empty YubiKey input field in the dialog in your web vault.
+7. Touch the Yubikey's button.
+8. (Optional) If you will be using the YubiKey for a NFC-enabled mobile device, check **One of my keys supports NFC**.
+9. Select **Save**. A green `Enabled` message will appear, confirming the YubiKey was saved.
+10. Select **Close**. A green ✓ **Check icon** will indicate that two-step login via YubiKey is turned on.
 
 Repeat this process to add up to five YubiKeys to your account.
 
 > [!NOTE] After activating 2FA, logout of sessions.
-> We recommend keeping your active web vault tab open before proceeding to test two-step login in case something was misconfigured. Once you have confirmed it's working, logout of all your Bitwarden apps to require two-step login for each. You will eventually be logged out automatically.
+> To avoid getting locked out if something was misconfigured, keep your active web vault browser tab open while testing your new two-step login method. After confirming it works, log out from all of your Bitwarden apps to require two-step login for each. If you don’t log out manually, the apps will eventually log you out automatically.
 
 ## Self-hosted setup
 
-If you're an organization administrator, you'll need to configure a pair of environment variables in `global.override.env` in order to allow calls to be made to the YubiKey OTP API:
+If you're an administrator of a self-hosted server, you'll need to configure a pair of environment variables in `global.override.env` in order to allow calls to be made to the YubiKey OTP API:
 
 | **Variable** | **Description** |
 |------|------|
@@ -62,6 +63,7 @@ The following assumes that **YubiKey** is your [highest-priority enabled method]
  2. Tap **Cancel** to end the NFC prompt:
 
 ![Cancel NFC](https://bitwarden.com/assets/0SakpfPW6yFdTU34AHxNu/7b9167ccdccd05cdaa87f748041be031/nonfc.webp)
+*Cancel NFC*
  3. Tap the text input field, denoted by a gray underline.
  4. Tap or press your YubiKey button to insert your code.
 4. Select or tap **Continue** to finish logging in.

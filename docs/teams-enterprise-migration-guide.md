@@ -10,7 +10,7 @@ Secure migration of your organization with Bitwarden is straightforward and secu
 2. [Create and configure your Bitwarden organization](https://bitwarden.com/help/teams-enterprise-migration-guide/#step-2-setup-your-organization/).
 3. [Import your data into Bitwarden](https://bitwarden.com/help/teams-enterprise-migration-guide/#step-3-import-to-your-organization/).
 4. [Onboard your users](https://bitwarden.com/help/teams-enterprise-migration-guide/#step-4-onboard-users/).
-5. [Configure access to collections and vault items](https://bitwarden.com/help/teams-enterprise-migration-guide/#step-5-configure-access-to-collections-and-items/).
+5. [Configure access to shared folders and vault items](https://bitwarden.com/help/teams-enterprise-migration-guide/#step-5-configure-access-to-collections-and-items/).
 
 > [!NOTE] Assistance during migration?
 > If you need assistance during your migration, our [Customer Success team is here to help](https://bitwarden.com/contact/)!
@@ -45,7 +45,7 @@ Gathering a full export of your data may require assigning shared folders or ite
 Bitwarden organizations relate users and vault items together for [secure sharing](https://bitwarden.com/help/sharing/) of logins, notes, cards, and identities.
 
 > [!TIP] Import to org instead of to personal.
-> It's important that you create your organization first and [import data to it directly](https://bitwarden.com/help/import-to-org/), rather than importing the data to an individual account and then [moving items](https://bitwarden.com/help/sharing/) to the organization secondarily.
+> It's important that you create your organization first and [import data to it directly](https://bitwarden.com/help/import-to-shared-vault/), rather than importing the data to an individual account and then [moving items](https://bitwarden.com/help/sharing/) to the organization secondarily.
 
 1. **Create your organization**. Start by creating your organization. To learn how, check out [this article](https://bitwarden.com/help/about-organizations/#create-an-organization/).
 
@@ -55,16 +55,18 @@ Bitwarden organizations relate users and vault items together for [secure sharin
 3. **Configure identity services**. Enterprise organizations support [logging in with single-sign-on](https://bitwarden.com/help/about-sso/) (SSO) using either SAML 2.0 or OpenID Connect (OIDC). To configure SSO, open the organization's **Settings** → **Single Sign-On** screen in the Admin Console, accessible by [organization owners and administrators](https://bitwarden.com/help/user-types-access-control/).
 4. **Enable enterprise policies**. [Enterprise policies](https://bitwarden.com/help/policies/) enable organizations to implement rules for users, for example requiring use of two-step login. It is highly recommended that you configure policies before onboarding users.
 
-## Step 3: Import to your organization
+## Step 3: Import to your organization vault
 
-To import data to your organization:
+To import data to your organization vault:
 
 1. Log in to the Bitwarden web app and open the Admin Console using the product switcher:
 
-![Product switcher](https://bitwarden.com/assets/2uxBDdQa6lu0IgIEfcwMPP/e3de3361749b6496155e25edcfdcf08b/2024-12-02_11-19-56.png)
+![Switch between products](https://bitwarden.com/assets/2uxBDdQa6lu0IgIEfcwMPP/44c91811c096d159ede1222f550f4076/2026-10-05_10-53-05.png)
+*Switch between products*
 2. Navigate to **Settings** → **Import data**:
 
-![Import organization items](https://bitwarden.com/assets/12fA17Iq9LdCXdhPsPYQyq/0adc6c4b7164022c4c3623339e41a662/2025-12-17_11-04-54.png)
+![Import to a shared vault](https://bitwarden.com/assets/12fA17Iq9LdCXdhPsPYQyq/d57f8da9c44a406db407325d5c0e01d5/2026-10-07_10-43-58.png)
+*Import to a shared vault*
 3. From the format dropdown, choose a **File format** (see [Import recommendations](https://bitwarden.com/help/teams-enterprise-migration-guide/#import-recommendations/) below).
 4. Select the **Choose file** button and add the file to import.
 
@@ -100,25 +102,27 @@ Automated user onboarding is available through SCIM integrations with [Azure AD]
 
 Whichever you use, users are automatically invited to join the organization and can be confirmed manually or automatically using the [Bitwarden CLI tool](https://bitwarden.com/help/cli/#confirm/).
 
-## Step 5: Configure access to collections and items
+## Step 5: Configure access to shared folders and items
 
-Share vault items with your end-users by configuring access through collections, groups, and group-level or user-level permissions:
+Share vault items with your end-users by configuring access through shared folders, groups, and group-level or user-level permissions:
 
-### Collections
+### Shared folders
 
-Bitwarden empowers organizations to share sensitive data easily, securely, and in a scalable manner. This is accomplished by segmenting shared secrets, items, logins, etc. into **collections**.
+Bitwarden empowers organizations to share sensitive data easily, securely, and in a scalable manner. This is accomplished by segmenting shared secrets, items, logins, etc. into **shared folders**.
 
-Collections can organize secure items in many ways, including by business function, group assignment, application access levels, or even security protocols. Collections function as shared folders, allowing for consistent access control and sharing amongst groups of users.
+Shared folders can organize secure items in many ways, including by business function, group assignment, application access levels, or even security protocols. Shared folders function as shared folders, allowing for consistent access control and sharing amongst groups of users.
 
-Shared folders from other password managers can be imported as collections into Bitwarden by using the organization Import template found [here](https://bitwarden.com/assets/4DdJLATeuhMYlE581pPErF/ef60b56917b58f59141ae9aa58b5a46d/bitwarden_export_org.csv) and placing the name of the shared folder in the `Collection` column, for example by transforming:
+Shared folders from other password managers can be imported as shared folders into Bitwarden by using the organization Import template found [here](https://bitwarden.com/assets/4DdJLATeuhMYlE581pPErF/ef60b56917b58f59141ae9aa58b5a46d/bitwarden_export_org.csv) and placing the name the `shared folders` column, for example by transforming:
 
 ![Migration Export Example](https://bitwarden.com/assets/27vlwgg9iWZ1glGPoRDfxN/0d3500975e0f4a9215b1f44d6d59f14c/lp-export.png)
+*Migration Export Example*
 
 into:
 
 ![Migration Import Example](https://bitwarden.com/assets/6urMdzaW8jsmnGIXB4L1o2/681eccdc161cae3d944c4b2a658e814b/bw-import.png)
+*Migration Import Example*
 
-Collections can be shared with both groups and Individual users. Limiting the number of individual users that can access a collection will make management more efficient for administrators. Learn more [here](https://bitwarden.com/help/about-shared-folders/).
+Shared folders can be shared with both groups and Individual users. Limiting the number of individual users that can access a shared folder will make management more efficient for administrators. Learn more [here](https://bitwarden.com/help/about-shared-folders/).
 
 ### Groups
 
@@ -126,13 +130,13 @@ Using groups for sharing is the most effective way to provide credential and sec
 
 ### Permissions
 
-Permissions for Bitwarden collections can be assigned on the group or user-level. This means that each group or user can be configured with permissions for the same collection. Collection permissions include options for **Read Only** and **Hide Passwords**.
+Permissions for Bitwarden shared folders can be assigned on the group or user-level. This means that each group or user can be configured with permissions for the same shared folder. Shared folder permissions include options for **Read Only** and **Hide Passwords**.
 
-Bitwarden uses a union of permissions to determine final access permissions for a user and a collection Item ([learn more](https://bitwarden.com/help/user-types-access-control/#access-control/)). For example:
+Bitwarden uses a union of permissions to determine final access permissions for a user and a shared folder item ([learn more](https://bitwarden.com/help/user-types-access-control/#access-control/)). For example:
 
-- User A is part of the Tier 1 Support group, which has access to the Support collection, with read-only permission.
-- User A is also a member of the Support Management group, which has access to the Support collection, with read-write access.
-- In this scenario, User A will be able to read-write to the Collection.
+- User A is part of the Tier 1 Support group, which has access to the Support shared folder, with read-only permission.
+- User A is also a member of the Support Management group, which has access to the Support shared folder, with read-write access.
+- In this scenario, User A will be able to read-write to the shared folder.
 
 ## Migration support
 

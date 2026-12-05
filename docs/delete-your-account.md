@@ -2,41 +2,43 @@
 URL: https://bitwarden.com/help/delete-your-account/
 ---
 
-# Delete an Account or Organization
+# Delete an Account or Vault
 
 > [!WARNING] Danger Zone
-> Deleting an account or organization is **permanent, cannot be undone or restored, and will delete all associated vault data**. You may want to export data before proceeding with account or organization delete:
+> Deleting an account or vault is **permanent, cannot be undone or restored, and will delete all associated vault data**. You may want to export data before proceeding with account or vault deletion:
 > 
 > - [Export individual vault data](https://bitwarden.com/help/export-your-data/).
-> - [Export organization vault data](https://bitwarden.com/help/export-organization-items/).
+> - [Export shared vault data](https://bitwarden.com/help/export-shared-vaults/).
 
-Deleting a Bitwarden account or organization permanently deletes the account or organization and **all data that is associated with it**. Bitwarden does not "soft delete" any data.
+Deleting an account or organization does not automatically cancel a subscription, it stops your subscription from renewing at the end of the next billing cycle. [Learn how to cancel a subscription](https://bitwarden.com/help/cancel-a-subscription/) before deleting an account.
 
-Deleting an account or organization does not automatically cancel a subscription. [Learn how to cancel a subscription](https://bitwarden.com/help/cancel-a-subscription/) before deleting an account.
+## Delete an account
 
-If you are locked out of your vault and deleting your account so that you can create a new one, [contact us](https://bitwarden.com/contact/) and we can help transfer your subscription to the new account. 
-
-## Delete an individual account
-
-To delete your individual account:
+> [!NOTE] Deleting account as a sole owner
+> If you are the sole owner of a [shared vault](https://bitwarden.com/help/about-organizations/), you can't delete your **account** until you add a second owner to the shared vault or delete the shared vault itself. If you've forgotten your master password, [contact us](https://bitwarden.com/contact/) from the email address that owns the vault.
 
 ### Without logging in
 
-To delete your account without needing to log in (for example, if you have lost your master password): 
+Provided you have access to the email address associated with your Bitwarden account, you can delete your Bitwarden account without needing to log in to Bitwarden. This can be used, for example, **if you have lost or forgotten your master password** and want to start fresh with a new account:
 
-1. Open [https://vault.bitwarden.com/#/recover-delete](https://vault.bitwarden.com/#/recover-delete) (or [https://vault.bitwarden.eu/#/recover-delete](https://vault.bitwarden.eu/#/recover-delete), or `https://<example>/#/recover-delete` if you're self-hosting) in a web browser.
-2. Enter the **Email Address**associated with the account to issue a deletion confirmation email.
-3. In your inbox, open the email and verify you want to delete this Bitwarden account.
+1. Open the standalone **Delete account**page:
 
-If you are deleting your account to start a new one, here are a few next steps:
+ 1. On US servers, [https://vault.bitwarden.com/#/recover-delete](https://vault.bitwarden.com/#/recover-delete).
+ 2. On EU servers, [https://vault.bitwarden.eu/#/recover-delete](https://vault.bitwarden.eu/#/recover-delete).
+ 3. On self-hosted servers, `https://<example>/#/recover-delete`.
+2. Enter the **Email address** associated with the account you want to delete. Selecting **Submit** will issue a deletion confirmation email to that address.
+3. Confirm via the email that you want to delete the account.
 
-- If you delete a Bitwarden account that has a premium subscription associated with it, [contact us](https://bitwarden.com/contact/) and we will reapply your existing subscription to the new account.
-- If you were able to successfully export your vault data prior to deletion, you can easily [import it into the new account](https://bitwarden.com/help/import-data/).
+> [!TIP] Are you deleting an account so that you can start a new one?
+> If you're deleting an account for which you've forgotten the master password **so that you can start a new account**:
+> 
+> - The email address associated with your deleted account will be available to re-register for a new account, should you wish to do so, immediately.
+> - You can [import data into the new account](https://bitwarden.com/help/import-data/), provided that you have an export of your data saved.
+> - You can transfer a premium subscription from the old account to the new account by [contacting us](https://bitwarden.com/contact/).
 
-> [!NOTE] Deleting account as a sole owner
-> If you are the sole owner of an [organization](https://bitwarden.com/help/about-organizations/), you can't delete your account until you add a second owner to the organization or delete the organization itself. If you've forgotten your master password, [contact us](https://bitwarden.com/contact/) from the email address that owns the organization.
+### While logged in
 
-The email address associated with your deleted account should be available to re-register with Bitwarden, should you wish to do so, immediately.
+You can also delete your account from a logged-in web app, mobile app, or desktop app:
 
 ### Web app
 
@@ -45,7 +47,7 @@ To delete your Bitwarden account using the web app:
 1. Go to **Settings** → **My account**.
 2. Scroll down to **Danger Zone**and select **Delete account**.:
 
-![My account settings](https://bitwarden.com/assets/74BqYDU6qE9evz6wEz8K7Y/2cd5b482c2dd160f47ec330464a43c11/My_account_settings.png)
+![My account settings](https://bitwarden.com/assets/74BqYDU6qE9evz6wEz8K7Y/64d695ca8ca667c17abc46cd388f7c7a/Delete_account.png)
 *My account settings*
 
 You will be prompted to enter your master password to confirm you have the authority to take this action.
@@ -68,15 +70,14 @@ To delete your Bitwarden account using the desktop app:
 1. From the menu bar select **Account** → **Delete account**.
 2. Enter your master password and select **Delete account**.
 
-Organization owners, admins, and some custom role members may be able to [delete member accounts](https://bitwarden.com/help/delete-member-accounts/).
+## Delete a shared vault
 
-## Delete an organization
+To delete a shared vault, you **must** be an [organization owner](https://bitwarden.com/help/user-types-access-control/):
 
-Only [organization owners](https://bitwarden.com/help/user-types-access-control/) can delete an organization. (If you are an organization member, you can instead [leave the organization](https://bitwarden.com/help/org-faqs/#q-how-do-i-leave-an-organization/).) To delete an organization:
+1. Log in to the web app and open the **Admin Console** for the vault you want to delete:
 
-1. Open the Admin Console:
-
-![Product switcher](https://bitwarden.com/assets/2uxBDdQa6lu0IgIEfcwMPP/e3de3361749b6496155e25edcfdcf08b/2024-12-02_11-19-56.png)
-2. Select the Organization you want to delete. Then, go to **Settings** → **Organization info**.
+![Switch between products](https://bitwarden.com/assets/2uxBDdQa6lu0IgIEfcwMPP/44c91811c096d159ede1222f550f4076/2026-10-05_10-53-05.png)
+*Switch between products*
+2. In the Admin Console, navigate to **Settings** → **Organization info**.
 3. Scroll down to the **Danger Zone** and select **Delete Organization**.
 4. When prompted, enter your master password to confirm you have the authority to take this action.

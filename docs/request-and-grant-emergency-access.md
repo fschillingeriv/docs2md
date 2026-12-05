@@ -17,7 +17,7 @@ First, request access to the account:
 1. In the Bitwarden web app, go to **Settings** → **Emergency access**.
 2. In the **Designated as emergency contact** section, select the ⋮ **Menu icon** next to the account you want to access:
 
-![Request emergency access](https://bitwarden.com/assets/6x38VldDaEOAqpuCQ4htRJ/7946735436fd16b660aad5d7969dba8d/2025-12-31_09-54-39.png)
+![Request emergency access](https://bitwarden.com/assets/6x38VldDaEOAqpuCQ4htRJ/706145a525b26f8c325b13e15894b11d/2026-10-22_13-30-50.png)
 *Request emergency access*
 3. Select **Request Access** from the confirmation that appears. This will send an email to the account holder, telling them that access to their account was requested.
 
@@ -53,7 +53,7 @@ If you can still log in to your account when a trusted emergency contact request
 2. In the **Trusted emergency contacts**section, select the ⋮ **Menu icon** next to the account that requested access.
 3. Select **Approve** or **Reject:**
 
-![Approve or reject emergency access](https://bitwarden.com/assets/7iPFwb2NfsjeVywrwlZxSx/8ff35e1f5d8e2febf34089528ecea5ff/2025-12-31_09-55-14.png)
+![Approve or reject emergency access](https://bitwarden.com/assets/7iPFwb2NfsjeVywrwlZxSx/09fa2944cddfcf3ca5898b54dfee417c/2026-10-22_14-42-33.png)
 *Approve or reject emergency access*
 
 ### Revoke view access
@@ -66,7 +66,7 @@ To revoke someone's view access granted via emergency access:
 2. In the **Trusted emergency contacts**section, select the ⋮ **Menu icon** next to the account with active emergency access.
 3. Select **Reject**:
 
-![Reject emergency access ](https://bitwarden.com/assets/7dhQEDLZNKCwwspstJnhj0/543dd12da8a8d64952763027678cf15a/2025-12-31_09-55-33.png)
+![Reject emergency access ](https://bitwarden.com/assets/7dhQEDLZNKCwwspstJnhj0/41482c556e105386e0921a6d67ba51f1/2026-10-23_11-19-49.png)
 *Reject emergency access *
 
 ### Revoke takeover access

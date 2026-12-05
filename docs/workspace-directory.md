@@ -8,7 +8,7 @@ This article will help you get started using Directory Connector to sync users a
 
 ## Google Workspace setup
 
-To setup directory sync with Google Workspace (formerly "G Suite"), you will need access to the **Google Workspace Admin Console** and **Google Cloud Platform Console**. Directory Connector will require information obtained from these processes to function properly.
+To set up directory sync with Google Workspace (formerly "G Suite"), you will need access to the **Google Workspace Admin Console** and **Google Cloud Platform Console**. Directory Connector will require information obtained from these processes to function properly.
 
 ### Create a cloud project
 

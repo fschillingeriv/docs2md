@@ -10,6 +10,7 @@ Bitwarden browser extensions can be configured to exclude specific sites from tr
 
 To configure excluded domains, navigate to **Settings** → **Notification** → **Excluded domains**:
 
-![Excluded Domains Configuration ](https://bitwarden.com/assets/qUGIVQR379ac3R2dXdoy8/06b4dec0b9e02911903052789c44723c/2024-12-03_11-00-24.png)
+![Excluded domains](https://bitwarden.com/assets/qUGIVQR379ac3R2dXdoy8/799329b995cff77d93c5c63b8a7b60ab/2026-10-23_11-07-32.png)
+*Excluded domains*
 
 Domain exclusion does not register "full" URLs, only the domain component. For example, `https://github.com/bitwarden/browser` resolves to `github.com` when saved, meaning that the browser extension would explicitly not offer to save credentials for GitHub.

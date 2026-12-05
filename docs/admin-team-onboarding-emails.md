@@ -86,7 +86,7 @@ This article includes the onboarding emails sent to new Bitwarden Enterprise and
 > 
 > The next step in getting started with Bitwarden is to import your company's existing password data. Bitwarden supports many file types, including those from other password solutions, like LastPass and 1Password.
 > 
-> Here's a [step-by-step guide](https://bitwarden.com/help/import-to-org/) for importing your organization's data into Bitwarden.
+> Here's a [step-by-step guide](https://bitwarden.com/help/import-to-shared-vault/) for importing your organization's data into Bitwarden.
 > 
 > Stay secure,
 > 
@@ -249,7 +249,7 @@ This article includes the onboarding emails sent to new Bitwarden Enterprise and
 > 
 > The next step in getting started with Bitwarden is to import your company's existing password data. Bitwarden supports many file types, including those from other password solutions, like LastPass and 1Password.
 > 
-> Here's a [step-by-step guide](https://bitwarden.com/help/import-to-org/) for importing your organization's data into Bitwarden.
+> Here's a [step-by-step guide](https://bitwarden.com/help/import-to-shared-vault/) for importing your organization's data into Bitwarden.
 > 
 > Stay secure,
 > 

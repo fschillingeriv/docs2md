@@ -4,7 +4,7 @@ URL: https://bitwarden.com/help/change-members-account-email-and-name/
 
 # Change Members’ Account Email & Name
 
-On the Enterprise plan, organizations can update an eligible member's account email address and name directly from the Admin Console. This lets administrators keep member records accurate after changes like a legal name update, saving time and preserving the member's existing vault access.
+On the Enterprise plan, administrators can update an eligible member's account email address and name directly from the Admin Console. This lets administrators keep member records accurate after changes like a legal name update, saving time and preserving the member's existing vault access.
 
 This option is available only for claimed accounts using Key Connector with SSO or trusted devices with SSO instead of a master password. While accounts with a master password are not eligible for this option, those members can [update their own master password](https://bitwarden.com/help/master-password/#change-master-password/).
 
@@ -26,8 +26,8 @@ To change an [eligible member’s](https://bitwarden.com/help/change-members-acc
 
 1. Log in to the Bitwarden web app and open the Admin Console using the product switcher:
 
-![Product switcher](https://bitwarden.com/assets/2uxBDdQa6lu0IgIEfcwMPP/e3de3361749b6496155e25edcfdcf08b/2024-12-02_11-19-56.png)
-*Product switcher*
+![Switch between products](https://bitwarden.com/assets/2uxBDdQa6lu0IgIEfcwMPP/44c91811c096d159ede1222f550f4076/2026-10-05_10-53-05.png)
+*Switch between products*
 2. In the Admin Console, select **Members**.
 3. Select the member that you want to update. A pop-up window will appear.
 4. Depending on what needs updating:

@@ -6,10 +6,10 @@ URL: https://bitwarden.com/help/premium-renewal/
 
 Premium individual subscriptions renew automatically on an annual basis. You can check your renewal date from your [web vault](https://bitwarden.com/help/getting-started-webvault/) by navigating to **Settings** → **Subscription:**
 
-![Subscription page](https://bitwarden.com/assets/3Ru9TSLguhRNYtLe2TLwXk/bec6794eb58efa8780504720d4acb250/2026-03-03_10-24-17.png)
+![Subscription page](https://bitwarden.com/assets/3Ru9TSLguhRNYtLe2TLwXk/b06158d7e96585beeb7662d288583b95/2026-10-15_12-07-55.png)
 *Subscription page*
 
-As your renewal date approaches, we recommend confirming your [payment method](https://bitwarden.com/help/payment-methods/) is up-top-date by going to **Settings** → **Subscription**→ **Payment method**. Learn how to [update your billing information](https://bitwarden.com/help/update-billing-info/#update-billing-for-individual-premium-subscriptions/).
+As your renewal date approaches, we recommend confirming your [payment method](https://bitwarden.com/help/payment-methods/) is up-top-date by going to **Settings** → **Subscription**→ **Payment details**. Learn how to [update your billing information](https://bitwarden.com/help/update-billing-info/#update-billing-for-individual-premium-subscriptions/).
 
 > [!NOTE] Payment disruption 
 > If we cannot process your payment method, or if you have cancelled your subscription, your account will revert to [free individual](https://bitwarden.com/help/password-manager-plans/#free-individual/). Until you re-instate your premium subscription, this will result in the following:

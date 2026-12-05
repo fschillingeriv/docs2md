@@ -4,7 +4,7 @@ URL: https://bitwarden.com/help/send-encryption/
 
 # Send Encryption
 
-Sends are a secure and ephemeral mechanism for transmitting sensitive information to anyone, include plaintext and files. As the [About Send](https://bitwarden.com/help/about-send/) article notes, Sends are **end-to-end encrypted**, meaning that encryption (described below) and decryption occur client-side. When you create a Send:
+[Sends](https://bitwarden.com/help/about-send/) are a secure and ephemeral mechanism for transmitting sensitive information to anyone, include plaintext and files. They are **end-to-end encrypted**, meaning that encryption (described below) and decryption occur client-side. When you create a Send:
 
 1. A new 128-bit secret key is generated for the Send.
 2. Using HKDF-SHA256, a 512-bit encryption key is derived from the secret key.

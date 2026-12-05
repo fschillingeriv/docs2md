@@ -24,9 +24,9 @@ If your billing address is in Australia, Canada, the European Union (EU), or the
 ### Personal subscriptions
 
 > [!NOTE] Why we're assessing VAT
-> In 2025, Bitwarden has begun assessing VAT separately from the cost of personal-use subscriptions.
+> In 2025, Bitwarden began assessing VAT separately from the cost of personal-use subscriptions.
 
-For personal subscriptions, including [Premium individual](https://bitwarden.com/help/password-manager-plans/#premium-individual/) and [Families organization](https://bitwarden.com/help/password-manager-plans/#families-organizations/) subscriptions, VAT is assessed and included as a separate line item on your invoice.
+For personal subscriptions, including [Premium individual](https://bitwarden.com/help/password-manager-plans/#premium-individual/) and [Families](https://bitwarden.com/help/password-manager-plans/#families-organizations/) subscriptions, VAT is assessed and included as a separate line item on your invoice.
 
 ### Business subscriptions
 
@@ -35,10 +35,11 @@ Business subscriptions, including [Teams](https://bitwarden.com/help/password-ma
 To add or update a business subscription's VAT or GST tax ID:
 
 1. Within the web app Admin Console, go to **Billing**→ **Payment details.**
-2. Select**Change payment method**.
-3. Add or edit an existing number within **VAT/GST Tax ID**: 
+2. Select**Edit billing address**.
+3. Add or edit an existing number within **VAT/GST Tax ID**:
 
-![Tax information for organizations](https://bitwarden.com/assets/R4dZ2RT4aA3Qli29vSGz2/54b99a3132aa27a0b1a1cd3bd0eda397/2025-01-21_10-42-28.png)
+![Set a VAT/GST Tax ID](https://bitwarden.com/assets/R4dZ2RT4aA3Qli29vSGz2/859782160246b1513205fcae1f7d261c/2026-10-16_14-34-47.png)
+*Set a VAT/GST Tax ID*
 4. Select **Submit**.
 
 If you need assistance adding your VAT or GST number, [contact Customer Support](https://bitwarden.com/contact/).

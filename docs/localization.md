@@ -14,7 +14,7 @@ The Bitwarden web app will default to the chosen language of your web browser, w
 
 1. Select**Settings** → **Appearance** from the navigation:
 
-![Web app appearance](https://bitwarden.com/assets/7vKmhsOfJqieQbYRxALV75/0ed7782f100100ab3d86567e6b1b0a9d/2025-12-31_10-27-36.png)
+![Web app appearance](https://bitwarden.com/assets/7vKmhsOfJqieQbYRxALV75/ccbe152dbdb58490ba2ba0b75a6ffe6d/2026-10-05_10-34-12.png)
 *Web app appearance*
 2. Select a language from the **Language**dropdown**.**
 
@@ -25,7 +25,7 @@ The Bitwarden desktop app will default to the your device's system language, how
 1. Open the desktop app's **Preferences** panel (on Windows, **File** → **Settings**) (on macOS, **Bitwarden** → **Preferences**).
 2. Scroll to bottom of the **App Settings** section and use the **Language** dropdown to select your language:
 
-![Desktop app language setting](https://bitwarden.com/assets/6NSZV46oKRi7Roeu7g2ATZ/8a7cacb71d48d47bb11c7ef46ec88903/2026-04-23_11-12-59.png)
+![Desktop app language setting](https://bitwarden.com/assets/6NSZV46oKRi7Roeu7g2ATZ/162aa2fc26d5600bf4c17f237d1148f7/2026-10-07_10-34-19.png)
 *Desktop app language setting*
 
 ### Mobile

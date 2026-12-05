@@ -27,17 +27,17 @@ To migrate from the cloud to a self-hosted server:
 
 > [!NOTE] Organization and individual license locations 
 > There are separate locations in which to upload an [organization license](https://bitwarden.com/help/licensing-on-premise/#organization-license/) or an [individual license](https://bitwarden.com/help/licensing-on-premise/#individual-license/). As before, only upload the one that's relevant for you.
-7. Still in the self-hosted web vault, import your [individual vault data](https://bitwarden.com/help/import-data/), [organization vault data ](https://bitwarden.com/help/import-to-org/), or [secrets data](https://bitwarden.com/help/import-secrets-data/).
+7. Still in the self-hosted web vault, import your [individual vault data](https://bitwarden.com/help/import-data/), [organization vault data ](https://bitwarden.com/help/import-to-shared-vault/), or [secrets data](https://bitwarden.com/help/import-secrets-data/).
 
-> [!NOTE] Organization collections 
-> Importing data to an organization will automatically re-create your [collections](https://bitwarden.com/help/about-shared-folders/) and add the relevant vault items to them.
+> [!NOTE] Organization Shared folders
+> Importing data to an organization will automatically re-create your [Shared folders](https://bitwarden.com/help/about-shared-folders/) and add the relevant vault items to them.
 
 #### Organizations-only next steps
 
 If you are migrating an organization to a self-hosted server, continue with the following steps:
 
 1. (**Enterprise organizations only**) Re-implement your [enterprise policy](https://bitwarden.com/help/policies/) specifications and/or configure [login with SSO](https://bitwarden.com/help/about-sso/).
-2. Manually [re-create user groups](https://bitwarden.com/help/about-groups/#create-a-group/) in your self-hosted web vault and assign them to the proper collections.
+2. Manually [re-create user groups](https://bitwarden.com/help/about-groups/#create-a-group/) in your self-hosted web vault and assign them to the proper shared folders.
 3. Start [inviting users to your organization](https://bitwarden.com/help/managing-users/#invite/) manually or using [directory connector](https://bitwarden.com/help/directory-sync/).
 
 ### Self-hosted to cloud
@@ -53,10 +53,10 @@ To migrate from a self-hosted server to the cloud:
 
 > [!NOTE] migrating existing organization. 
 > If you are migrating an organization, you will already have a cloud organization established for billing and licensing purposes. For smoothest transition, we recommend using this already-established organization rather than [creating a new one](https://bitwarden.com/help/about-organizations/#create-an-organization/).
-4. Still in the cloud web vault, import data to your [individual vault](https://bitwarden.com/help/import-data/) or [organization vault](https://bitwarden.com/help/import-to-org/).
+4. Still in the cloud web vault, import data to your [individual vault](https://bitwarden.com/help/import-data/) or [organization vault](https://bitwarden.com/help/import-to-shared-vault/).
 
 > [!NOTE] Importing data collection functionality 
-> Importing data to an organization will automatically re-create your [collections](https://bitwarden.com/help/about-shared-folders/) and add the relevant vault items to them.
+> Importing data to an organization will automatically re-create your [shared folders](https://bitwarden.com/help/about-shared-folders/) and add the relevant vault items to them.
 5. Manually upload [file attachments](https://bitwarden.com/help/attachments/) to your individual or organization vault.
 
 #### Organizations-only next steps
@@ -64,7 +64,7 @@ To migrate from a self-hosted server to the cloud:
 If you are migrating an organization to the cloud, continue with the following steps:
 
 1. (**Enterprise organizations only**) Re-implement your [enterprise policy](https://bitwarden.com/help/policies/) specifications and/or configure [login with SSO](https://bitwarden.com/help/about-sso/).
-2. Manually [re-create user groups](https://bitwarden.com/help/about-groups/#create-a-group/) in the cloud and assign them to the proper collections.
+2. Manually [re-create user groups](https://bitwarden.com/help/about-groups/#create-a-group/) in the cloud and assign them to the proper shared folders.
 3. Start [inviting users to your organization](https://bitwarden.com/help/managing-users/#invite/) manually or using [directory connector](https://bitwarden.com/help/directory-sync/).
 
 ### Host to host
@@ -96,7 +96,7 @@ To migrate from one Bitwarden cloud server to another, for example, from a [US s
 > [!TIP] For C2C migration, download attachments
 > Individually download any file attachments for vault items and note which items they belong to.
 2. Create a new Bitwarden account in the desired region and start a trial organization. Bitwarden support will be able to migrate your subscription to the new region (see **Step 4**).
-3. Set up your new organization, configuring things like enterprise policies, login with SSO, constructing group-collection relationships, and inviting users with Directory Connector or SCIM. For help, refer to the [Proof-of-Concept Checklist](https://bitwarden.com/help/proof-of-concept/).
+3. Set up your new organization, configuring things like enterprise policies, login with SSO, constructing group-shared folder relationships, and inviting users with Directory Connector or SCIM. For help, refer to the [Proof-of-Concept Checklist](https://bitwarden.com/help/proof-of-concept/).
 4. [Contact Bitwarden support](https://bitwarden.com/contact/) to move your new organization off of trial and resume your subscription in your new region.
 5. Import your organization vault data obtained in **Step 1**, and instruct organization members to import their individual vaults as well.
 
@@ -115,7 +115,7 @@ To migrate from one Bitwarden cloud server to another, for example, from a [US s
 
 **Q: What does the migration script do?**
 
-**A:** The script works with the Bitwarden CLI to move data from one installation to another. Instructions are available in [this article](https://bitwarden.com/help/migration-script/). This script migrates all organization vault data, including attachments, as well as member roles (excluding the custom role), and collections permissions assigned both to members and groups. The script also automatically recreates your groups in the new organization if you’re not using directory integration for automatic provisioning. Note that this does not include the migration of individual user vaults.
+**A:** The script works with the Bitwarden CLI to move data from one installation to another. Instructions are available in [this article](https://bitwarden.com/help/migration-script/). This script migrates all organization vault data, including attachments, as well as member roles (excluding the custom role), and shared folder permissions assigned both to members and groups. The script also automatically recreates your groups in the new organization if you’re not using directory integration for automatic provisioning. Note that this does not include the migration of individual user vaults.
 
 **Q: What does a manual migration look like?**
 

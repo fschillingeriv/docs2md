@@ -121,7 +121,7 @@ Learn more: [Bitwarden sets foundation for secure AI authentication with MCP ser
 
 Additional event logging and clearer naming make it easier to understand how the settings affect the organization. In addition, a new option allowing for owners to choose whether members with the Manage collection permission may be allowed to fully delete items from the organization vault.
 
-Learn more: [Collection settings](https://bitwarden.com/help/collection-management/)
+Learn more: [Collection settings](https://bitwarden.com/help/shared-folder-settings/)
 
 ### New enterprise policies
 

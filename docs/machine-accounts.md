@@ -14,27 +14,24 @@ Machine accounts represent non-human machine users, like applications or deploym
 
 Machine accounts that your user account has access to can be viewed by selecting **Machine accounts** from the navigation:
 
-![Machine accounts](https://bitwarden.com/assets/3IQzFGc9f4OAoqvJSgrEBn/601542ce696652aac733e63b18cdffb0/2024-12-03_13-25-13.png)
+![Machine accounts view](https://bitwarden.com/assets/3IQzFGc9f4OAoqvJSgrEBn/dacafb1749d0213d1b7da4cc5c5f54da/2026-10-15_11-24-53.png)
+*Machine accounts view*
 
 Opening a machine account will list the **Secrets** and **People** the service account has access to, as well as any generated **Access tokens** and **Event logs**:
 
-![Inside a machine account](https://bitwarden.com/assets/3L9EGMDn7gGAMi3uwD1MIP/74dd29c2c80c1d67ee3b27bd5160e8b7/2024-12-03_13-26-04.png)
+![Inside a machine account](https://bitwarden.com/assets/3L9EGMDn7gGAMi3uwD1MIP/616b99d92d88d4de0898f664c8902e03/2026-10-15_11-27-51.png)
+*Inside a machine account*
 
 ## Create a machine account
 
-On the Admin Console **Billing** → **Subscription** page you are able to assign the number of machine accounts available for use in your organization. For additional information regarding your available machine accounts and machine account scaling, see [here](https://bitwarden.com/help/secrets-manager-quick-start/#user-seats-and-service-account-scaling/).
+On the Admin Console **Billing** → **Subscription** page you are able to assign the number of machine accounts available for use. For additional information regarding your available machine accounts and machine account scaling, see [here](https://bitwarden.com/help/secrets-manager-quick-start/#user-seats-and-service-account-scaling/).
 
 To create a new machine account:
 
-[![Vimeo Video](https://vumbnail.com/845933062.jpg)](https://vimeo.com/845933062)
-*[Watch on Vimeo](https://vimeo.com/845933062)*
-
-**Video Chapters:**
-Learn more about machine accounts [here](https://bitwarden.com/help/machine-accounts/).
-
 1. Use the **New**dropdown to select **Machine account**:
 
-![New machine account](https://bitwarden.com/assets/LaVwicbqhvbliXPm6loOU/5559a5caf8ad70a95be3ea89f1b760ad/2024-12-03_11-29-17.png)
+![Add a machine account](https://bitwarden.com/assets/LaVwicbqhvbliXPm6loOU/2cb5d6c88c34685de2e635b5034ce06c/2026-10-15_10-52-54.png)
+*Add a machine account*
 2. Enter a **Machine account name** and select **Save**.
 3. Open the machine account and, in the **Projects** tab, type or select the name of the project(s) that this machine account should be able to access. For each added project, select a level of **Permissions:**
 
@@ -46,21 +43,23 @@ Learn more about machine accounts [here](https://bitwarden.com/help/machine-acco
 
 ## Add people to a machine account
 
-Adding organization members to a machine account will allow those people to generate access tokens for the machine account and interact with all secrets the machine account has access to. To add people to your machine account:
+Adding members to a machine account will allow those people to generate access tokens for the machine account and interact with all secrets the machine account has access to. To add people to your machine account:
 
 1. In the machine account, select the **People**tab.
-2. From the people dropdown, type or select the members or groups to add to the machine account. Once you've selected the right people, select the **Add**button:
+2. From the **People** dropdown, type or select the members or groups to add to the machine account. Once you've selected the right people, select **Add**:
 
-![Add people to a machine account](https://bitwarden.com/assets/3TrklnCquoynDHFX6nJ8w/2482453bf759525ccb6d23f8e9731a7d/2024-12-03_13-27-11.png)
+![Add people to a machine account](https://bitwarden.com/assets/3TrklnCquoynDHFX6nJ8w/19939f054b35bbe1d3895526ddf9f1cb/2026-10-15_11-30-13.png)
+*Add people to a machine account*
 
 ## Add projects to a machine account
 
 Adding projects to a machine account will allow programmatic access to included secrets using access tokens. To add projects to a machine account:
 
 1. Open the machine account and select the **Projects**tab.
-2. From the Projects dropdown, type or select the project(s) to add to the machine account. Once you've chosen the right projects, select the **Add** button:
+2. From the **Projects** dropdown, type or select the project(s) to add to the machine account. Once you've chosen the right projects, select **Add**:
 
-![Add a project](https://bitwarden.com/assets/3XGkQt3MdNHmAoKLXXXMGh/2c68b9ea5a47885f35360a94d26f0442/2024-12-03_13-28-00.png)
+![Add projects to a machine account](https://bitwarden.com/assets/3XGkQt3MdNHmAoKLXXXMGh/4b9c7ed34364b76c69b7da5728136bf1/2026-10-15_11-32-34.png)
+*Add projects to a machine account*
 3. For each added project, select a level of **Permissions:**
 
  - **Can read**: Machine account can retrieve secrets from assigned projects.
@@ -91,6 +90,9 @@ Event logs are exportable and are retained indefinitely. Exporting events will c
 
 ## Configuration information
 
-The **Config**tab provides a quick view of information that might be required when configuring an application to use a machine account. **Identity server URL**, **API server URL**, **Organization ID**, and **Project IDs** are displayed and can be copied by selecting each field's respective [clone] icon. For more information on Secrets Manager environments, see the Secrets Manager [SDK documentation](https://bitwarden.com/help/secrets-manager-sdk/) and [CLI documentation](https://bitwarden.com/help/secrets-manager-cli/).
+The **Config**tab provides a quick view of information that might be required when configuring an application to use a machine account:
 
-![Machine account config view](https://bitwarden.com/assets/4XRItVAnKy1iVtOM2DbDLg/97e60d73e9bf18823c98fa46c588f99e/2024-12-03_13-38-10.png)
+![Machine account config view](https://bitwarden.com/assets/4XRItVAnKy1iVtOM2DbDLg/9011f6d12c87d0bd45ccdd7822162bd3/2026-10-15_11-37-58.png)
+*Machine account config view*
+
+ **Identity server URL**, **API server URL**, **Organization ID**, and **Project IDs** are displayed and can be copied by selecting each field's respective [clone] icon. For more information on Secrets Manager environments, see the Secrets Manager [SDK documentation](https://bitwarden.com/help/secrets-manager-sdk/) and [CLI documentation](https://bitwarden.com/help/secrets-manager-cli/).

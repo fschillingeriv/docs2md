@@ -16,7 +16,7 @@ To autofill custom fields:
 1. Open the browser extension to the **Vault** view. This view automatically detects the website (for example, `myverizon.com`) of the page displayed in the open tab and surfaces any logins with corresponding URIs.
 2. If an item appears in **Autofill suggestions**, click anywhere on the item that contains the custom field to autofill:
 
-![Click item to autofill](https://bitwarden.com/assets/3tnagVMjtTufvRCrih3ctQ/9277f05114868cf0c37c069c565f2f95/Click_item_to_autofill.png)
+![Click item to autofill](https://bitwarden.com/assets/3tnagVMjtTufvRCrih3ctQ/592b00429018924b9d4a336d19d181a4/2026-10-13_10-30-07.png)
 *Click item to autofill*
 
 The browser extension will find any fields that match the [custom field name](https://bitwarden.com/help/custom-fields/#custom-field-names/) and autofill that field's value.

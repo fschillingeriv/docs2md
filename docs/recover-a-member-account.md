@@ -20,7 +20,7 @@ To help your organization member regain access via account recovery:
 3. For the member whose account you want to recover, select the ⋮ **Menu icon**on the same line as their account.
 4. Select 🔑 **Recover account**:
 
-![Recover account](https://bitwarden.com/assets/26oD8iqDY15SNJXCJlQE71/22e66b7e11a56d99c13ac41a1236c4e7/2024-12-03_15-35-51.png)
+![Recover account](https://bitwarden.com/assets/26oD8iqDY15SNJXCJlQE71/58555a402c5a62a44fa3e3d136cb6c14/2026-10-30_08-40-11.png)
 *Recover account*
 5. In the **Recover account** window that appears, check which credential(s) you want to reset:
 

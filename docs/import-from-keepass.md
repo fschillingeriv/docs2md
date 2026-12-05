@@ -15,6 +15,7 @@ When migrating from KeePass, you can choose which file type to import in to Bitw
 > 
 > - Upload [file attachments](https://bitwarden.com/help/attachments/) to the new vault individually.
 > - Re-create [Sends](https://bitwarden.com/help/about-send/) in the new vault.
+> - Passkeys can be imported from [Bitwarden JSON export](https://bitwarden.com/help/export-your-data/#export-file-types/) or [Credential Exchange (CXP)](https://bitwarden.com/help/storing-passkeys/#export-and-import-passkeys/).
 
 ## Export from KeePass
 
@@ -38,19 +39,19 @@ To import a `.kdbx` file to your Bitwarden vault:
 
 1. In the Bitwarden web app, browser extension, or desktop app, open the **Import** page:
 
- - Web app: Go to **Tools** → **Import**.
+ - Web app: Select **Import**from the **All items** list.
  - Browser extensions: Go to **Settings** → **Vault options** → **Import**.
- - Desktop apps: Select **Import** from the navigation.
+ - Desktop apps: Select **Import**from the **All items** list.
 2. From the **Vault** dropdown menu, select where to save the data:
 
- - To save data in your personal vault, select **My vault**. (Optional) Choose an existing [**Folder**](https://bitwarden.com/help/folders/) to organize the imported items.
+ - To save data in your personal vault, select **My vault**. (*Optional*) Choose an existing [**folder**](https://bitwarden.com/help/folders/) to organize the imported items.
 
 > [!NOTE] KeePass groups become Bitwarden folders in My vault
 > When you import KeePass data to My vault, any KeePass groups you may have set up will be migrated as Bitwarden [folders](https://bitwarden.com/help/folders/). If you also choose a **Folder** when importing the file, the imported folders will be nested inside the folder you selected.
- - To save data in an organization's vault, select the organization's name. (Optional) Choose a [Collection](https://bitwarden.com/help/create-collections/) to organize the imported items and share with other members. (You can only choose a collection where you have [**can manage**](https://bitwarden.com/help/about-collections/#collections-permissions/) permission.)
+ - To save data in a shared vault, select the shared vault's name. (*Optional*) Choose a [shared folder](https://bitwarden.com/help/add-shared-folders/) to organize the imported items and share with other members. (You can only choose a shared folder for which you have [**Manage**](https://bitwarden.com/help/about-collections/#collections-permissions/) permission.)
 
-> [!NOTE] Import KeePass groups as collections, org-vault
-> When you import KeePass data to an organization vault, any KeePass groups you may have set up will be migrated as Bitwarden [collections](https://bitwarden.com/help/about-shared-folders/), nested within the collection you chose as a destination for the import.
+> [!NOTE] KeePass groups become shared folders in a shared vault
+> When you import KeePass data to a shared vault, any KeePass groups you may have set up will be migrated as Bitwarden [shared folders](https://bitwarden.com/help/about-shared-folders/), nested within the shared folder you chose as a destination for the import.
 3. From the **File format** dropdown menu, select **KeePass (kdbx)**.
 4. Enter your **KeePass master password**.
 5. If you added a key file within your KeePass database security settings:
@@ -72,19 +73,19 @@ To import your KeePass data:
 
 1. In the Bitwarden web app, browser extension, or desktop app, open the **Import** page:
 
- - Web app: Go to **Tools** → **Import**.
+ - Web app: Select **Import**from the **All items** list.
  - Browser extensions: Go to **Settings** → **Vault options** → **Import**.
- - Desktop apps: Select **Import** from the navigation.
+ - Desktop apps: Select **Import**from the **All items** list.
 2. From the **Vault** dropdown menu, select where to save the data:
 
- - To save data in your personal vault, select **My vault**. (Optional) Choose an existing [**Folder**](https://bitwarden.com/help/folders/) to organize the imported items.
+ - To save data in your personal vault, select **My vault**. (*Optional*) Choose an existing [**folder**](https://bitwarden.com/help/folders/) to organize the imported items.
 
 > [!NOTE] KeePass groups become Bitwarden folders in My vault
 > When you import KeePass data to My vault, any KeePass groups you may have set up will be migrated as Bitwarden [folders](https://bitwarden.com/help/folders/). If you also choose a **Folder** when importing the file, the imported folders will be nested inside the folder you selected.
- - To save data in an organization's vault, select the organization's name. (Optional) Choose a [Collection](https://bitwarden.com/help/create-collections/) to organize the imported items and share with other members. (You can only choose a collection where you have [**can manage**](https://bitwarden.com/help/about-collections/#collections-permissions/) permission.)
+ - To save data in a shared vault, select the shared vault's name. (*Optional*) Choose a [shared folder](https://bitwarden.com/help/add-shared-folders/) to organize the imported items and share with other members. (You can only choose a shared folder for which you have [**Manage**](https://bitwarden.com/help/about-collections/#collections-permissions/) permission.)
 
-> [!NOTE] Import KeePass groups as collections, org-vault
-> When you import KeePass data to an organization vault, any KeePass groups you may have set up will be migrated as Bitwarden [collections](https://bitwarden.com/help/about-shared-folders/), nested within the collection you chose as a destination for the import.
+> [!NOTE] KeePass groups become shared folders in a shared vault
+> When you import KeePass data to a shared vault, any KeePass groups you may have set up will be migrated as Bitwarden [shared folders](https://bitwarden.com/help/about-shared-folders/), nested within the shared folder you chose as a destination for the import.
 3. From the **File format** dropdown menu, select **KeePass (csv)** or **KeePass (xml)**.
 4. Select **Choose File** and pick the exported file from your computer.
 5. Select **Import**.

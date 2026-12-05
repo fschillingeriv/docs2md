@@ -23,28 +23,30 @@ You can add vault items from any Bitwarden app:
 
 ### Web app
 
-Select the + **New** button and choose the item type to create:
+Select the + **Add** button and choose the item type to create:
 
-![Add an item](https://bitwarden.com/assets/5kGYpHHu4197INxX5kOetu/c1aa36b3847c9824b81466837229ec7d/webappnewtest.png)
+![Add an item](https://bitwarden.com/assets/5kGYpHHu4197INxX5kOetu/9e3d87a81e955f96a1a7a1f74f946b39/2026-11-09_14-36-21.png)
 *Add an item*
 
 ### Browser extension
 
-Select the + **New** button and choose the item type to create:
+Select the + button and choose the item type to create:
 
-![Add an item](https://bitwarden.com/assets/3CGG1jYRfgQqi5UlWuwliO/c95b2da5c9e64564c1aa7842207a3a6f/extnew1.png)
+![Add an item](https://bitwarden.com/assets/3CGG1jYRfgQqi5UlWuwliO/935a59d4e9d8d2deebaeeed8ce51f6f6/2026-11-09_14-15-11.png)
 *Add an item*
 
 ### Mobile
 
-Select the + **New** button and choose the item type to create:
+Select the + **Add** button and choose the item type to create:
 
 ![Add an item](https://bitwarden.com/assets/cMVnILAl9uoih1iTqIHx9/19168711ae327ea490fa51c8d9c27ff3/mobilenew1.png)
 *Add an item*
 
 ### Desktop
 
-![Add an item](https://bitwarden.com/assets/7xia34eJyx1K8Gy8IXajQ7/af2b2ef342350a68b000c405ee698ab4/2026-04-23_09-58-10.png)
+Select the + **Add** button and choose the item type to create:
+
+![Add an item](https://bitwarden.com/assets/7xia34eJyx1K8Gy8IXajQ7/696c0bdb8aef93adb1a3b6fa2aa9fda5/2026-11-09_14-17-32.png)
 *Add an item*
 
 ### CLI
@@ -59,25 +61,25 @@ To copy an item's details:
 
 Hover over an item and select the [clone] **Copy icon** that appears next to an item. A menu will then appear where you select **Copy username** or **Copy password**:
 
-![Copy in web app](https://bitwarden.com/assets/45nnuRuxCcsbYiqG0q1kJM/f32c573aaf9fca09f8929cb2f5973aad/2026-10-27_10-04-33.png)
+![Copy in web app](https://bitwarden.com/assets/45nnuRuxCcsbYiqG0q1kJM/f32bf86fde349b3f1d97f5702341489a/2026-11-09_14-25-29.png)
 *Copy in web app*
 
 You can also go to **Settings** → **Appearance** and check **Show quick copy actions in vault**. When you then hover over an item, icons will appear to specifically copy your username, password, or verification code to the clipboard:
 
-![Quick copy in web app](https://bitwarden.com/assets/71DuuvJA5TlEBrS28GwaR3/281c3dda6be8e65c9c09ad9cc8d0fee3/2026-10-27_10-05-07.png)
+![Quick copy in web app](https://bitwarden.com/assets/71DuuvJA5TlEBrS28GwaR3/63bc5db8509d8c2e4afdf5b78104a597/2026-11-09_14-25-49.png)
 *Quick copy in web app*
 
 ### Browser extension
 
 Several [autofill methods](https://bitwarden.com/help/auto-fill-browser/) are available in the Bitwarden browser extension, including a [copy button](https://bitwarden.com/help/auto-fill-browser/#copy-credentials/).
 
-![Copy button browser](https://bitwarden.com/assets/3W5ZfYspgV90rAm6KxRyzU/d6e1eeccf249cbdcf86b53cc0840b454/copy_button_browser.png)
-*Copy button browser*
+![Copy a password](https://bitwarden.com/assets/7y8WE9sWACC2KLASo9yASw/ec527c6f34836768e99d363e818a6911/2026-10-13_10-33-52.png)
+*Copy a password*
 
 You can also go to ⚙️ **Settings**→ **Appearance** and check **Show quick copy actions in vault**. When you then hover over an item, icons will appear to specifically copy your username, password, or verification code to the clipboard:
 
-![Quick copy browser](https://bitwarden.com/assets/RsUJT6m2wr6tToeb2CF7n/58c8b42b7248d209371dab1891a68b8a/browser_quick_copy.png)
-*Quick copy browser*
+![Quick copy actions](https://bitwarden.com/assets/5w7lobEk81aOGfLKFjRp2e/060b6f3a74577cb602f868c6df173aca/2026-10-19_10-24-14.png)
+*Quick copy actions*
 
 ### Mobile
 
@@ -85,14 +87,14 @@ You can autofill your items using the [iOS app](https://bitwarden.com/help/auto-
 
 ### Desktop
 
-Open an item and select the [clone] **Copy icon** next to a field:
+Select the [clone] **Copy icon** next to a field:
 
-![Copy credential on desktop](https://bitwarden.com/assets/7KlGYgWWe0BdkY5UQFerwN/91cca24b2fc1c6bb6a0ea138bad05f0d/Copy_credential_on_desktop.png)
+![Copy credential on desktop](https://bitwarden.com/assets/7KlGYgWWe0BdkY5UQFerwN/8298b586a96559c8f6c7bc581bcc9653/2026-11-09_14-29-17.png)
 *Copy credential on desktop*
 
 You can also go to **Settings** → **App** **settings** and check **Show quick copy actions in vault**. When you then hover over an item, icons will appear to specifically copy your username, password, or verification code to the clipboard:
 
-![Quick copy desktop app](https://bitwarden.com/assets/RburuyxTBjseLlCQSU5PE/e6986412a1cf87828a82993f88ffcc1e/2026-09-11_10-33-06.png)
+![Quick copy desktop app](https://bitwarden.com/assets/RburuyxTBjseLlCQSU5PE/68ac04e972aedef0395077620a62bfa3/2026-11-09_14-30-15.png)
 *Quick copy desktop app*
 
 <u></u>
@@ -111,19 +113,16 @@ To edit an item:
 
 ### Web app
 
-Select the ⋮ options menu for the item you want to edit:
+Select item name of the iem you want to edit:
 
-> [!TIP] You can right-click on the web app.
-> You can also right-click the item to call up the same menu.
-
-![Edit or delete an item](https://bitwarden.com/assets/5FmC9ha8GQ4IKU8UM1ra4x/d470974c62468ba565e58ca1917db0b1/webnew1.png)
+![Edit or delete an item](https://bitwarden.com/assets/5FmC9ha8GQ4IKU8UM1ra4x/dde106bb065397421e681c3389460d40/2026-09-02_15-31-31.png)
 *Edit or delete an item*
 
 ### Browser extension
 
-Select an item to open it and select **Edit**:
+Select the ⋮ **icon** and then choose **edit**:
 
-![Edit or delete an item](https://bitwarden.com/assets/2q1EZnISzEG3i8iU4vTKj6/b13c46c27a7fb896f31f81485859459f/extnew4.png)
+![Edit or delete an item](https://bitwarden.com/assets/2q1EZnISzEG3i8iU4vTKj6/27e654763ee9d87a53a97bc756a64e24/2026-11-09_14-34-07.png)
 *Edit or delete an item*
 
 ### Mobile
@@ -135,9 +134,9 @@ Select the ⋮ options menu for the item you want to edit and select **Edit**:
 
 ### Desktop
 
-Select an item to open it and select the [pencil] **Edit icon**:
+Select the ⋮ **icon** and then choose **edit**:
 
-![Edit an item](https://bitwarden.com/assets/6Y4kK7J9aLmo9SDY7Ne8VE/63bbce3c7f3e0f99d6c0783c0b367a16/2026-04-23_10-02-08.png)
+![Edit an item](https://bitwarden.com/assets/6Y4kK7J9aLmo9SDY7Ne8VE/78a8f83f6fd94ee4d82b4b3efd8400f9/2026-11-02_12-46-23.png)
 *Edit an item*
 
 ### CLI
@@ -148,30 +147,34 @@ Use the `edit` command to add a new item. Refer to the [CLI documentation](https
 
 Archiving is a useful tool for decluttering your vault. Archived items are excluded from search results and autofill suggestions, but included in exports. Archiving:
 
-- Is available for all paid plans, including premium users and members of paid organizations. If that subscription ever lapses, users **will not** lose access to archived items.
-- Is available for organization items and individually-owned items. Like [favorites](https://bitwarden.com/help/favorites/), one user's choice to archive an item will not archive that item for any other users who have access to it.
+- Is available for all paid plans, including premium users and members of paid shared vaults. If that subscription ever lapses, users **will not** lose access to archived items.
+- Is available for shared folder items and personal items. Like [favorites](https://bitwarden.com/help/favorites/), one user's choice to archive an item will not archive that item for any other users who have access to it.
 - **Does not** remove items from reporting or exports.
 
 To archive an item:
 
 ### Web app
 
-1. Select the item(s) you want to archive and use the action bar to choose **Archive**:
+To archive an item:
 
-![Archive with the web app](https://bitwarden.com/assets/1aRyGxLdpcvGF3fM2Bbd17/d67d2ef7eb7904d6fe02d062d736d980/Archive_with_the_web_app.png)
-*Archive with the web app*
+1. Select the options menu for the item you want to archive and use the action bar to choose **Archive**:
+
+![Delete an item](https://bitwarden.com/assets/3OYHvfRCDy3OphkbEHIJEA/5827606863ebff70733f35eed041a0d2/2026-11-09_14-39-17.png)
+*Delete an item*
 2. Confirm your choice by selecting **Archive** in the dialogue.
 
 ##### Unarchive
 
-On the web app, select **Archive** from your vault filters, select the item(s) to restore, and choose **Unarchive** from the action bar.
+On the web app, select **Archive** from the **Manage** menu to see your archived items. Select the item(s) you want to restore and choose **Unarchive** for each from the options menu.
 
 ### Browser extension
 
+To archive an item:
+
 1. Use the ⋮ options menu for the item you want to archive and choose **Archive**.
 
-![Archive with the browser extension](https://bitwarden.com/assets/40gA9zgbeBjx2gw77H61kM/08e93903af859aa75bbdd277b4098a90/2026-01-27_10-40-25.png)
-*Archive with the browser extension*
+![Edit or delete an item](https://bitwarden.com/assets/2q1EZnISzEG3i8iU4vTKj6/27e654763ee9d87a53a97bc756a64e24/2026-11-09_14-34-07.png)
+*Edit or delete an item*
 2. Confirm your choice by selecting **Archive** in the dialogue.
 
 ##### Unarchive
@@ -180,7 +183,7 @@ On browser extensions, navigate to **Settings** → **Vault options** → **Arch
 
 ### Mobile
 
-Use the ⋯ options menu for the item you want to archive and choose **Archive**:
+To archive an item, use the ⋯ options menu for the item you want to archive and choose **Archive**:
 
 ![Archive with the mobile app](https://bitwarden.com/assets/rrxmgUU3pLqQrYa5wDDb9/fd90c478bacd1c366e59b4be3d07b185/2026-02-23_11-48-54.png)
 *Archive with the mobile app*
@@ -191,15 +194,17 @@ On mobile apps, select **Archive** from your vault filters in order to view your
 
 ### Desktop
 
-1. Select the items you wish to archive, then slect **Archive** on the action bar:
+To archive an item:
 
-![Archive with the desktop app](https://bitwarden.com/assets/kOYhUPQwYRL9Rm0SKwxsf/137b96d3023a21f04356a3fd8beb7f8b/desktop_archive.png)
-*Archive with the desktop app*
+1. To archive an item, use the ⋯ options menu for the item you want to archive and choose **Archive**:
+
+![Item options](https://bitwarden.com/assets/2CsQz1pb2n2HQ46J70UcEr/92990720145ac9b0b07e2fc0a8b91e41/2026-11-09_14-41-10.png)
+*Item options*
 2. Confirm your choice by selecting **Archive** in the dialogue.
 
 ##### Unarchive
 
-On the desktop app, select **Archive** from your vault filters, select the item(s) to restore, and choose **Unarchive** from the action bar.
+On the desktop app, select **Archive** from the **Manage** menu, select the item(s) to restore, and choose **Unarchive** from the action bar.
 
 ### CLI
 
@@ -215,19 +220,19 @@ To delete an item:
 
 Select the ⋮ options menu for the item and select 🗑️ **Delete**:
 
-![Item options](https://bitwarden.com/assets/3OYHvfRCDy3OphkbEHIJEA/fa47beb671d6efc34a18d05daf630aff/webappnewtest3.png)
-*Item options*
+![Delete an item](https://bitwarden.com/assets/3OYHvfRCDy3OphkbEHIJEA/5827606863ebff70733f35eed041a0d2/2026-11-09_14-39-17.png)
+*Delete an item*
 
 Delete multiple items using the action bar:
 
-![Delete multiple items](https://bitwarden.com/assets/7zvvNDdxoagjN3OIfutrxo/26c74435273fdcb156ec617830128c04/delete_bulk.png)
+![Delete multiple items](https://bitwarden.com/assets/7zvvNDdxoagjN3OIfutrxo/a5419f72d79912226b16290f11a142bf/Delete_multiple_items_web.png)
 *Delete multiple items*
 
 ### Browser extension
 
-Select an item to open it and select the 🗑️ Delete icon:
+Select the ⋮ options menu for the item and select 🗑️ **Delete**:
 
-![Edit or delete an item](https://bitwarden.com/assets/2q1EZnISzEG3i8iU4vTKj6/b13c46c27a7fb896f31f81485859459f/extnew4.png)
+![Edit or delete an item](https://bitwarden.com/assets/2q1EZnISzEG3i8iU4vTKj6/27e654763ee9d87a53a97bc756a64e24/2026-11-09_14-34-07.png)
 *Edit or delete an item*
 
 ### Mobile
@@ -239,14 +244,14 @@ Tap an item to open it and select the ⋮ options menu for the item:
 
 ### Desktop
 
-Select an item to open it and select the 🗑️ Delete icon:
+Select the ⋮ options menu for the item and select 🗑️ **Delete**:
 
-![Delete an item](https://bitwarden.com/assets/1E8ieEw6639tLYAxe2HYir/2ec594025ea37103c9cf0de93c41e9aa/2026-04-23_10-02-08-2.png)
-*Delete an item*
+![Item options](https://bitwarden.com/assets/2CsQz1pb2n2HQ46J70UcEr/92990720145ac9b0b07e2fc0a8b91e41/2026-11-09_14-41-10.png)
+*Item options*
 
 Delete multiple items using the action bar:
 
-![Delete multiple items on desktop](https://bitwarden.com/assets/5OBKzVV9IS7fuym9g5gchb/cdc55f2efe045a9ab6f7fac939f813a6/bulk_delete_desktop.png)
+![Delete multiple items on desktop](https://bitwarden.com/assets/5OBKzVV9IS7fuym9g5gchb/666c837c2ab8360fc7eb54ec9e1abeba/Delete_multiple_items_on_desktop.png)
 *Delete multiple items on desktop*
 
 ### CLI
@@ -259,15 +264,17 @@ Deleted items are sent to the trash, where they remain for 30 days after deletio
 
 ### Web app
 
-Select **Trash**from the Filters menu:
+Select **Trash**from the Filters menu and use the options menu to restore or delete an item:
 
-![Trash in the web app](https://bitwarden.com/assets/36mo5LyroRq1BhOcjSsBb7/a05100ab172376caf15b4c454beee321/2024-12-02_14-39-40.png)
+![Vault trash](https://bitwarden.com/assets/z7YjYY2P5gMAWldkZKnKm/2ebac3e29533614703b19f2ec78585eb/Trash_in_the_web_app.png)
+*Vault trash*
 
 ### Browser extension
 
 Navigate to **Settings** → **Vault** → **Trash**:
 
-![Trash in browser extensions](https://bitwarden.com/assets/5Q0mgKjaDiIKy5ymlVaUnS/fa72b454697bedd7319da17ba671a9e5/2025-04-15_09-33-59.png)
+![Vault trash](https://bitwarden.com/assets/Coa400zhIHPfczlnQSO17/3472f56eb8907e72e197376145cac1ef/Trash_in_browser_extension.png)
+*Vault trash*
 
 ### Mobile
 
@@ -279,26 +286,26 @@ On the **Vaults** tab, scroll down to **Trash** and select the item:
 
 Select **Trash**from the navigation:
 
-![Trash in the desktop app](https://bitwarden.com/assets/viaKopya1CJ9N6mWKyLV6/b6a8a6e6fc9449ac1630f89deee9da79/2026-04-23_10-08-16.png)
-*Trash in the desktop app*
+![Vault trash](https://bitwarden.com/assets/viaKopya1CJ9N6mWKyLV6/b2cf6704615d0b78156dc1d209393c90/Trash_in_the_desktop_app.png)
+*Vault trash*
 
 ### Clone
 
-You can clone any item that you have ownership of to create a duplicate item. If an item is owned by an organization, it can only be cloned by members with [**Can manage**](https://bitwarden.com/help/collection-management/#collection-management-settings/) access to the item's collection and can only be done from the web app:
+You can clone any item that you have ownership of to create a duplicate item. If an item is part of a shared vault, it can only be cloned by members with [**Can manage**](https://bitwarden.com/help/collection-management/#collection-management-settings/) access to the item's shared folder and can only be done from the web app:
 
 ### Web app
 
 Select the ⋮ options menu for the item you want to duplicate and select [clone] **Clone**:
 
-![Item options](https://bitwarden.com/assets/3OYHvfRCDy3OphkbEHIJEA/fa47beb671d6efc34a18d05daf630aff/webappnewtest3.png)
-*Item options*
+![Delete an item](https://bitwarden.com/assets/3OYHvfRCDy3OphkbEHIJEA/5827606863ebff70733f35eed041a0d2/2026-11-09_14-39-17.png)
+*Delete an item*
 
 ### Browser extension
 
 Select the ⋮ options menu for the item you want to duplicate and select [clone] **Clone**:
 
-![Item options](https://bitwarden.com/assets/10bowrbDmxxf8SxrMhplmJ/01597fd4926492def941caf556cd9d12/extnew5.png)
-*Item options*
+![Edit or delete an item](https://bitwarden.com/assets/2q1EZnISzEG3i8iU4vTKj6/27e654763ee9d87a53a97bc756a64e24/2026-11-09_14-34-07.png)
+*Edit or delete an item*
 
 ### Mobile
 
@@ -311,18 +318,18 @@ Tap an item to open it and select the ⋮ options menu for the item:
 
 Select the ⋮ options menu for the item you want to duplicate and select [clone] **Clone**:
 
-![Clone an item](https://bitwarden.com/assets/5KRdegIaIbOHxGkMj64Fs9/fce91fc0bc5cabfa299d1fd522c0da7d/2026-04-23_10-12-38.png)
-*Clone an item*
+![Item options](https://bitwarden.com/assets/2CsQz1pb2n2HQ46J70UcEr/92990720145ac9b0b07e2fc0a8b91e41/2026-11-09_14-41-10.png)
+*Item options*
 
 > [!NOTE] Passkeys not cloned
 > [Passkeys](https://bitwarden.com/help/storing-passkeys/) are not copied when an item is cloned. The new item will include the same details as the original one, except the passkey field will be empty.
 
 ## Share items
 
-If you're a member of an [organization](https://bitwarden.com/help/about-organizations/), you can [assign vault items to your organization's collections](https://bitwarden.com/help/sharing/), transferring ownership of the vault item to the organization. To share with other organization members, use the action bar:
+If you're a member of a [shared vault](https://bitwarden.com/help/about-organizations/), you can [assign vault items to your shared folder](https://bitwarden.com/help/sharing/), transferring ownership of the vault item to the organization. To share with other members, use the action bar:
 
-![Assign to collections](https://bitwarden.com/assets/stm9byteqzZn9dvqonHrc/000099fa7e49dffd712f1c94b966fa09/assign_to_collections.png)
-*Assign to collections*
+![Assign to Shared folder](https://bitwarden.com/assets/stm9byteqzZn9dvqonHrc/2aa5cdc81ce2dfd67601d7393ea2fca6/2026-09-02_15-35-134.png)
+*Assign to Shared folder*
 
 ## Next steps
 

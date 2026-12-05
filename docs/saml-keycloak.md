@@ -17,13 +17,13 @@ Configuration involves working simultaneously with the Bitwarden web app and the
 
 Log in to the Bitwarden web app and open the Admin Console using the product switcher:
 
-![Product switcher](https://bitwarden.com/assets/2uxBDdQa6lu0IgIEfcwMPP/e3de3361749b6496155e25edcfdcf08b/2024-12-02_11-19-56.png)
-*Product switcher*
+![Switch between products](https://bitwarden.com/assets/2uxBDdQa6lu0IgIEfcwMPP/44c91811c096d159ede1222f550f4076/2026-10-05_10-53-05.png)
+*Switch between products*
 
-Open your organization's **Settings** → **Single sign-on** screen:
+Open the Admin Console's **Settings** → **Single sign-on** screen:
 
-![SAML 2.0 configuration ](https://bitwarden.com/assets/20720mRAluo6crSdTiYJrn/1175889d7f6ab42fe7614f34cdd1dcdd/2024-12-04_09-41-15.png)
-*SAML 2.0 configuration *
+![Single sign-on setup](https://bitwarden.com/assets/20720mRAluo6crSdTiYJrn/bb401dd7f7f22823e78de95ef35169f1/2026-10-06_09-29-24.png)
+*Single sign-on setup*
 
 If you haven't already, create a unique **SSO identifier**for your organization and select **SAML**from the the **Type**dropdown. Keep this screen open for easy reference.
 
@@ -44,7 +44,7 @@ On the Create client screen fill in the following fields:
 | **Field** | **Description** |
 |------|------|
 | Client type | Select SAML. |
-| Client ID | Set this field to the pre-generated **SP Entity ID**. This automatically-generated value can be copied from the organization's **Settings** → **Single sign-on** screen and will vary based on your setup. |
+| Client ID | Set this field to the pre-generated **SP Entity ID**. This automatically-generated value can be copied from the Admin Console's **Settings** → **Single sign-on** screen and will vary based on your setup. |
 | Name | Enter a name of your choice for the Keycloak client. |
 
 Once you have filled in the required fields on the **General Settings** page, click **Next**.
@@ -53,14 +53,14 @@ On the **Login settings** screen, fill in the following field:
 
 | **Field** | **Description** |
 |------|------|
-| Valid redirect URIs | Set this field to the pre-generated **Assertion Consumer Service (ACS) URL**. This automatically-generated value can be copied from the organization's **Settings** → **Single sign-on** screen and will vary based on your setup. |
+| Valid redirect URIs | Set this field to the pre-generated **Assertion Consumer Service (ACS) URL**. This automatically-generated value can be copied from the Admin Console's **Settings** → **Single sign-on** screen and will vary based on your setup. |
 
 Select **Save**. 
 
 Select the Keys tab and toggle the **Client signature required** option to **Off**.
 
-![Keycloak Keys Config](https://bitwarden.com/assets/RZd8WRbn45BIbiyqN7UzR/1337005dbd6c68e1d8b68ee99b1dcdc9/keys_confifg.png)
-*Keycloak Keys Config*
+![Keycloak key config](https://bitwarden.com/assets/RZd8WRbn45BIbiyqN7UzR/7ade3c3346f4804678eadaf263b669be/Keycloak_key_config.png)
+*Keycloak key config*
 
 Return to the settings tab and scroll down to **SAML capabilities**, and then turn off **Force POST binding**.
 
@@ -70,7 +70,7 @@ Return to the settings tab and scroll down to **SAML capabilities**, and then tu
 Lastly, on the Keycloak main navigation, select **Realm settings** and then the **Keys** tab. Locate the **RS256** 
 Certificate and select **Certificate**. 
 
-![Keycloak RS256 Certificate](https://bitwarden.com/assets/2Codsw3P2MWiMHRctDckTF/fc55404f24ceade2663cdef01caa7528/2023-09-25_16-33-13.png)
+![Keycloak RS256 Certificate](https://bitwarden.com/assets/2Codsw3P2MWiMHRctDckTF/46daa12feda2a29d18f5f0169ac1f1f1/keycloak_cert.png)
 *Keycloak RS256 Certificate*
 
 The value for the certificate will be required for the following [section](https://bitwarden.com/help/saml-keycloak/#back-to-the-web-vault/). 
@@ -131,15 +131,15 @@ Once you have completed the forum, select **Save**.
 
 ## Test the configuration
 
-Once your configuration is complete, test it by navigating to [https://vault.bitwarden.com](https://vault.bitwarden.com), entering your email address and selecting the **Use single sign-on** button:
+Once your configuration is complete, test it by navigating to the Bitwarden login screen, entering your email address and selecting the **Use single sign-on** button:
 
-![Log in options screen](https://bitwarden.com/assets/3BdlHeogd42LEoG06qROyQ/c68021df4bf45d72e9d37b1fbf5a6040/login.png)
-*Log in options screen*
+![Log in to Bitwarden](https://bitwarden.com/assets/3BdlHeogd42LEoG06qROyQ/a9f5c45f187d73e9977289b848882ea3/2026-10-06_09-48-07.png)
+*Log in to Bitwarden*
 
-Enter the [configured organization identifier](https://bitwarden.com/help/configure-sso-saml/#step-1-enabling-login-with-sso/) and select **Log In**. If your implementation is successfully configured, you will be redirected to the Keycloak login screen:
+Enter the [configured SSO identifier](https://bitwarden.com/help/configure-sso-saml/#step-1-set-an-organization-identifier/) and select **Log In**. If your implementation is successfully configured, you will be redirected to the Keycloak login screen:
 
-![Keycloak Login Screen ](https://bitwarden.com/assets/1FOJPAvRf0NCpJleOtMA8e/cc981e5933250dcab63a3f518370a24f/keycloak-login.png)
-*Keycloak Login Screen *
+![Keycloak log in screen ](https://bitwarden.com/assets/1FOJPAvRf0NCpJleOtMA8e/cc981e5933250dcab63a3f518370a24f/keycloak-login.png)
+*Keycloak log in screen *
 
 After you authenticate with your Keycloak credentials, enter your Bitwarden master password to decrypt your vault!
 

@@ -19,9 +19,6 @@ To get started, create a token that will be used to authenticate with the Bitwar
 4. Click the **Kind** drop down menu and select **Secret text**.
 5. Give the credential an appropriate name. Next, we will prepare the `bitwarden-access-token`.
 6. In a new tab, open the Secrets Manager web app and [create an access token](https://bitwarden.com/help/access-tokens/).
-
-![Create access token](https://bitwarden.com/assets/0X3dgYBEQpW9EOGWIHiUV/22aef7ea682198c0f42630cf7637bf63/new_access_token.png)
-*Create access token*
 7. Return to Jenkins and paste the newly-created access token into the **Secret** field.
 8. Once complete, select **Create**.
 

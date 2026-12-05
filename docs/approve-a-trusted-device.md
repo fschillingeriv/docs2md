@@ -12,7 +12,7 @@ As an admin, you'll receive an email any time an organization member submits a d
 
 1. Log in to the Bitwarden web app and open the Admin Console using the product switcher:
 
-![Product switcher](https://bitwarden.com/assets/2uxBDdQa6lu0IgIEfcwMPP/e3de3361749b6496155e25edcfdcf08b/2024-12-02_11-19-56.png)
+![Switch between products](https://bitwarden.com/assets/2uxBDdQa6lu0IgIEfcwMPP/44c91811c096d159ede1222f550f4076/2026-10-05_10-53-05.png)
 2. Select **Settings**→ **Device approvals** from the navigation.
 3. Using the options ⋮ menu, select ✓ **Approve request**.
 

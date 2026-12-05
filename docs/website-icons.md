@@ -33,6 +33,6 @@ We understand that certain privacy-minded users may not want to use website icon
 - **Web app:** Settings → Appearance → Show website icons
 - **Browser extension:** Settings → Appearance → Show website icons
 - **Mobile app:** Settings → Appearance → Show website icons
-- **Desktop app:** Settings → Options → Show website icons
+- **Desktop app:** Settings → Preferences → Show website icons
 
 When website icons are disabled, Bitwarden will opt to display a generic, locally accessed icon instead ([globe]) for all login items stored in your vault.

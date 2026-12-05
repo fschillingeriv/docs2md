@@ -12,11 +12,13 @@ To choose which Bitwarden server region to create your account or organization o
 
 ### Web app
 
-![Region selector on web app](https://bitwarden.com/assets/30W3B0aJy0dzO0pKTaBr7h/ed4fa669856dc3b13dbd80a1e0b237b5/2024-12-04_10-09-00.png)
+![Region selector on web app](https://bitwarden.com/assets/30W3B0aJy0dzO0pKTaBr7h/c69941715cb8b65d9d63b055e4e158fb/Region_selector_on_web.png)
+*Region selector on web app*
 
 ### Browser extension
 
-![Region selector on browser extensions](https://bitwarden.com/assets/4Kas8J6TjKZWMdaTo7pZMX/7d33be1c411bcf7eaf0816842beb824b/2025-02-18_14-09-00.png)
+![Region selector on browser extensions](https://bitwarden.com/assets/4Kas8J6TjKZWMdaTo7pZMX/a1facc917b55255fdb2720199a4a3f3e/Region_selector_on_browser_extensions.png)
+*Region selector on browser extensions*
 
 ### Mobile app
 
@@ -24,7 +26,7 @@ To choose which Bitwarden server region to create your account or organization o
 
 ### Desktop app
 
-![Region selector on desktop](https://bitwarden.com/assets/3FlU02971dqGGkp86WJJc5/e5c40a136a11ee48c5e74a068bda2405/2026-04-23_09-17-05.png)
+![Region selector on desktop](https://bitwarden.com/assets/3FlU02971dqGGkp86WJJc5/ebb0f04d87ae562aacbbac32e8652288/Region_selector_desktop.png)
 *Region selector on desktop*
 
 Bitwarden server regions are separate, and your account or organization only exists in the region where it was first created.
@@ -46,14 +48,14 @@ globalSettings__pushRelayBaseUri=https://push.bitwarden.eu
 
 To migrate from one Bitwarden cloud server to another, for example, from a US server to an EU server:
 
-1. [Export your organization vault](https://bitwarden.com/help/export-your-data/#export-an-organization-vault/) and instruct all organization members to [export their individual vaults](https://bitwarden.com/help/export-your-data/#export-an-individual-vault/).
+1. [Export your organization vault](https://bitwarden.com/help/export-your-data/#export-an-organization-vault/) and instruct all organization members to [export their personal vaults](https://bitwarden.com/help/export-your-data/#export-an-individual-vault/).
 
 > [!TIP] For C2C migration, download attachments
 > Individually download any file attachments for vault items and note which items they belong to.
 2. Create a new Bitwarden account in the desired region and start a trial organization. Bitwarden support will be able to migrate your subscription to the new region (see **Step 4**).
-3. Set up your new organization, configuring things like enterprise policies, login with SSO, constructing group-collection relationships, and inviting users with Directory Connector or SCIM. For help, refer to the [Proof-of-Concept Checklist](https://bitwarden.com/help/proof-of-concept/).
+3. Set up your new organization, configuring things like enterprise policies, login with SSO, constructing group-shared folder relationships, and inviting users with Directory Connector or SCIM. For help, refer to the [Proof-of-Concept Checklist](https://bitwarden.com/help/proof-of-concept/).
 4. [Contact Bitwarden support](https://bitwarden.com/contact/) to move your new organization off of trial and resume your subscription in your new region.
-5. Import your organization vault data obtained in **Step 1**, and instruct organization members to import their individual vaults as well.
+5. Import your organization vault data obtained in **Step 1**, and instruct organization members to import their personal vaults as well.
 
 ### Migration FAQs
 
@@ -71,11 +73,11 @@ To migrate from one Bitwarden cloud server to another, for example, from a US se
 
 **Q: What does the migration script do?**
 
-**A:** The script works with the Bitwarden CLI to move data from one installation to another. Instructions are available in [this article](https://bitwarden.com/help/migration-script/). This script migrates all organization vault data, including attachments, as well as member roles (excluding the custom role), and collections permissions assigned both to members and groups. The script also automatically recreates your groups in the new organization if you’re not using directory integration for automatic provisioning. Note that this does not include the migration of individual user vaults.
+**A:** The script works with the Bitwarden CLI to move data from one installation to another. Instructions are available in [this article](https://bitwarden.com/help/migration-script/). This script migrates all organization vault data, including attachments, as well as member roles (excluding the custom role), and shared folder permissions assigned both to members and groups. The script also automatically recreates your groups in the new organization if you’re not using directory integration for automatic provisioning. Note that this does not include the migration of individual user vaults.
 
 **Q: What does a manual migration look like?**
 
-A: A complete manual migration involves creating a new account in the preferred region and beginning the new organization creation process. Once the new organization is configured, re-invite users, and then export vault data from your old organization and import into the new one. Users will need to manually export/import their individual vaults.
+A: A complete manual migration involves creating a new account in the preferred region and beginning the new organization creation process. Once the new organization is configured, re-invite users, and then export vault data from your old organization and import into the new one. Users will need to manually export/import their personal vaults.
 
 **Q: What happens to my sponsored families plan if we migrate our enterprise plan?**
 

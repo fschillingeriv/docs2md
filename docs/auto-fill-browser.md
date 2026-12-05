@@ -34,7 +34,7 @@ Select the [shield] **Bitwarden extension badge** to open your vault, and the ma
 
 To find an item, select the 🎚️ **Filters icon** to open and apply filters to the **Autofill suggestions** and **All items** results:
 
-![Browser extension filters](https://bitwarden.com/assets/12UsFuA2sxbUCBMIczJsxv/6376ae661b966e4698375c2af2c27c0d/Browser_extension_filters.png)
+![Browser extension filters](https://bitwarden.com/assets/12UsFuA2sxbUCBMIczJsxv/ee92113837602e74df323bdeb937c0cf/2026-11-09_13-19-14.png)
 *Browser extension filters*
 
 ### Click item from Autofill suggestions
@@ -45,7 +45,7 @@ To autofill an item that appears within the top **Autofill suggestions** section
 2. Go to the **Vault** tab.
 3. If the item is listed in the **Autofill suggestions** section, click anywhere on the item to autofill your credentials:
 
-![Click item to autofill](https://bitwarden.com/assets/3tnagVMjtTufvRCrih3ctQ/9277f05114868cf0c37c069c565f2f95/Click_item_to_autofill.png)
+![Click item to autofill](https://bitwarden.com/assets/3tnagVMjtTufvRCrih3ctQ/592b00429018924b9d4a336d19d181a4/2026-10-13_10-30-07.png)
 *Click item to autofill*
 
 This will enter your saved details into the detected input fields. In cases where a web page or service has multiple items with relevant URIs, Bitwarden will always autofill the last-used login.
@@ -59,12 +59,12 @@ If you want to open an item when it's located within **Autofill suggestions**, s
 
 You can also select the [clone] **Copy icon** next to an item. A menu will appear where you select **Copy username** or **Copy password**:
 
-![Standard copy icon](https://bitwarden.com/assets/7y8WE9sWACC2KLASo9yASw/d1b1f78084ed20940ec76fc397b25ae8/Standard_copy_icon.png)
-*Standard copy icon*
+![Copy a password](https://bitwarden.com/assets/7y8WE9sWACC2KLASo9yASw/ec527c6f34836768e99d363e818a6911/2026-10-13_10-33-52.png)
+*Copy a password*
 
 Alternatively, you can add three quick-copy action buttons next to items to specifically copy your username, password, or verification code to the clipboard:
 
-![Quick copy actions](https://bitwarden.com/assets/5w7lobEk81aOGfLKFjRp2e/301afdc4fffc7878b1b0baacc58e788b/Quick_copy_icons.png)
+![Quick copy actions](https://bitwarden.com/assets/5w7lobEk81aOGfLKFjRp2e/060b6f3a74577cb602f868c6df173aca/2026-10-19_10-24-14.png)
 *Quick copy actions*
 
 This option is off by default. To turn it on, go to **Settings** → **Appearance** and toggle on **Show quick copy actions on Vault**.
@@ -73,18 +73,14 @@ This option is off by default. To turn it on, go to **Settings** → **Appearanc
 
 When the browser is open to a saved URI, click on its corresponding login item in the extension to open the **View Login** page. Then select **Autofill** to enter your information on that page:
 
-![Autofill on View Login](https://bitwarden.com/assets/Y4VkZTrM140OgvjZe5lhc/a2f9c0003aec18d74b26581c57768e96/Autofill_on_View_Login.png)
-*Autofill on View Login*
+![Autofill on View login](https://bitwarden.com/assets/Y4VkZTrM140OgvjZe5lhc/c310185e7eb2e85e6883c2e1a2414afb/2026-10-19_10-37-43.png)
+*Autofill on View login*
 
 If you select **Autofill** and the website you're on does not match the login item's saved URI, you have the choice to **Autofill and add this website** to the login item or use **Autofill without adding the website** to your vault. 
 
 ### Drag-and-drop logins
 
-The browser extension and desktop apps include a feature to drag the username and password fields into a login form to fill credentials:
-
-![Browser extension drag and drop](https://bitwarden.com/assets/7m5Ghz2w281MDQXtvWVdAZ/ded43247a3295552fed4690a3431b095/browser_gif.gif)
-
-To drag-and-drop credentials:
+The browser extension and desktop apps include a feature to drag the username and password fields into a login form to fill credentials. To drag-and-drop credentials:
 
 1. Hover your cursor over the **Username** or **Password** field on the Bitwarden browser extension or desktop app.
 
@@ -105,7 +101,7 @@ For all of the autofill options described below, there are two instances where y
 
 Use the inline autofill menu to quickly input login credentials, [passkeys](https://bitwarden.com/help/storing-passkeys/), [SSH public keys](https://bitwarden.com/help/about-ssh/), and [TOTP](https://bitwarden.com/help/integrated-authenticator/) codes from your Bitwarden vault.
 
-![Inline autofill menu](https://bitwarden.com/assets/H7DjdJNvQH00yGNLf5gsC/1ec6f0ce9a94862b0cae1d8b8d679fc8/2024-10-29_14-41-02.png)
+![Inline autofill menu](https://bitwarden.com/assets/H7DjdJNvQH00yGNLf5gsC/00d3f6a11aab80f0423735a29667ed48/2026-10-19_10-54-29.png)
 *Inline autofill menu*
 
 #### Activate the inline autofill menu
@@ -134,8 +130,8 @@ To log in to an account using the inline autofill menu:
 > Don't see the login credentials you would like to use? Edit the vault item and select **Autofill and save**, or manually enter the website in the URI field.
 3. If no credentials are saved for this site, select + **New item**. The browser extension will open to a new item where you can save new login credentials. 
 
-![Autofill create item](https://bitwarden.com/assets/1nVpqyl5FuzMPIaKezwZ8c/8a715cb0b1e1423815f0b66b0e8b1b42/web-browser-extension-autofill-newitem.png)
-*Autofill create item*
+![Create an item inline](https://bitwarden.com/assets/1nVpqyl5FuzMPIaKezwZ8c/2f129d39bec874d349a9022a732bbff1/2026-10-19_11-35-54.png)
+*Create an item inline*
 
 > [!NOTE] Press Esc to close auto-fill menu
 > If the inline autofill menu is causing unintended interference with your browser, press the `Esc` key to close it.
@@ -144,13 +140,10 @@ To log in to an account using the inline autofill menu:
 
 To autofill TOTP codes with inline autofill, place your cursor into the TOTP field on the login form. When the inline autofill menu displays, select the TOTP code:
 
-![TOTP inline autofill single login](https://bitwarden.com/assets/3RaBZBRgkfwVF0mQPRZYBJ/840a46c911d09ead87ac09fdb0955493/2025-01-03_09-22-34.png)
-*TOTP inline autofill single login*
+![Inline autofill TOTP](https://bitwarden.com/assets/3RaBZBRgkfwVF0mQPRZYBJ/b6ac1fd22a96004dbca9497e77f80f25/2026-10-19_11-42-49.png)
+*Inline autofill TOTP*
 
-If you have multiple logins for the website, the inline autofill menu will display each login with a TOTP code:
-
-![Inline TOTP autofill](https://bitwarden.com/assets/1rc2rXC3daH5mcEZNRgbv1/db47ffbb4a3b987ff2e3e7842900ceb6/2025-01-02_17-23-28.png)
-*Inline TOTP autofill*
+If you have multiple logins for the website, the inline autofill menu will display each login with a TOTP code.
 
 ### Add an account with inline autofill
 
@@ -162,7 +155,7 @@ To add a new account to Bitwarden using the inline autofill menu, while either l
 > Don't submit the login form just yet!
 2. Select the inline **Save to Bitwarden** or **New login**button:
 
-![Save to Bitwarden](https://bitwarden.com/assets/UuqBaeAqEKusL9ByoUi2q/43352b0ca6b80838e72ab13f7e5bd8a7/2026-07-14_10-16-23.png)
+![Save to Bitwarden](https://bitwarden.com/assets/UuqBaeAqEKusL9ByoUi2q/8d1468f551a3e32649abe5a7215afe61/2026-10-19_15-37-26.png)
 *Save to Bitwarden*
 3. In the browser extension that pops out, either review the imported username and password or create a new set. If you're creating a new password, use the [password generator](https://bitwarden.com/help/generator/).
 4. Now's also a good time to edit anything else about this item you might want to change, like its **Name** or **Owner**.
@@ -224,7 +217,7 @@ Autofill on page load will autofill login information when a web page correspond
 
 To enable this feature, navigate to **Settings** → **Autofill** in your browser extension, check on the **Autofill on page load** checkbox, and choose your default behavior. Once enabled and the default behavior is set, you can additionally specify autofill on page load behavior for each individual login:
 
-![On page load options](https://bitwarden.com/assets/5PxR0j79XtzMCrF4R6xUtu/49fca8557bb393247d750e3b3030c0e8/2024-12-03_09-14-59.png)
+![On page load options](https://bitwarden.com/assets/5PxR0j79XtzMCrF4R6xUtu/662d7f93d31c75d1a2303758294e49e1/2026-10-19_15-40-32.png)
 *On page load options*
 
 Using this convention, you can setup your browser extension to, for example:
@@ -257,7 +250,7 @@ By default, your TOTP will also be copied to the clipboard when a login is autof
 
 You can [use passkeys to log in](https://bitwarden.com/help/storing-passkeys/) to websites. When storing a new passkey, the website URI is saved in the login item. To use the passkey, open the website and begin the passkey login workflow. Related passkeys will be displayed in a Bitwarden browser extension dialogue box. Select the passkey you would like to use and press **Confirm**:
 
-![Log in with passkey](https://bitwarden.com/assets/5KeuUZox5shd0zDMxPHKXn/1aab35dfceed0ed9cdb17b143be9a890/2024-10-29_11-39-33.png)
+![Log in with passkey](https://bitwarden.com/assets/5KeuUZox5shd0zDMxPHKXn/e28ff9f8b9e8716437963fb00c2aff5d/2026-10-19_15-49-23.png)
 *Log in with passkey*
 
 The [inline autofill menu](https://bitwarden.com/help/auto-fill-browser/#inline-autofill-menu/) can also be used to easily authenticate with passkeys.

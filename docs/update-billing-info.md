@@ -9,7 +9,7 @@ Billing information can only be updated **from the Bitwarden web app**. The step
 Not sure which plan you're on? For individuals, check the **Settings** → **Subscription** page. If you have access to the Admin Console, you're an owner or admin in an organization. As an [owner](https://bitwarden.com/help/user-types-access-control/#default-roles/), you can go to **Billing** → **Subscription** to find your plan.
 
 > [!NOTE] Individual and organization billing separate
-> Individual and organization subscriptions are billed separately, so updating one does not automatically change the other. If you have a Premium account and belong to a Families organization, for example, updating your Premium subscription's [payment method](https://bitwarden.com/help/payment-methods/) won't impact the organization's billing.
+> Individual and organization subscriptions are billed separately, so updating one does not automatically change the other. If you have a Premium account and belong to a Families plan, for example, updating your Premium subscription's [payment method](https://bitwarden.com/help/payment-methods/) won't impact the Families plan's billing.
 
 ## Update billing for individual Premium subscriptions
 
@@ -18,7 +18,7 @@ To review your individual subscription's billing information:
 1. From the Bitwarden web app, go to **Settings** → **Subscription** .
 2. Select **Payment details**:
 
-![Payment details for an individual subscription](https://bitwarden.com/assets/1VADjEEgyXqp4RxGTJE5pn/be179fbba8bb435accfb26c1f0c75ea3/Premium_payment_method.png)
+![Payment details for an individual subscription](https://bitwarden.com/assets/1VADjEEgyXqp4RxGTJE5pn/17b7e9767b03298242a01460b9340c92/2026-10-16_14-02-10.png)
 *Payment details for an individual subscription*
 3. On this page, you can view or select:
 
@@ -44,7 +44,7 @@ To access your organization's billing details:
 1. From the Bitwarden web app, open the Admin Console.
 2. Go to **Billing** → **Payment details**:
 
-![Payment details for organizations](https://bitwarden.com/assets/1ueaSUjVlMBXtjHroCB4Kw/2ba89898e32b100674d749499dd5a647/Payment_details_for_organizations.png)
+![Payment details for organizations](https://bitwarden.com/assets/1ueaSUjVlMBXtjHroCB4Kw/c10bbf2936cb4b1371d74ae3a44e07a5/2026-10-16_14-05-24.png)
 *Payment details for organizations*
 3. On this page, you can view or select:
 
@@ -67,7 +67,7 @@ The billing email on file is sent important announcements about your subscriptio
 2. Go to **Settings**→ **Organization info**.
 3. Enter the correct address in **Billing email**:
 
-![Edit billing email](https://bitwarden.com/assets/3htbOdK0AbMMEfQgKhB3qd/68136527561739f8819e28e02d3c9bdb/Edit_billing_email.png)
+![Edit billing email](https://bitwarden.com/assets/3htbOdK0AbMMEfQgKhB3qd/be47e4adfbaf95c863a4188c303de052/2026-10-16_14-08-13.png)
 *Edit billing email*
 4. Select **Save**.
 
@@ -88,10 +88,7 @@ The organization's name is printed on invoices and visible throughout the Bitwar
 
 1. From the Bitwarden web app, open the Admin Console.
 2. Go to **Settings**→ **Organization info**.
-3. Enter the correct name in **Organization name**:
-
-![Edit organization name](https://bitwarden.com/assets/2dsI9GDfEb4c7Uu9mk5XfS/358d7939989b8bb86abde23b62b8c758/Edit_organization_name.png)
-*Edit organization name*
+3. Enter the correct name in **Organization name.**
 4. Select **Save**.
 
 ### Cancel subscription

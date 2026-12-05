@@ -7,7 +7,7 @@ URL: https://bitwarden.com/help/integrated-authenticator/
 Password Manager includes an integrated authenticator that generates verification codes for [two-step login](https://bitwarden.com/help/bitwarden-field-guide-two-step-login/#securing-important-websites/) directly in your vault. Instead of opening a separate app and manually typing codes, it automatically produces the [time-based one-time passwords](https://en.wikipedia.org/wiki/Time-based_One-time_Password_algorithm) (TOTPs), six-digit codes using SHA-1 that rotate every 30 seconds.
 
 > [!NOTE] TOTP account requirements 
-> Storing keys in Password Manager integrated authenticator is available to all accounts. Generating TOTP codes is available with Premium or membership to a paid organization (Families, Teams, or Enterprise).
+> Storing keys in Password Manager integrated authenticator is available to all accounts. Generating TOTP codes is available to Premium users and members of a paid shared vaults (Families, Teams, or Enterprise).
 
 Bitwarden offers two authenticators: Password Manager integrated authenticator and the [Bitwarden Authenticator](https://bitwarden.com/help/bitwarden-authenticator/) app. Learn more about [when to use the different authenticators](https://bitwarden.com/help/bitwarden-authenticator/#whats-the-difference-between-bitwarden-authenticator-and-password-managers/).
 
@@ -40,8 +40,8 @@ To set up integrated authentication for a login item using a QR code:
 1. **Edit** the vault item for which you want to generate TOTPs.
 2. Select [camera]**TOTP**, which will scan the authenticator QR code from the current webpage. The full QR code must be visible on-screen.
 
-![Browser extension TOTP scan](https://bitwarden.com/assets/7vTPBRNX8Q1xxOZsqFxWBQ/3a91391f5c233743b8f6be509086f895/2024-10-29_11-04-36.png)
-*Browser extension TOTP scan*
+![Scan TOTP with browser extension](https://bitwarden.com/assets/7vTPBRNX8Q1xxOZsqFxWBQ/840e39cc39540a12f85b95923a322c47/Scan_TOTP_with_browser_extension.png)
+*Scan TOTP with browser extension*
 3. Tap **Save** once the code has been entered to begin generating TOTPs.
 
 ### Manually add a secret
@@ -76,7 +76,7 @@ On browser extensions, you can also copy the TOTP code from the context menu:
 
 All Bitwarden apps display your rotating TOTP code inside the vault item, which can be copied and pasted like a username or password:
 
-![Copy a TOTP code ](https://bitwarden.com/assets/41IqtUVMLh7MLxwwNU2ZpD/b9fc56ddc82ab78130305c0751aac0ca/2024-12-02_14-55-24.png)
+![Copy a TOTP code ](https://bitwarden.com/assets/41IqtUVMLh7MLxwwNU2ZpD/7c676de2934a5e42f4af409fa994243c/Copy_a_TOTP_code.png)
 *Copy a TOTP code *
 
 When you first open the Bitwarden mobile app, select **Verification codes** to display all active TOTPs in your vault:

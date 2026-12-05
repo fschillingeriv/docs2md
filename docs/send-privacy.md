@@ -10,13 +10,12 @@ The **Password**, **Hide Email**, and **Hide Text** options can be set while cre
 
 ## Email-verified recipients
 
-Paid Bitwarden plan users (Premium, Families, Teams, Enterprise) can require email verification to access a Send. When creating the Send, specify one or more recipient email addresses. After accessing the Send link, recipients must enter their email address. If it matches an address you specified, a verification code is emailed to the recipient. To create an email-verified Send:
+Paid Bitwarden users (Premium, Families, Teams, and Enterprise) can require email verification to access a Send. When [creating a Send](https://bitwarden.com/help/create-send/#create-a-send/), select **Specific people** from the **Who can view** dropdown menu. Then, add the recipient(s) to the **Emails**field:
 
-1. Select the **Specific people** option in the **Who can view** menu. Then, add the intended recipients to the **Emails**field. Complete the [Send setup](https://bitwarden.com/help/about-send/#using-send/) and share the send link with intended recipients.
+![Emailed-verified Send](https://bitwarden.com/assets/9isz2fm2soiJJOau1sq7b/37b1e9530693b2cdffead7155056d303/Verified_email_Send.png)
+*Emailed-verified Send*
 
-![Verified user Send](https://bitwarden.com/assets/9isz2fm2soiJJOau1sq7b/a87258146b97095651a5550ef3bc24b4/Verified_User_Send.png)
-*Verified user Send*
-2. Recipients who access the Send link will be asked to enter their email address. A verification code will be sent to that users email address. Enter the verification code to view the content of the send.
+After going to the Send link, recipients are asked to enter their email address. If it matches an address you specified, a verification code is emailed to the recipient. They enter the verification code and select **View Send** to access it:
 
 ![Enter Send verification code](https://bitwarden.com/assets/7qM22jPeoKCnGE6GS03wz7/4f959a8b1b7b9f13674bdda975af9a5d/2026-02-24_17-04-46.png)
 *Enter Send verification code*
@@ -28,7 +27,7 @@ For any Send, you can set a password that recipients will be required to enter i
 ![Receiving a password-protected Send](https://bitwarden.com/assets/7DyqQ9YHNrAIvmlyDrOCmr/fd237c32480dfd1a5d8c8d911e13abff/send-password.png)
 *Receiving a password-protected Send*
 
-Once you password-protect a Send, you won't be able to view the configured password again, however you can [change](https://bitwarden.com/help/send-privacy/#change-send-passwords/) or [remove](https://bitwarden.com/help/send-privacy/#remove-send-passwords/) it at any time.
+Once you password-protect a Send, you won't be able to view the configured password again. You can, however, [change](https://bitwarden.com/help/send-privacy/#change-send-passwords/) or [remove](https://bitwarden.com/help/send-privacy/#remove-send-passwords/) it at any time.
 
 ### Change Send passwords
 
@@ -38,8 +37,8 @@ You can change a Send's password at any time when [editing a Send](https://bitwa
 
 You can remove a Send's password at any time using the [undo] **Remove Password** menu option. Removing a Send's password will not require you to enter the previous password:
 
-![Remove password protection](https://bitwarden.com/assets/GIVACRQbGQyj0fLzLUZOc/b7a14b2ef75eea16f9b9376418cca1e7/remove-password_protection.png)
-*Remove password protection*
+![Remove password from Send](https://bitwarden.com/assets/GIVACRQbGQyj0fLzLUZOc/a23214faec5191b01e5918cfda4faad0/Remove_password_from_Send.png)
+*Remove password from Send*
 
 ## Hide email
 
@@ -54,7 +53,7 @@ Recipients can still validate the trustworthiness of Sends by cross-referencing 
 *Hidden-email text Send*
 
 > [!TIP] Send controls policy
-> Enterprise organizations can remove the **Hide my email address from recipients**option with the [Manage Send ](https://bitwarden.com/help/policies/#manage-send-and-share/)policy.
+> Enterprise plans can remove the **Hide my email address from recipients**option with the [Manage Send and share ](https://bitwarden.com/help/policies/#manage-send-and-share/)policy.
 
 ## Hide text
 

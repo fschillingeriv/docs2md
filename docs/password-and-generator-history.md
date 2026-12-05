@@ -19,28 +19,28 @@ To review an item's password history:
 
 Open the item and select **Password history**:
 
-![Password history on web](https://bitwarden.com/assets/RT3R5a33WrejA8qnIcmqa/fed083be7acb5fbedfd52e223a086bb5/Password_history_on_web.png)
+![Password history on web](https://bitwarden.com/assets/RT3R5a33WrejA8qnIcmqa/c3b3975bc4a31943e82e10597c843d7f/Password_history_on_web.png)
 *Password history on web*
 
 ### Mobile app
 
 Open the item and select **Password history**near the bottom of the window:
 
-![Password history on mobile](https://bitwarden.com/assets/1RJbcOMMkIfVTprx3NZbyQ/82a1eb915b795d439df8fe91917d65af/Password_history_on_mobile.png)
+![Password history on mobile](https://bitwarden.com/assets/1RJbcOMMkIfVTprx3NZbyQ/ccc58b4b268feec91d941a327ccaec8f/Password_history_on_mobile.png)
 *Password history on mobile*
 
 ### Browser extension
 
 Open the item and select **Password history**:
 
-![Password history on browser](https://bitwarden.com/assets/2XVetRKi7VLJ7Ctq7scOll/411a752e576a21b533f326b938ca6fa4/Password_history_on_browser.png)
+![Password history on browser](https://bitwarden.com/assets/2XVetRKi7VLJ7Ctq7scOll/cb646b002209d4968da09fae712cc07f/Password_history_on_browser.png)
 *Password history on browser*
 
 ### Desktop app
 
 Open the item and select **Password history**near the bottom of the window:
 
-![Password history on desktop](https://bitwarden.com/assets/lvf2rvKuNcJNUYzXOTI99/cef223bdb6cf8f575314705ed12766aa/2026-04-23_11-08-39.png)
+![Password history on desktop](https://bitwarden.com/assets/lvf2rvKuNcJNUYzXOTI99/c4ed4f8648e077fbec1fa177fd985337/Password_history_on_desktop.png)
 *Password history on desktop*
 
 ## Generator history
@@ -60,7 +60,7 @@ To access the generator history:
 2. Select **Generator**.
 3. Select **Generator history**:
 
-![Generator history on web](https://bitwarden.com/assets/W3Cbil4ZzaNUgIoarf6Qm/76248637321f4e4314eb0aa89b1f42af/Generator_history_on_web.png)
+![Generator history on web](https://bitwarden.com/assets/W3Cbil4ZzaNUgIoarf6Qm/be66ea21eb072e8b944a86eab3acecc3/Generator_history_on_web.png)
 *Generator history on web*
 
 ### Mobile app
@@ -80,14 +80,9 @@ To access the generator history:
 1. Select **Generator**.
 2. Scroll down and select **Generator history**:
 
-![Generator history on browser](https://bitwarden.com/assets/10EgyHZiwC9p2gkuOdhbkN/52083c2ccc2cbd1abd2bd5afb8cbb74e/Generator_history_on_browser.png)
+![Generator history on browser](https://bitwarden.com/assets/10EgyHZiwC9p2gkuOdhbkN/882cb140ca174b32c7a4893769f67918/Generator_history_on_browser.png)
 *Generator history on browser*
 
 ### Desktop app
 
 To access the generator history, go to **View** → **Generator history** from the menu bar.
-
-To delete the client’s generator history, select **Clear history** below the list:
-
-![Clear generator history](https://bitwarden.com/assets/1BFNT1klLnRNy3o8NLXGmB/0b21df796fbdc3e26d5ff2a046b82b15/Clear_generator_history.png)
-*Clear generator history*

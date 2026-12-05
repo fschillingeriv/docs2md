@@ -4,7 +4,7 @@ URL: https://bitwarden.com/help/uri-match-detection/
 
 # Form URIs for Autofill
 
-Include a Uniform Resource Identifier (URI) in login items to use [autofill](https://bitwarden.com/help/auto-fill-browser/) and select the [Embedded content]**Launch icon** to open a website or app directly from your vault. A URI is a string of characters that identifies a website address (URL), server IP address, [mobile app package ID](https://bitwarden.com/help/uri-match-detection/#find-uris-for-mobile-apps/), and more. 
+Include a Uniform Resource Identifier (URI) in login items to use [autofill](https://bitwarden.com/help/auto-fill-browser/) and select the ✗ **Launch icon** to open a website or app directly from your vault. A URI is a string of characters that identifies a website address (URL), server IP address, [mobile app package ID](https://bitwarden.com/help/uri-match-detection/#find-uris-for-mobile-apps/), and more. 
 
 ## Save URIs in login items
 
@@ -12,16 +12,16 @@ When you create or edit a login item, enter it into the **Website (URI)** field.
 
 You can add multiple URIs to a single login item. To reorder them, edit the item in the web app or browser extension and drag-and-drop the URIs into your preferred order:
 
-![Edit Website (URI) fields](https://bitwarden.com/assets/aDbOEJ6x8G44gkDYcuHJ6/dfef7ac49894805dd0e1e718452e6a60/2025-03-25_09-45-56.png)
+![Edit Website (URI) fields](https://bitwarden.com/assets/aDbOEJ6x8G44gkDYcuHJ6/d8f3ac2b9268b90760f5e38a79a4a812/2026-10-20_15-14-44.png)
 *Edit Website (URI) fields*
 
 ### Save URI to existing login item
 
-You may use the browser extension to Autofill a login item that does not have a matching URI to the website you are attempting to log in to.
+You can use the browser extension to autofill a login item that does not have a matching URI to the website you are attempting to log in to.
 
 1. Open the browser extension and locate the login item you wish to fill. This item can be searched, or located in the **All items** list. Select the ⋮ menu and choose **Autofill**. The Confirm autofill screen will be displayed in the browser extension. The screen will show any URIs saved to the login item, and the URI of the current website you are on. 
 
-![Confirm Autofill](https://bitwarden.com/assets/67h2UzB5cit1oVpEKTUcVs/dfeadfd6749961b76fb9746a36cc9085/2025-12-04_09-37-06.png)
+![Confirm Autofill](https://bitwarden.com/assets/67h2UzB5cit1oVpEKTUcVs/ccd62676c1ae4f419b91c9e0ad0a39b5/2026-10-20_14-19-44.png)
 *Confirm Autofill*
 2. Select the action you would like to take.
 
@@ -81,7 +81,7 @@ The default URI match method for all new login items is [**Base domain**](https:
 3. Choose your preferred method from the **Default URI match detection** dropdown menu.
 
 > [!NOTE] No default URI match setting because policy
-> If the **Default URI match detection** option is not present, then your organization owner or admin already picked a [default match for your organization](https://bitwarden.com/help/policies/#default-uri-match-detection/).
+> If the **Default URI match detection** option is not present, then the owner or admin of a shared vault you're a member of already picked a [default match for your team](https://bitwarden.com/help/policies/#default-uri-match-detection/).
 
 ### Match detection by item
 

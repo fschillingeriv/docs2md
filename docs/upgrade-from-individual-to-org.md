@@ -2,67 +2,76 @@
 URL: https://bitwarden.com/help/upgrade-from-individual-to-org/
 ---
 
-# Upgrade from Individual to Organization
+# Upgrade a Subscription
 
-This article will guide existing individual Password Manager users ([**Free**](https://bitwarden.com/help/password-manager-plans/#free-individual/) or [**Premium**](https://bitwarden.com/help/password-manager-plans/#premium-individual/)) through the process of transitioning to an organizations plan ([**Free**](https://bitwarden.com/help/password-manager-plans/#free-organizations/), [**Families**](https://bitwarden.com/help/password-manager-plans/#families-organizations/), [**Teams**](https://bitwarden.com/help/password-manager-plans/#teams-organizations/), or [**Enterprise**](https://bitwarden.com/help/password-manager-plans/#enterprise-organizations/)) in order to start securely sharing data from organizations with friends, family, co-workers, a department, or an entire company.
+This article will walk you through the process of upgrading a free Bitwarden account any paid plan, whether that's a **Premium individual** subscription for personal use or a plan with a shared vault (**Families, Teams,**or **Enterprise**) for sharing data with family, friends, coworkers, or your whole company.
 
-## Start your organization
+> [!TIP] Sign up for a Bitwarden account.
+> **Don't have a Bitwarden account yet?**Sign up for a new account using one of these links:
+> 
+> - [Sign up for a free account](https://bitwarden.com/go/start-free/).
+> - [Sign up for a premium account](https://bitwarden.com/go/start-premium/).
+> - [Start a 7-day Enterprise free trial](https://bitwarden.com/go/start-enterprise-trial/).
 
-Complete the following steps to start your organization:
+## Upgrade a subscription
 
-1. Log in to the Bitwarden web app and select the **New organization**button:
+With a free Bitwarden account, you can upgrade your subscription to **Premium individual** to unlock premium features for yourself, or to **Families, Teams, or Enterprise** to unlock secure data sharing and premium features for multiple members:
 
-![Add a plan](https://bitwarden.com/assets/3eSqWiTIuPSFxXdo5AAjT9/a56345c66867dc93f60cf4c7bb655534/2026-10-05_11-57-32.png)
-2. On the New Organization screen, enter an **Organization name** for your new organization and the **Billing email** we can reach you at.
+### Premium or Families
+
+To upgrade your free individual account to a Premium individual account: 
+
+1. Log in to the Bitwarden web app.
+2. Navigate to **Settings** → **Subscription**:
+
+![Subscribe to Premium or Families](https://bitwarden.com/assets/7fVUXnu8jcAVZuepvbj1D8/953eae5201e3aa14ab2836df3a9fde18/2026-10-13_16-04-57.png)
+*Subscribe to Premium or Families*
+3. Select one of the upgrade options.
+4. Enter your [payment information](https://bitwarden.com/help/payment-methods/) and select **Upgrade**.
+
+> [!NOTE] Premium is billed annually.
+> Premium individual subscriptions are always billed annually.
+
+### Teams or Enterprise
+
+To upgrade your individual account to the owner of a paid organization:
+
+## Upgrade an existing plan
+
+If you have an existing organization that you want to upgrade to another subscription tier:
+
+1. Log in to the Bitwarden web app and open the **Admin Console**.
+2. Navigate to **Billing** → **Subscription**.
+3. Select **Upgrade Plan**.
+4. Choose the plan you want to upgrade to, enter your [payment information](https://bitwarden.com/help/payment-methods/), and select **Upgrade**.
+
+## Start a new plan
 
 > [!NOTE] Paid org trials
-> Paid organizations have a 14-day free trial built in. We won't charge you until your trial is over. You can cancel your subscription at any time in the **Settings** tab of your organization.
-3. If you are creating an organization on behalf of a business:
+> These plans have a 14-day free trial built in. We won't charge you until your trial is over. You can cancel your subscription at any time in the **Settings** tab of the Admin Console.
 
- - Check the **This account is owned by a business** checkbox.
- - Provide your **Business name**.
-4. In the **Choose your plan** section, select which type of organization to create. Options include:
+If you want to start a new plan on a subscription tier that includes a shared vault:
 
- - **Free:** For testing or personal users to share with one other user. [**Learn more**](https://bitwarden.com/help/password-manager-plans/#free-organizations/).
- - **Families:** For personal use, to share with family & friends. [**Learn more**](https://bitwarden.com/help/password-manager-plans/#families-organizations/).
- - **Teams:** For businesses and other team organizations. [**Learn more**](https://bitwarden.com/help/password-manager-plans/#teams-organizations/).
- - **Enterprise:** For businesses and other large organizations. [**Learn more**](https://bitwarden.com/help/password-manager-plans/#enterprise-organizations/).
+1. Log in to the Bitwarden web app and select **Settings** → **Add plan**:
 
-> [!NOTE] Paid org premium features 
-> Paid organizations (Families, Teams, or Enterprise) include premium features for all enrolled users. For more information about premium features, see [Password Manager Plans](https://bitwarden.com/help/password-manager-plans/).
-5. If you selected a paid organization, enter the following information:
+![Add a plan](https://bitwarden.com/assets/3eSqWiTIuPSFxXdo5AAjT9/a56345c66867dc93f60cf4c7bb655534/2026-10-05_11-57-32.png)
+*Add a plan*
+2. On the **Add plan** screen:
 
- - For **Teams** or **Enterprise**, enter the number of **User Seats** you need. Seats will be added if you exceed this number, unless you [specify a limit](https://bitwarden.com/help/manage-subscription-seats-in-your-organization/#set-a-seat-limit/).
- - For **Families**, **Teams**, or **Enterprise**, enter the amount of **Additional Storage (GB)** you need. Your plan comes with 5 GB of shared encrypted file attachments, and you can add additional storage later if needed.
- - For **Teams** or **Enterprise**, select whether you'd like to be billed **annually** or **monthly**. Other organization types may only be billed annually.
- - For any paid organization, enter your **Payment Information**.
+ - Fill in an vault name and billing email.
+ - Choose your plan.
+ - If you chose Teams or Enterprise, choose how many users to start with. You can [add or remove seats later](https://bitwarden.com/help/manage-subscription-seats-in-your-organization/).
+ - Choose whether to add additional storage. Your plan comes with 5 GB of shared encrypted [file attachments](https://bitwarden.com/help/attachments/), and you can add additional storage later if needed.
+ - If you chose Teams or Enterprise, choose whether to be billed annually or monthly.
 
 > [!TIP] Activate SM during org creation
-> If you want to use [Secrets Manager](https://bitwarden.com/help/secrets-manager-overview/), complete the following steps to add it to your plan:
+> If you want your organization to have access to [Secrets Manager](https://bitwarden.com/help/secrets-manager-overview/), select the **Subscribe to Secrets Manager** box and set the number of users seats and additional machine accounts you want to have before checking out.
 > 
-> 1. In the More from Bitwarden section, select the **Add Secrets Manager**checkbox.
-> 2. In the **User seats** field, specify the number of seats to purchase for Secrets Manager. This must be lower than or equal to the number of seats specified for your Password Manager subscription.
-> 3. In the **Additional service accounts**field, specify the number of service accounts to add to Secrets Manager. Teams and Enterprise plans come pre-packaged with 50 and 200 service accounts, respectively.
-6. Click **Submit** to start using your new organization.
+> - **User seats**: This must be lower than or equal to the number of seats specified for your Password Manager subscription.
+> - **Additional machine accounts**: Teams and Enterprise plans come pre-packaged with 50 and 200 service accounts, respectively.
+ - Enter your [payment information](https://bitwarden.com/help/payment-methods/).
+3. When you're done, select **Submit** to launch your paid organization.
 
-## Cancel premium individual plan
+## Cancel an old subscription
 
-Paid organizations (Families, Teams, or Enterprise) automatically provide all users with access to premium features. If you had a premium individual subscription at the time of creating the organization, you can cancel your premium individual subscription without losing access to premium features.
-
-> [!NOTE] Premium or Families Refunds
-> If you cancel a premium individual or families subscription within 30 days of creating it, you may be eligible for an **automatic refund**. You do not need to contact support in order to receive a refund, if you are eligible.
-
-To cancel your premium individual subscription:
-
-1. In the Bitwarden web app, navigate to **Settings** → **Subscription**:
-
-![Subscription page](https://bitwarden.com/assets/3Ru9TSLguhRNYtLe2TLwXk/bec6794eb58efa8780504720d4acb250/2026-03-03_10-24-17.png)
-2. Select the **Cancel Subscription** button.
-
-### Next steps
-
-Now that you have created your organization, we recommend that you:
-
-- [Invite users to your organization](https://bitwarden.com/help/managing-users/).
-- [Create a collection](https://bitwarden.com/help/about-collections/#create-a-collection/).
-- [Share items to a collection](https://bitwarden.com/help/sharing/).
+Families, Teams, or Enterprise subscriptions **automatically provide all users with access to premium features**. So, if you sign up for one of these plans, you can safely [cancel an old premium individual subscription](https://bitwarden.com/help/cancel-a-subscription/) without losing access to premium features.

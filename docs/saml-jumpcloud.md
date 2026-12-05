@@ -17,13 +17,13 @@ Configuration involves working simultaneously within the Bitwarden web app and t
 
 Log in to the Bitwarden web app and open the Admin Console using the product switcher:
 
-![Product switcher](https://bitwarden.com/assets/2uxBDdQa6lu0IgIEfcwMPP/e3de3361749b6496155e25edcfdcf08b/2024-12-02_11-19-56.png)
-*Product switcher*
+![Switch between products](https://bitwarden.com/assets/2uxBDdQa6lu0IgIEfcwMPP/44c91811c096d159ede1222f550f4076/2026-10-05_10-53-05.png)
+*Switch between products*
 
-Open your organization's **Settings** → **Single sign-on** screen:
+Open the Admin Console's **Settings** → **Single sign-on** screen:
 
-![SAML 2.0 configuration ](https://bitwarden.com/assets/20720mRAluo6crSdTiYJrn/1175889d7f6ab42fe7614f34cdd1dcdd/2024-12-04_09-41-15.png)
-*SAML 2.0 configuration *
+![Single sign-on setup](https://bitwarden.com/assets/20720mRAluo6crSdTiYJrn/bb401dd7f7f22823e78de95ef35169f1/2026-10-06_09-29-24.png)
+*Single sign-on setup*
 
 If you haven't already, create a unique **SSO identifier**for your organization and select **SAML**from the the **Type**dropdown. Keep this screen open for easy reference.
 
@@ -67,8 +67,8 @@ Once complete, select **Save Application**.
 | **Field** | **Description** |
 |------|------|
 | IdP Entity ID | Set this field to a unique, Bitwarden-specific value, for example, `bitwardensso_yourcompany`. |
-| SP Entity ID | Set this field to the pre-generated **SP Entity ID**. This automatically-generated value can be copied from the organization's **Settings** → **Single sign-on** screen and will vary based on your setup. |
-| ACS URL | Set this field to the pre-generated **Assertion Consumer Service (ACS) URL**. This automatically-generated value can be copied from the organization's **Settings** → **Single sign-on** screen and will vary based on your setup. |
+| SP Entity ID | Set this field to the pre-generated **SP Entity ID**. This automatically-generated value can be copied from the Admin Console's **Settings** → **Single sign-on** screen and will vary based on your setup. |
+| ACS URL | Set this field to the pre-generated **Assertion Consumer Service (ACS) URL**. This automatically-generated value can be copied from the Admin Console's **Settings** → **Single sign-on** screen and will vary based on your setup. |
 
 #### Custom SAML app only
 
@@ -162,17 +162,17 @@ When you are done with the identity provider configuration, **Save** your work.
 
 ## Test the configuration
 
-Once your configuration is complete, test it by navigating to [https://vault.bitwarden.com](https://vault.bitwarden.com), entering your email address and selecting the **Use single sign-on** button:
+Once your configuration is complete, test it by navigating to the Bitwarden login screen, entering your email address and selecting the **Use single sign-on** button:
 
-![Log in options screen](https://bitwarden.com/assets/3BdlHeogd42LEoG06qROyQ/c68021df4bf45d72e9d37b1fbf5a6040/login.png)
-*Log in options screen*
+![Log in to Bitwarden](https://bitwarden.com/assets/3BdlHeogd42LEoG06qROyQ/a9f5c45f187d73e9977289b848882ea3/2026-10-06_09-48-07.png)
+*Log in to Bitwarden*
 
-Enter the [configured organization identifier](https://bitwarden.com/help/saml-jumpcloud/#/) and select **Log In**. If your implementation is successfully configured, you will be redirected to the JumpCloud login screen:
+Enter the [configured SSO identifier](https://bitwarden.com/help/saml-jumpcloud/#/) and select **Log In**. If your implementation is successfully configured, you will be redirected to the JumpCloud login screen:
 
 ![JumpCloud Login ](https://bitwarden.com/assets/678vDfFuKfH8FBZkhJdt5J/3d21f8344708eea792da7eb3160a9246/JumpCloud_Login.png)
 *JumpCloud Login *
 
-After you authenticate with your JumpCloud credentials, enter your Bitwarden master password to decrypt your vault!
+After you authenticate with your JumpCloud credentials, enter your Bitwarden master password to decrypt your vault.
 
 > [!NOTE] SSO must be initiated from Bitwarden
 > Bitwarden does not support unsolicited responses, so initiating login from your IdP will result in an error. The SSO login flow must be initiated from Bitwarden.

@@ -36,11 +36,11 @@ Bitwarden will email a verification code to the specified email address. Check y
 
 When you change your email address, you should immediately logout of all Bitwarden apps you use, and log back in with the new credentials. Sessions using a "stale" email address will eventually be logged out.
 
-If you're part of an Enterprise organization, your administrator might also be able to [update your account email](https://bitwarden.com/help/change-members-account-email-and-name/).
+If you're a member of a shared vault, your administrator might also be able to [update your account email](https://bitwarden.com/help/change-members-account-email-and-name/).
 
 ### Q: What features are unlocked when I verify my email?
 
-**A**: When you verify your email address, you'll unlock the ability to [create file Sends](https://bitwarden.com/help/create-send/) (provided you also have access to premium features). Emails addresses must also be verified in order to accept an organization [invite link](https://bitwarden.com/help/managing-users/#invite-by-link/).
+**A**: When you verify your email address, you'll unlock the ability to [create file Sends](https://bitwarden.com/help/create-send/) (provided you also have access to premium features). Emails addresses must also be verified in order to accept an shared vault [invite link](https://bitwarden.com/help/managing-users/#invite-by-link/).
 
 ### Q: Why is a vault item missing from my mobile app, desktop app, or browser extension?
 
@@ -84,7 +84,7 @@ Unfortunately, F-Droid can not compile our app from source as it is based on Xam
 
 ### Q: What happens when I purge my vault?
 
-**A:** When you purge an **individual vault**, all vault items and folders will be deleted. When you purge an **organization vault**, all shared (for example owned by the organization) vault items will be deleted however existing users, collections, and groups will remain in place. To purge your vault:
+**A:** When you purge an **individual vault**, all vault items and folders will be deleted. When you purge a**shared vault**, all shared vault items will be deleted however existing users, shared folders, and groups will remain in place. To purge your vault:
 
 ### Individual vault
 
@@ -96,12 +96,12 @@ To purge your individual vault:
 1. In the Bitwarden web app, navigate to **Settings** → **My account**.
 2. In the Danger zone section, select **Purge vault**. You'll need to confirm your master password to complete a purge.
 
-### Organization vault
+### Shared vault
 
 > [!WARNING] Purging your vault
 > Purging your vault is permanent. It cannot be undone.
 
-To purge an organization vault you must be an [organization owner](https://bitwarden.com/help/user-types-access-control/):
+To purge a shared vault you must be an [organization owner](https://bitwarden.com/help/user-types-access-control/):
 
 1. In the Bitwarden web app, open the Admin Console and navigate to **Settings** → **Organization info**.
 2. In the Danger zone section, select **Purge vault**. You'll need to confirm your master password to complete a purge.

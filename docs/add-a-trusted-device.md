@@ -4,14 +4,14 @@ URL: https://bitwarden.com/help/add-a-trusted-device/
 
 # Add a Trusted Device
 
-When you become a member of an organization, the device you log in with for the first time will automatically be registered as a trusted device. Once this occurs, all you'll need to do to log in to Bitwarden and decrypt your data is complete your company's established single sign-on flow.
+When you become a member of a shared vault, the device you log in with for the first time is automatically registered as a [trusted device](https://bitwarden.com/help/about-trusted-devices/). Once this occurs, all you need to do to access your Bitwarden vault is complete your established single sign-on login flow.
 
 > [!TIP] TDE Remember Me?
 > Devices will be trusted by default when you log in on them. It is highly recommended that you uncheck the **Remember this device** option when logging in on a public or shared device.
 
-When you log into a new device however, you'll need to approve, or trust, that device. There are a few methods for doing so:
+When you log in with a new device, however, you'll need to approve, or trust, that device. There are a few methods to do so:
 
-- **Approve from another device**: If you're already logged into Bitwarden on another device, you can approve the new device from there:
+[Embedded content]- **Approve from another device**: If you're already logged into Bitwarden on another device, you can approve the new device from there:
 
 ### Mobile app
 
@@ -68,15 +68,12 @@ To approve a request with the web app:
 
 To approve a request with the desktop app:
 
-1. In the desktop app, wait for a device approval request to be received:
-
-![Approve on desktop](https://bitwarden.com/assets/5cpkevhyuiSg82yfopvmc1/916f1988e815f23d871bc56effbc1247/2026-05-28_14-05-19.png)
-*Approve on desktop*
+1. In the desktop app, wait for a device approval request to be received.
 2. Verify that fingerprint phrase matches and select **Confirm access**.
-- **Use master password**: If you are an admin or owner, or joined your organization before SSO with trusted devices was implemented, and therefore still have a master password associated with your account, you can enter it to approve the device.
+- **Use master password**: If you are an admin or owner, or joined your shared vault before SSO with trusted devices was implemented, and therefore still have a master password associated with your account, you can enter it to approve the device.
 
 ![Request admin approval](https://bitwarden.com/assets/5IMJBQOrklcOuLVEpaR6gX/60ead8f10e34f7acd2467eaaa34ff93d/2025-06-16_15-22-15.png)
-- **Request admin approval**: You can send a device approval request to admins and owners within your organization for approval. You **must** be [enrolled in account recovery](https://bitwarden.com/help/account-recovery/#self-enroll-in-account-recovery/) to request admin approval, though you may have been [automatically enrolled](https://bitwarden.com/help/account-recovery/#automatic-enrollment/) when you joined the organization. In many cases, this will be the only option available to you ([learn more](https://bitwarden.com/help/approve-a-trusted-device/)).
+- **Request admin approval**: You can send a device approval request to admins and owners of your shared vault for approval. You **must** be [enrolled in account recovery](https://bitwarden.com/help/account-recovery/#self-enroll-in-account-recovery/) to request admin approval, though you may have been [automatically enrolled](https://bitwarden.com/help/account-recovery/#automatic-enrollment/) when you joined the shared vault. In many cases, this will be the only option available to you ([learn more](https://bitwarden.com/help/approve-a-trusted-device/)).
 
 > [!TIP] If you used admin approval for TDE
 > If you use this option, you'll get an email informing you to continue logging in on the new device when you're approved. You must take action by logging in to the new device within 12 hours, or the approval will expire.
@@ -85,9 +82,9 @@ Once the new device becomes trusted, all you'll need to do to log in to Bitwarde
 
 ## Adding your first trusted device
 
-The initial client used to access Bitwarden for users who were invited with Just in Time (JIT) provisioning using [login with SSO](https://bitwarden.com/help/about-sso/) will become their first trusted device. If the initial client accessed is the Bitwarden desktop or mobile app, this device can be used to approve additional devices.
+The initial client used to access Bitwarden for users who were invited with just-in-time (JIT) provisioning using [login with SSO](https://bitwarden.com/help/about-sso/) will become their first trusted device. If the initial client accessed is the Bitwarden desktop or mobile app, this device can be used to approve additional devices.
 
-For the desktop or mobile app to become the first trusted device, the user should not use the link provided in the emailed invitiation. Instead, open the mobile or desktop app and select the **Enterprise single sign-on** option to begin the JIT process.
+For the desktop or mobile app to become the first trusted device, the user should not use the link provided in the [emailed invitation](https://bitwarden.com/help/managing-users/#tab-email-invite-1FpWqHUBGbhM3aGLCHtK6P/). Instead, open the mobile or desktop app and select the **Enterprise single sign-on** option to begin the JIT process.
 
 ## Remove a trusted device
 
@@ -98,6 +95,6 @@ Devices will remain trusted until:
 
 ## Troubleshooting
 
-If you're having trouble establishing device trust:
+If you're having trouble establishing device trust on Chrome:
 
-- On Chrome, check that **Allow sites to save data on your device** is turned on (**Settings** → **Privacy and security** → **Site settings** → **Additional content settings** → **On-device site data** → **Allow sites to save data on your device**).
+- Check that **Allow sites to save data on your device** is turned on (**Settings** → **Privacy and security** → **Site settings** → **Additional content settings** → **On-device site data** → **Allow sites to save data on your device**).

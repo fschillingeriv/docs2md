@@ -9,7 +9,7 @@ Secure migration of your organization with Bitwarden is straightforward and secu
 1. [Create and configure your Bitwarden organization](https://bitwarden.com/help/lastpass-enterprise-migration-guide/#step-2-setup-your-organization/).
 2. [Import your data into Bitwarden](https://bitwarden.com/help/lastpass-enterprise-migration-guide/#step-3-import-to-your-organization/).
 3. [Onboard your users](https://bitwarden.com/help/lastpass-enterprise-migration-guide/#step-4-onboard-users/).
-4. [Configure access to collections and vault items](https://bitwarden.com/help/lastpass-enterprise-migration-guide/#step-5-configure-access-to-collections-and-items/).
+4. [Configure access to shared folders and vault items](https://bitwarden.com/help/lastpass-enterprise-migration-guide/#step-5-configure-access-to-collections-and-items/).
 
 > [!NOTE] Assistance during migration?
 > If you need assistance during your migration, our [Customer Success team is here to help](https://bitwarden.com/contact/)!
@@ -27,7 +27,7 @@ Steps in this document **are listed in the recommended order**for ease-of-use an
 Bitwarden organizations relate users and vault items together for [secure sharing](https://bitwarden.com/help/sharing/) of logins, notes, cards, and identities.
 
 > [!TIP] Import to org instead of to personal.
-> It's important that you create your organization first and [import data to it directly](https://bitwarden.com/help/import-to-org/), rather than importing the data to an individual account and then [moving items](https://bitwarden.com/help/sharing/) to the organization secondarily.
+> It's important that you create your organization first and [import data to it directly](https://bitwarden.com/help/import-to-shared-vault/), rather than importing the data to an individual account and then [moving items](https://bitwarden.com/help/sharing/) to the organization secondarily.
 
 1. **Create your organization**. Start by creating your organization. To learn how, check out [this article](https://bitwarden.com/help/about-organizations/#create-an-organization/).
 
@@ -48,7 +48,7 @@ To import data to your organization using the **Direct import** method:
 3. Complete the following fields from the drop down menus:
 
  - **Import destination:**Select the import destination, such as the organizational vault that you have access to.
- - **Folder or Collection:**Select if you would like the imported content moved to a specific collection that you have access to.
+ - **Shared folders:**Select if you would like the imported content moved to a specific shared folder that you have access to.
  - [**File format**](https://bitwarden.com/help/import-faqs/#q-what-file-formats-does-bitwarden-support-for-import/)**:** Select **LastPass**.
  - In the LastPass Instructions box, choose the **Import directly from LastPass** option.
  - Enter your **LastPass email**.
@@ -81,22 +81,22 @@ Whichever you use, users are automatically invited to join the organization and 
 > [!TIP] Instruct users to import from LP
 > Once users are onboarded, instruct them to import their personal data to Bitwarden using an exported file or, if their LastPass accounts are still active, using the **Direct import**method described [here](https://bitwarden.com/help/import-from-lastpass/#import-to-bitwarden/).
 
-## Step 4: Configure access to collections and items
+## Step 4: Configure access to shared folders and items
 
-Share vault items with your end-users by configuring access through collections, groups, and group-level or user-level permissions:
+Share vault items with your end-users by configuring access through shared folders, groups, and group-level or user-level permissions:
 
-### Collections
+### Shared folders
 
-Bitwarden empowers organizations to share sensitive data easily, securely, and in a scalable manner. This is accomplished by segmenting shared secrets, items, logins, etc. into **collections**.
+Bitwarden empowers organizations to share sensitive data easily, securely, and in a scalable manner. This is accomplished by segmenting shared secrets, items, logins, etc. into **shared folders**.
 
-Collections can organize secure items in many ways, including by business function, group assignment, application access levels, or even security protocols. Collections function like shared folders, allowing for consistent access control and sharing amongst groups of users.
+Shared folders can organize secure items in many ways, including by business function, group assignment, application access levels, or even security protocols. Shared folders allow for consistent access control and sharing amongst groups of users.
 
-Shared folders from LastPass can be imported as collections into Bitwarden by using the organization import template found [here](https://bitwarden.com/assets/4DdJLATeuhMYlE581pPErF/ef60b56917b58f59141ae9aa58b5a46d/bitwarden_export_org.csv) and placing the name of the shared folder in the `collections` column.
+Shared folders from LastPass can be imported into Bitwarden by using the organization import template found [here](https://bitwarden.com/assets/4DdJLATeuhMYlE581pPErF/ef60b56917b58f59141ae9aa58b5a46d/bitwarden_export_org.csv) and placing the name in the `shared folders` column.
 
-Collections can be shared with both groups and individual users. Limiting the number of individual users that can access a collection will make management more efficient for admins. Learn more [here](https://bitwarden.com/help/about-shared-folders/).
+Shared folders can be shared with both groups and individual users. Limiting the number of individual users that can access a shared folder will make management more efficient for admins. Learn more [here](https://bitwarden.com/help/about-shared-folders/).
 
-> [!NOTE] Nested collection permissions
-> Nested collections do not inherit the permissions of the top level collection. See [using groups](https://bitwarden.com/help/about-groups/#using-groups/) to designate permissions.
+> [!NOTE] Nested folders permissions
+> Nested shared folders do not inherit the permissions of the top level shared folder. See [using groups](https://bitwarden.com/help/about-groups/#using-groups/) to designate permissions.
 
 ### Groups
 
@@ -104,19 +104,19 @@ Using groups for sharing is the most effective way to provide credential and sec
 
 ### Permissions
 
-Permissions for Bitwarden collections can be assigned on the group or user-level. This means that each group or user can be configured with different permissions for the same collection. Collection permissions options include options:
+Permissions for Bitwarden shared folders can be assigned on the group or user-level. This means that each group or user can be configured with different permissions for the same shared folder. Shared folder permissions options include options:
 
 - Can view
 - Can view, except passwords
 - Can edit
 - Can edit, except passwords
-- Manage collections
+- Manage shared folder
 
-Learn more about permissions [here](https://bitwarden.com/help/collection-permissions/). Bitwarden uses a union of permissions to determine final access permissions for a user and a collection. For example:
+Learn more about permissions [here](https://bitwarden.com/help/shared-folder-permissions/). Bitwarden uses a union of permissions to determine final access permissions for a user and a shared folder. For example:
 
-- User A is part of the Tier 1 Support group, which has access to the Support collection, with can view permission.
-- User A is also a member of the Support Management group, which has access to the Support collection, with can edit access.
-- In this scenario, User A will be able to edit to the Collection.
+- User A is part of the Tier 1 Support group, which has access to the Support shared folder, with can view permission.
+- User A is also a member of the Support Management group, which has access to the Support shared folder, with can edit access.
+- In this scenario, User A will be able to edit to the shared folder.
 
 ## Migration support
 

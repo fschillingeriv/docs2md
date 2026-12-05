@@ -10,7 +10,7 @@ Bitwarden provides comprehensive event logging capabilities for security informa
 
 To setup HTTP ingestion, you must:
 
-- Have a Bitwarden Teams or Enterprise organization.
+- Have a Bitwarden Teams or Enterprise plan.
 - Have an account with an HTTP ingestion-compliant platform set up.
 - Have administrative access to Bitwarden and your chosen event log monitoring platform.
 
@@ -30,8 +30,8 @@ Once you have your **HTTP Event Collector URL** and **HTTP Event Collector Token
 2. In the Admin Console, go to **Integrations → Event management**.
 3. Find the **Generic HEC** card and select **Connect**. The following table describes these credential values:
 
-![Generic HEC connection](https://bitwarden.com/assets/4u1j0QHvTP0ffQr4xe8tw3/ab6fdac6e2fcd069bc78b803252174e9/HEC-card.png)
-*Generic HEC connection*
+![Admin Console, Event Management](https://bitwarden.com/assets/1eVEp2giglyZSo8X4tBQ0E/6a322073a03aebf00c21be4aaa5bbe23/2026-10-16_11-27-19.png)
+*Admin Console, Event Management*
 4. Enter your **HTTP Event Collector URL** and **HTTP Event Collector Token**.
 
 ![Set up HEC](https://bitwarden.com/assets/D3QjBI9mp9H5YFQzctIx6/418d0ec7622d4fef644bdd056730c60c/2026-07-28_08-31-53.png)

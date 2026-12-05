@@ -250,7 +250,7 @@ Remember: Bitwarden is different from traditional applications. For Bitwarden, e
 
 If starting from scratch:
 
-- [Collections (what gets shared)](https://bitwarden.com/help/collection-management/)**:** Best practice is to organize Collections based on the function of the resources being shared (eg. shipping profiles, advertising platform logins)  Keep collections broad at first; add granularity when necessary. Typically, IT admins manage org-wide collections, while team leads manage department-specific ones.
+- [Collections (what gets shared)](https://bitwarden.com/help/shared-folder-settings/)**:** Best practice is to organize Collections based on the function of the resources being shared (eg. shipping profiles, advertising platform logins)  Keep collections broad at first; add granularity when necessary. Typically, IT admins manage org-wide collections, while team leads manage department-specific ones.
 - [Groups (who gets access)](https://bitwarden.com/help/about-groups/): Use Groups to represent departments or teams (eg. Marketing, Finance) and aligning them 1:1 with collections for clarity. Unique groups that span functions (executive assistants, IT admins, purchase approvers) are also common.
 
 > [!NOTE] Scalable sharing tip

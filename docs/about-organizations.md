@@ -2,93 +2,86 @@
 URL: https://bitwarden.com/help/about-organizations/
 ---
 
-# Organizations Overview
+# Organizations and Shared Vaults
 
-## What are organizations?
-
-Organizations relate Bitwarden users and vault items together for [secure sharing](https://bitwarden.com/help/sharing/) of logins, notes, cards, and identities. Organizations have a unique view, the Admin Console, where [administrators](https://bitwarden.com/help/user-types-access-control/) can manage the organization's items and members, run reporting, and configure organization settings:
-
-![Admin Console in dropdown](https://bitwarden.com/assets/hzBuypc5ISzqC3jUmYbea/b9cc66b907935cc98349964d1d22105f/Admin_Console.png)
-
-Members of an organization will find shared items in their **Vaults** view alongside personal items, as well as several methods for filtering the item list to only organization items or items in particular [collections](https://bitwarden.com/help/about-shared-folders/):
+Organizations and shared vaults facilitate [secure sharing](https://bitwarden.com/help/sharing/) of logins, notes, cards, and identities through a shared vault that members can access. Members of a shared vault will find shared items in their **All items** view alongside personal items, as well as several methods for filtering the item list to only shared items or items in particular [shared folders](https://bitwarden.com/help/about-shared-folders/):
 
 ![Access a shared vault](https://bitwarden.com/assets/4D2tlh9YKPzDY20SYGVKcG/f4278fb2fb94bd4dc358b5bacb00c9ce/2026-10-05_11-42-22.png)
+*Access a shared vault*
 
-### Types of organizations
+[Administrators](https://bitwarden.com/help/user-types-access-control/) can also access the**Admin Console**, where they can manage items and members, run reporting, and configure organization settings:
 
-Bitwarden offers a variety of organizations to meet your business's or family's needs. For feature-by-feature breakdowns of each organization type, see [About Bitwarden Plans](https://bitwarden.com/help/password-manager-plans/).
+![Switch between products](https://bitwarden.com/assets/2uxBDdQa6lu0IgIEfcwMPP/44c91811c096d159ede1222f550f4076/2026-10-05_10-53-05.png)
+*Switch between products*
+
+### Types of shared vaults
+
+Bitwarden offers a variety of plans to meet your business's or family's needs. The key differences are:
 
 | **Type** | **Description** |
 |------|------|
-| Free organizations | Free organizations allow two users to securely share in up to two [collections](https://bitwarden.com/help/about-shared-folders/). |
-| Families organizations | Families organizations allow six users to securely share in unlimited [collections](https://bitwarden.com/help/about-shared-folders/). |
-| Teams organizations | Teams organizations allow unlimited users (billed per user per month) to securely share in unlimited [collections](https://bitwarden.com/help/about-shared-folders/) and offer a suite of operational tools such as [event logs](https://bitwarden.com/help/event-logs/). |
-| Enterprise organizations | Enterprise organizations allow unlimited users (billed per user per month) to securely share in unlimited [collections](https://bitwarden.com/help/about-shared-folders/) and add enterprise-only features such as [login with SSO](https://bitwarden.com/help/about-sso/) and [policies](https://bitwarden.com/help/policies/) to Bitwarden's suite of operational tools. |
+| Free shared vault | **Free** allows two users to securely share in up to two [shared folders](https://bitwarden.com/help/about-shared-folders/). |
+| Families vault | **Families** allows six users to securely share in unlimited [shared folders](https://bitwarden.com/help/about-shared-folders/). |
+| Teams organization vault | **Teams** allows unlimited users (billed per user) to securely share in unlimited [shared folders](https://bitwarden.com/help/about-shared-folders/) and offer a suite of operational tools such as [event logs](https://bitwarden.com/help/event-logs/). |
+| Enterprise organization vault | **Enterprise** allows unlimited users (billed per user) to securely share in unlimited [shared folders](https://bitwarden.com/help/about-shared-folders/) and adds enterprise-only features such as [login with SSO](https://bitwarden.com/help/about-sso/) and [policies](https://bitwarden.com/help/policies/) to your suite of operational tools. |
 
-### Comparing organizations with premium
+### Comparing shared vaults with premium
 
-The key thing to know is that organizations enable **secure sharing from organizations to users**. [Premium individual plans](https://bitwarden.com/help/password-manager-plans/#premium-individual/) unlock premium password security and management features, including advanced 2FA options, the Bitwarden authenticator (TOTP), encrypted file attachments, and more, but premium individual **does not include secure data sharing.**
+Organizations and shared vaults enable **secure sharing of vault items between multiple users**.
 
-Paid organizations (Families, Teams, or Enterprise) automatically include those premium features (advanced 2FA options, Bitwarden authenticator (TOTP), and more) for **every** user enrolled in the organization.
+[Premium individual plans](https://bitwarden.com/pricing/) unlock premium password security and management features, including advanced 2FA options, the Bitwarden authenticator (TOTP), encrypted file attachments, and more, but premium individual **does not include secure data sharing.**
 
-### Comparing organizations with providers
+> [!TIP] Paid orgs include premium features
+> Families, Teams, and Enterprise plans **automatically** include those premium features (advanced 2FA options, Bitwarden authenticator (TOTP), and more) for **every** enrolled user.
 
-[Providers](https://bitwarden.com/help/providers/) are vault-administration entities that allow businesses such as managed service providers (MSPs) to quickly create and administer **multiple Bitwarden organizations** on behalf of business customers.
+### Comparing shared vaults with providers
 
-## Create an organization
+[Providers](https://bitwarden.com/help/providers/) are vault-administration entities that allow businesses such as managed service providers (MSPs) to quickly create and administer **multiple Bitwarden organizations and shared vaults** on behalf of business customers.
 
-Organizations are created and managed from the [web app](https://bitwarden.com/help/getting-started-webvault/). If you are new to Bitwarden, [create an account](https://bitwarden.com/go/start-free/) before you start your organization, then proceed with these instructions:
+## Add a shared vault
 
-1. Select the **New organization** button in the Bitwarden web app:
+> [!NOTE] Upgrading an organization
+> Already have a shared vault that you'd like to upgrade for [additional features](https://bitwarden.com/pricing/)?
+> 
+> 1. In the Admin Console, navigate to your organization's **Billing** → **Subscription**view.
+> 2. Select the **Upgrade plan** button.
+
+Shared vaults are created and administered from the [web app](https://bitwarden.com/help/getting-started-webvault/). If you are new to Bitwarden, [create an account](https://bitwarden.com/go/start-free/) before you start, then proceed with these instructions:
+
+1. Navigate to the **Settings**→ **Add plan** button in the Bitwarden web app:
 
 ![Add a plan](https://bitwarden.com/assets/3eSqWiTIuPSFxXdo5AAjT9/a56345c66867dc93f60cf4c7bb655534/2026-10-05_11-57-32.png)
+*Add a plan*
 
-Enter an **Organization name** and a **Billing email** we can reach you at. [Learn what the holder of your billing email is allowed to do](https://bitwarden.com/help/update-billing-info/#update-billing-email/).
-2. **Choose your plan**. Bitwarden offers organizations suited to any need. Check out the [feature-by-feature breakdown](https://bitwarden.com/help/password-manager-plans/#compare-business-plans/) to figure out which is best for you.
+Enter a **Vault name** and a **Billing email** we can reach you at. Learn [what the holder of your billing email is allowed to do](https://bitwarden.com/help/update-billing-info/#update-billing-email/).
+2. **Choose your plan**. Bitwarden offers plans suited to any need. Check out the [feature-by-feature breakdown](https://bitwarden.com/pricing/) to figure out which is best for you.
 
-> [!NOTE] Organization premium features
-> All paid organization (Families, Teams Starter, Teams, or Enterprise) include premium features for all enrolled users!
-3. If you chose a **free organization**, you are all set! If you chose one of our paid organizations,
+> [!TIP] Paid orgs include premium features
+> Families, Teams, and Enterprise plans **automatically** include those premium features (advanced 2FA options, Bitwarden authenticator (TOTP), and more) for **every** enrolled user.
+3. If you chose **Free**, you're all set! If you chose one of the paid plans:
 
  - **Families/Teams/Enterprise:** Your plan comes with 5 GB of encrypted [storage for attachments](https://bitwarden.com/help/attachments/). Add **Additional storage (GB)** for $0.33 per GB per month.
- - **Teams/Enterprise:** Specify the number of **user seats** you need for your organization. Seats will be added if you exceed this number, unless you [specify a limit](https://bitwarden.com/help/manage-subscription-seats-in-your-organization/#set-a-seat-limit/).
- - **Teams/Enterprise:** Choose whether you would like to be billed annually or monthly. Families organizations can only be billed annually.
-4. Once you are happy with your organization, enter your **Payment information** (not required if you're creating a Free organization) and select **Submit**.
+ - **Teams/Enterprise:** Specify the number of **user seats** you need. Seats will be added if you exceed this number, unless you [specify a limit](https://bitwarden.com/help/manage-subscription-seats-in-your-organization/#set-a-seat-limit/).
+ - **Teams/Enterprise:** Choose whether you would like to be billed annually or monthly. Families can only be billed annually.
+4. Once you are happy, enter your **Payment information** (not required for Free) and select **Submit**.
 
-> [!NOTE] Tip
-> New Families, Teams, and Enterprise organization have a 14 day free trial built in! We won't charge you until your trial is over, and you can cancel your subscription at any time from the organization **Settings** tab.
+> [!TIP] Free trial length
+> New Families, Teams, and Enterprise plans have a 14 day free trial built in. We won't charge you until your trial is over, and you can cancel your subscription at any time from the Admin Console **Settings** view.
 
-Once you have created your organization, create a [collection](https://bitwarden.com/help/about-shared-folders/), [invite users](https://bitwarden.com/help/managing-users/), and [start sharing](https://bitwarden.com/help/sharing/).
+Once you have started your plan, create a [shared folder](https://bitwarden.com/help/about-shared-folders/), [invite users](https://bitwarden.com/help/managing-users/), and [start sharing](https://bitwarden.com/help/sharing/).
 
-## Collections and groups
+## Shared folders and groups
 
-Bitwarden collections and groups are organizational tools that allow you to share data securely and manage access at scale. 
+Shared folders and groups are organizational tools that allow you to share data securely and manage access at scale:
 
-#### Collections
+#### Shared folders
 
-Collections are a way to associate and share items, similar to a shared folder. Items may belong to one or more collections. Collection management is performed by users with appropriate [permissions](https://bitwarden.com/help/user-types-access-control/#permissions/). Collections may often be organized by:
+Shared folders are your tool for relating together **multiple vault items** for secure and scalable sharing. You might, for example, add Hubspot, Salesforce, and other similar credentials into a **Sales Tools** shared folder so they can be safely accessed by only that team and easily shared with new members you bring onboard.
 
-- Departments (engineering, HR)
-- Areas of responsibility (social media, software development)
-- Functions (compliance reporting, customer outreach)
+Each shared folder has specific [permissions](https://bitwarden.com/help/user-types-access-control/#permissions/) set for it that determine who can do what with the shared folder and its contents. These permissions are distinct from [member role](https://bitwarden.com/help/user-types-access-control/#default-roles/), and the two work in tandem to protect your data.
 
-To get started with collections, see [here](https://bitwarden.com/help/about-shared-folders/).
+Shared folders also have several [settings that can be globally applied](https://bitwarden.com/help/shared-folder-settings/) to further customize access to shared credentials.
 
 #### Groups
 
-Organization groups are a way to associate members of your organization, similar to user groups in an identity provider. Groups enable administrators to grant or revoke collection permissions in bulk, or act as a template when a new member joins your organization. Groups may often be used to organize:
-
-- Departments ( engineering, HR)
-- Vendor or systems (AWS, production servers)
-- Locality (US employees, EU employees)
-
-To get started with groups, see [here](https://bitwarden.com/help/about-groups/).
-
-## Upgrade an organization
-
-If you want to upgrade your organization to another plan in order to unlock the [additional features](https://bitwarden.com/help/about-bitwarden-plans/):
-
-1. In the Admin Console, navigate to your organization's **Billing** → **Subscription**view.
-2. Select the **Upgrade plan** button.
-
-You can only upgrade your organization to a higher plan, for example from Teams to Enterprise. Upgrading an organization in this way will not initiate a 14-day free trial like creating a new organization would.
+Groups are your tool for relating **multiple members** for secure and scaleable sharing. Your might, for example, add your Account Executives and SDRs into a **Sales Team** group and provision that group access to your **Sales Tools**shared folder. Once you configure that group's [permissions](https://bitwarden.com/help/shared-folder-permissions/) for that shared folder, anyone who joins the group will automatically inherit those permissions.

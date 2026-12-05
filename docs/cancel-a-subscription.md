@@ -15,7 +15,7 @@ To cancel a personal subscription:
 
 1. In the web app, go to **Settings** → **Subscription**:
 
-![Subscription page](https://bitwarden.com/assets/3Ru9TSLguhRNYtLe2TLwXk/bec6794eb58efa8780504720d4acb250/2026-03-03_10-24-17.png)
+![Subscription page](https://bitwarden.com/assets/3Ru9TSLguhRNYtLe2TLwXk/b06158d7e96585beeb7662d288583b95/2026-10-15_12-07-55.png)
 *Subscription page*
 2. Take note of the **Next charge**date. This is when you will lose access to paid features once your subscription is cancelled.
 3. Select **Cancel subscription**.
@@ -48,7 +48,7 @@ To cancel an organization subscription you must be an [organization owner](https
 
 1. In the web app, open the Admin Console and go to **Billing**→ **Subscription**:
 
-![Organization subscription ](https://bitwarden.com/assets/7MT9lfZZDTOQOBmnrLGceN/1ac8c615153e35250d15ce3921148cfe/2024-12-04_10-33-12.png)
+![Organization subscription ](https://bitwarden.com/assets/7MT9lfZZDTOQOBmnrLGceN/a247756a43821053b56ee53850d838b6/2026-10-15_12-13-24.png)
 *Organization subscription *
 2. Take note of the **Subscription expiration**date. This is when your organization will lose access to [paid features](https://bitwarden.com/pricing/) once your subscription is cancelled.
 3. Scroll down and select **Cancel subscription**.

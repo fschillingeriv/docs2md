@@ -4,38 +4,38 @@ URL: https://bitwarden.com/help/reports/
 
 # Vault Health Reports
 
-Vault health reports can help you evaluate the security of your Bitwarden individual or organization vault. Reports, such as the Reused Passwords and Weak Passwords report, are run locally on your client. This allows offending items to be identified, without Bitwarden ever having access to unencrypted versions of this data.
+Vault health reports can help you evaluate the security of your Bitwarden individual or shared vault. Reports, such as the Reused Passwords and Weak Passwords report, are run locally on your client. This allows offending items to be identified without Bitwarden ever having access to unencrypted versions of this data.
 
 > [!NOTE] health report 
-> Most vault health reports are only available for premium users, including members of paid organizations (families, teams, or enterprise), but the [Data Breach report](https://bitwarden.com/help/reports/#data-breach-individual-vaults-only/) is free for all users.
+> Most vault health reports are only available for premium users, including members of paid plans (Families, Teams, or Enterprise), but the [Data Breach report](https://bitwarden.com/help/reports/#data-breach-individual-vaults-only/) is free for all users.
 
 ## View a report
 
-Individual vault reports scan items saved to your personal vault, as well as organization items that you have access to. Organization reports will scan items across your organization's collections and are accessible to owners and admins from the Admin Console. 
+Individual vault reports scan items saved to your personal vault, as well as shared items that you have access to. Organization-level reports will scan items across all shared items in a shared vault, and are accessible only to owners and admins from the Admin Console. 
 
 > [!TIP] Health reports in browser
 > You can also view the exposed, weak, and reused passwords [health reports in the browser extension](https://bitwarden.com/help/browser-extension-vault-health-reports/).
 
 #### Run an individual vault report
 
-Log in to the web app and select **Reports**from the left navigation. Then, select a report to run:
+Log in to the web app and select **Tools** → **Reports** from the navigation. Then, select a report to run:
 
-![Reports page](https://bitwarden.com/assets/JcoKvP7eLrZHUEKmjTqgc/0213680bf5546cfc7df498d9931c8d2f/2024-12-02_16-29-59.png)
+![Reports page](https://bitwarden.com/assets/JcoKvP7eLrZHUEKmjTqgc/42f4d2e7388ad8c7378e01877a4b024c/2026-10-14_11-57-57.png)
 *Reports page*
 
-#### Run an organization vault report
+#### Run organization-level vault reports
 
-Access organization vault reports from the Admin Console:
+Access organization-level vault reports from the Admin Console:
 
 1. Log in to the Bitwarden web app and open the Admin Console:
 
-![Product switcher](https://bitwarden.com/assets/2uxBDdQa6lu0IgIEfcwMPP/e3de3361749b6496155e25edcfdcf08b/2024-12-02_11-19-56.png)
-*Product switcher*
+![Switch between products](https://bitwarden.com/assets/2uxBDdQa6lu0IgIEfcwMPP/44c91811c096d159ede1222f550f4076/2026-10-05_10-53-05.png)
+*Switch between products*
 2. Navigate to **Reporting** → **Reports**.
 3. Select a report to run:
 
-![Organization reports ](https://bitwarden.com/assets/5POQmt3TrEgfFzRNwHancg/9a67882a07d8894747ebb5bc3bbdcaae/2024-12-02_16-31-14.png)
-*Organization reports *
+![Organization-level reports ](https://bitwarden.com/assets/5POQmt3TrEgfFzRNwHancg/27b72d13c791b473c9639eb4c6dc9438/2026-10-14_12-00-51.png)
+*Organization-level reports *
 
 ## Available reports
 
@@ -88,16 +88,13 @@ Once identified, set up 2FA using the `Instructions` hyperlink for each offendin
 
 ### Member Access
 
-The Member access report shows the total number of **Groups**, **Collections**, and **Items** each user can access:
+The Member access report shows the total number of **Groups**, **Shared folders**, and **Items** each user can access.
 
-![Member access report](https://bitwarden.com/assets/4oNfzpIcDwn2XjUgG0lPG3/a51bac815082055fdd6f47a40937b72d/2024-09-10_16-13-31.png)
-*Member access report*
-
-To locate a specific person, enter their email into the **Search members** field. Select the neighboring [sign-in] **Export icon** to download a `.csv` that details per member:
+To locate a specific person, enter their email into the **Search members** field. Select the neighboring ⬇️ **Export icon** to download a `.csv` that details per member:
 
 - Basic account details, including their **Name** and if **Two-Step Login** or **Account Recovery** is turned on
 - Their **Group** assignments
-- Which **Collections** they can access and at what [**Collection Permissions**](https://bitwarden.com/help/collection-permissions/) level
+- Which **Shared Folders** they can access and at what [**Shared Folder Permissions**](https://bitwarden.com/help/shared-folder-permissions/) level
 - The sum **Total Items** that the member can access
 
 > [!TIP] Member list export

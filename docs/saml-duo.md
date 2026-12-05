@@ -20,11 +20,13 @@ Configuration involves working simultaneously between the Bitwarden web app and 
 
 Log in to the Bitwarden web app and open the Admin Console using the product switcher:
 
-![Product switcher](https://bitwarden.com/assets/2uxBDdQa6lu0IgIEfcwMPP/e3de3361749b6496155e25edcfdcf08b/2024-12-02_11-19-56.png)
+![Switch between products](https://bitwarden.com/assets/2uxBDdQa6lu0IgIEfcwMPP/44c91811c096d159ede1222f550f4076/2026-10-05_10-53-05.png)
+*Switch between products*
 
-Open your organization's **Settings** → **Single sign-on** screen:
+Open the Admin Console's **Settings** → **Single sign-on** screen:
 
-![SAML 2.0 configuration ](https://bitwarden.com/assets/20720mRAluo6crSdTiYJrn/1175889d7f6ab42fe7614f34cdd1dcdd/2024-12-04_09-41-15.png)
+![Single sign-on setup](https://bitwarden.com/assets/20720mRAluo6crSdTiYJrn/bb401dd7f7f22823e78de95ef35169f1/2026-10-06_09-29-24.png)
+*Single sign-on setup*
 
 If you haven't already, create a unique **SSO identifier**for your organization and select **SAML**from the the **Type**dropdown. Keep this screen open for easy reference.
 
@@ -45,7 +47,7 @@ Select **Activate and Start Setup**for the newly created application:
 
 ![Duo Activation and Setup](https://bitwarden.com/assets/38UnzJq3P4zVvB8wHpK62W/ff109380215fc7d82c25c960eecd3ec3/2023-12-11_16-00-38.png)
 
-Complete the following steps and configurations on the Application configuration screen, some of which you will need to retrieve from the Bitwarden single sign-on screen:
+Complete the following steps and configurations on the Application configuration screen, some of which you will need to retrieve from the Admin Console's **Single sign-on** screen:
 
 ![DUO SAML Identity Provider Configuration](https://bitwarden.com/assets/5OMLBklde4cADIvmgypSxe/64f00b2c483c471a9a5ead8da8f982e5/2023-12-11_16-09-16.png)
 
@@ -63,8 +65,8 @@ Select the **Download certificate** button to download your X.509 Certificate, a
 
 | **Field** | **Description** |
 |------|------|
-| Entity ID | Set this field to the pre-generated **SP Entity ID**. This automatically-generated value can be copied from the organization's **Settings** → **Single sign-on** screen and will vary based on your setup. |
-| Assertion Consumer Service (ACS) URL | Set this field to the pre-generated **Assertion Consumer Service (ACS) URL**. This automatically-generated value can be copied from the organization's **Settings** → **Single sign-on** screen and will vary based on your setup. |
+| Entity ID | Set this field to the pre-generated **SP Entity ID**. This automatically-generated value can be copied from the Admin Console's **Settings** → **Single sign-on** screen and will vary based on your setup. |
+| Assertion Consumer Service (ACS) URL | Set this field to the pre-generated **Assertion Consumer Service (ACS) URL**. This automatically-generated value can be copied from the Admin Console's **Settings** → **Single sign-on** screen and will vary based on your setup. |
 | Service Provider Login URL | Set this field to the login URL from which users will access Bitwarden. For cloud-hosted customers, this is `https://vault.bitwarden.com/#/sso `or` https://vault.bitwarden.eu/#/sso.` For self-hosted instances, this is determined by your [configured server URL](https://bitwarden.com/help/install-on-premise/#configure-your-domain/), for example `https://your.domain.com/#/sso`. |
 
 ### SAML response
@@ -130,13 +132,14 @@ When you are done with the identity provider configuration, **Save** your work.
 
 ## Test the Configuration
 
-Once your configuration is complete, test it by navigating to [https://vault.bitwarden.com](https://vault.bitwarden.com), entering your email address and select the **Use single sign-on** button:
+Once your configuration is complete, test it by navigating to the Bitwarden login screen, entering your email address and selecting the **Use single sign-on** button:
 
-![Log in options screen](https://bitwarden.com/assets/3BdlHeogd42LEoG06qROyQ/c68021df4bf45d72e9d37b1fbf5a6040/login.png)
+![Log in to Bitwarden](https://bitwarden.com/assets/3BdlHeogd42LEoG06qROyQ/a9f5c45f187d73e9977289b848882ea3/2026-10-06_09-48-07.png)
+*Log in to Bitwarden*
 
-Enter the [configured organization identifier](https://bitwarden.com/help/saml-duo/#/) and select **Log In**. If your implementation is successfully configured, you will be redirected to your source IdP's login screen.
+Enter the [configured SSO identifier](https://bitwarden.com/help/saml-duo/#/) and select **Log In**. If your implementation is successfully configured, you will be redirected to your source IdP's login screen.
 
-After you authenticate with your IdP login and Duo Two-factor, enter your Bitwarden master password to decrypt your vault!
+After you authenticate with your IdP login and Duo Two-factor, enter your Bitwarden master password to decrypt your vault.
 
 > [!NOTE] SSO must be initiated from Bitwarden
 > Bitwarden does not support unsolicited responses, so initiating login from your IdP will result in an error. The SSO login flow must be initiated from Bitwarden.

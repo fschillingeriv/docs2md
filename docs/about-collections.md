@@ -6,7 +6,7 @@ URL: https://bitwarden.com/help/about-collections/
 
 Collections group together related logins, notes, cards, and identities for [secure sharing](https://bitwarden.com/help/sharing/) within an organization. Collections can be created and managed by any organization type. Collections are organization-equivalents to [folders](https://bitwarden.com/help/folders/), with a few key differences:
 
-- Organizations can define [access to collections](https://bitwarden.com/help/collection-permissions/), allowing users or [groups](https://bitwarden.com/help/about-groups/) to access only the items they need.
+- Organizations can define [access to collections](https://bitwarden.com/help/shared-folder-permissions/), allowing users or [groups](https://bitwarden.com/help/about-groups/) to access only the items they need.
 - Items stored in an organization's collections(s) do not belong to any individual user, but rather to the organization.
 - Organization-owned items **must** be included in at least one collection.
 
@@ -26,8 +26,8 @@ This only changes how your collection list appears in the filter column. Nested 
 
 ## Next steps
 
-- [Create a collection](https://bitwarden.com/help/create-collections/) that you can add shared items to.
+- [Create a collection](https://bitwarden.com/help/add-shared-folders/) that you can add shared items to.
 - [Share items with organization members](https://bitwarden.com/help/sharing/) through your new collection.
 - [Assign groups and members](https://bitwarden.com/help/assign-users-to-collections/) access to your new collection.
-- [Configure the permissions](https://bitwarden.com/help/collection-permissions/) your groups and members have to the collection.
+- [Configure the permissions](https://bitwarden.com/help/shared-folder-permissions/) your groups and members have to the collection.
 - [Configure collection management settings](https://bitwarden.com/help/collection-management/) for your organization.

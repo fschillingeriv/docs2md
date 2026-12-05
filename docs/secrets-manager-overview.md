@@ -38,7 +38,7 @@ Bitwarden is committed to building security-first products. Secrets Manager, lik
 
 Secrets Manager offers a web app, CLI, and SDK. In the future, more SDK libraries will be supported.
 
-### Web vault
+### Web app
 
 The [Secrets Manager web app](https://bitwarden.com/help/secrets-manager-quick-start/) is your home for setting up your secrets management infrastructure. You'll use it to add and organize secrets, create systems of permission to fit your needs, and generate access tokens for use by your applications.
 
@@ -54,7 +54,7 @@ The [Secrets Manager software development kit (SDK)](https://bitwarden.com/help/
 
 We're excited to be a part of your secrets management journey, and pleased that you'll be joining us in this new adventure. [Sign up for Secrets Manager today](https://bitwarden.com/products/secrets-manager/#secrets-manager-get-started/).
 
-Bitwarden offers Secrets Manager subscriptions for Free, Teams, and Enterprise organizations. If you have a Families plan and would like to use Bitwarden Secrets Manager, simply create a new Free organization and sign up for Secrets Manager following [these steps](https://bitwarden.com/help/secrets-manager-quick-start/).
+Bitwarden offers Secrets Manager subscriptions for Free, Teams, and Enterprise plans. If you have a Families plan and would like to use Bitwarden Secrets Manager, simply create a new Free shared vault and sign up for Secrets Manager following [these steps](https://bitwarden.com/help/secrets-manager-quick-start/).
 
 > [!TIP] SM Demo
 > For a deep dive into the product, check out the [on-demand Secrets Manager demo](https://bitwarden.com/resources/videos/bitwarden-secrets-manager-product-demo-replay/).

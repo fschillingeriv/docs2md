@@ -42,7 +42,7 @@ Bitwarden offers several two-step login methods for free, including:
 
 ### Premium methods
 
-For premium users (including members of paid organizations), Bitwarden offers several advanced two-step login methods:
+For premium users (including members of paid shared vaults), Bitwarden offers several advanced two-step login methods:
 
 | **Method** | **Setup instructions** |
 |------|------|
@@ -55,4 +55,4 @@ Did you know you can log in to the Bitwarden web app using a secondary device in
 
 ## Single sign-on
 
-If your organization uses [login with SSO](https://bitwarden.com/help/about-sso/), you can access your Bitwarden web app [using your federated SSO credentials](https://bitwarden.com/help/using-sso/).
+If you use [login with SSO](https://bitwarden.com/help/about-sso/), you can access your Bitwarden web app [using your federated SSO credentials](https://bitwarden.com/help/using-sso/).

@@ -55,7 +55,7 @@ Once onboarded, give individual members of your organization access to Secrets M
 
  - For organizations self-hosting, this step must be repeated in the self-hosted instance as well. 
 
-![Add Secrets Manager users](https://bitwarden.com/assets/3IBNL6FdndgPeuXa7m3rlP/fd04ec9951123e5a0ccd5fe4f04fa4de/2024-12-03_11-18-52.png)
+![Add Secrets Manager users](https://bitwarden.com/assets/3IBNL6FdndgPeuXa7m3rlP/fba7616f18f0fc388907dbd3fe32488e/2026-10-15_10-35-27.png)
 
 > [!TIP] SM access vs. assignments
 > Giving members access to Secrets Manager won't automatically give them access to stored projects or secrets. You'll need to [assign people or groups access to the projects](https://bitwarden.com/help/manage-your-secrets-org/#access-to-secrets-manager/) next.

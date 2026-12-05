@@ -6,16 +6,17 @@ URL: https://bitwarden.com/help/organization-renewal/
 
 Organization subscriptions renew automatically on an annual or monthly basis. Organization [owners](https://bitwarden.com/help/user-types-access-control/#default-roles/) can check the renewal date from the web app Admin Console by navigating to organization's **Billing** → **Subscription** screen:
 
-![Organization subscription ](https://bitwarden.com/assets/7MT9lfZZDTOQOBmnrLGceN/1ac8c615153e35250d15ce3921148cfe/2024-12-04_10-33-12.png)
+![Organization subscription ](https://bitwarden.com/assets/7MT9lfZZDTOQOBmnrLGceN/a247756a43821053b56ee53850d838b6/2026-10-15_12-13-24.png)
+*Organization subscription *
 
-As your renewal date approaches, we recommend confirming your [payment method](https://bitwarden.com/help/payment-methods/) is up-top-date by going to **Billing**→ **Payment method**. Learn how to [update your billing information](https://bitwarden.com/help/update-billing-info/#update-billing-for-organizations/).
+As your renewal date approaches, we recommend confirming your [payment method](https://bitwarden.com/help/payment-methods/) is up-top-date by going to **Billing**→ **Payment details**. Learn how to [update your billing information](https://bitwarden.com/help/update-billing-info/#update-billing-for-organizations/).
 
 > [!NOTE] Organization payment failure 
 > If we cannot process your payment method, or if you have cancelled your subscription, your organization will be disabled. Bitwarden cloud customers will have a seven day grace period between the expiration of your [license](https://bitwarden.com/help/licensing-on-premise/#organization-license/) and disabling of your organization. For **self-hosted customers**, there is a 60 day grace period. In either case, a disabled organization will result in the following:
 > 
 > **Organization-owned vault items**
 > 
-> [Owners](https://bitwarden.com/help/user-types-access-control/) will retain access to [shared vault items](https://bitwarden.com/help/sharing/), however all other users will lose access to these items. Organization vault items and existing [collections](https://bitwarden.com/help/about-shared-folders/) **will not be deleted**.
+> [Owners](https://bitwarden.com/help/user-types-access-control/) will retain access to [shared vault items](https://bitwarden.com/help/sharing/), however all other users will lose access to these items. Organization vault items and existing [shared folders](https://bitwarden.com/help/about-shared-folders/) **will not be deleted**.
 > 
 > **Organization members**
 > 

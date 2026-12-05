@@ -7,19 +7,19 @@ URL: https://bitwarden.com/help/about-send/
 Bitwarden Send is a tool to transmit sensitive text or files directly to anyone through secure, temporary links. Send can be used to transmit text up to 1,000 encrypted characters or files up to 500 MB (or 100 MB on mobile) and can be [shared with anyone](https://bitwarden.com/help/receive-send/) via text, email, or any preferred communication channel. 
 
 > [!NOTE] Remove Send policy
-> If you're a member of an organization that has turned off Send under the [Manage Send and share policy](https://bitwarden.com/help/policies/#manage-send-and-share/), your access to Sends is limited:
+> If you're a member of a shared vault that turned off Send under the [Manage Send and share policy](https://bitwarden.com/help/policies/#manage-send-and-share/), your access to Sends is limited:
 > 
 > - You cannot create new Sends or edit existing ones.
 > - You can view and delete Sends from the **Sends** page in all Bitwarden clients, except the web app.
 > - You cannot access the Sends page with the Bitwarden web app.
 > 
-> Using the Manage Send and share policy, organization owners and admins can also control which fields are unavailable when creating a new Send.
+> Using the Manage Send and share policy, Enterprise owners and admins can also control which fields are unavailable when creating a new Send.
 
 ## Accessing Send
 
 Sends are created, edited, managed, and deleted from the **Send** view in any Bitwarden app. Access the Send view from the primary navigation:
 
-![Send in the web app](https://bitwarden.com/assets/7umXxS0YG58NdB3vb4kwKo/c2a5f8ae8fa0bae6becb2e20e7f59390/2026-02-24_12-52-46.png)
+![Send in the web app](https://bitwarden.com/assets/7umXxS0YG58NdB3vb4kwKo/16710da0691c801d642ec0bcd325236e/Send_in_the_web_app.png)
 *Send in the web app*
 
 Each Send has a [configured lifespan](https://bitwarden.com/help/send-lifespan/) which allows you to monitor the Send. Your created Sends will display status icons when a lifespan-related event occurs:
@@ -61,7 +61,7 @@ You can protect the contents of your Send with several flexible privacy options:
 For text Sends, you can also optionally [require users to toggle visibility](https://bitwarden.com/help/send-privacy/#hide-text/) to prevent exposure to unintentional onlookers.
 
 > [!NOTE] Sends and Attachments utilize storage space
-> Attachments on individual vault items and all Sends use the individual storage space granted by premium subscriptions or organizations. Attachments on organization owned items use shared organizational storage space. Learn how to [add storage space](https://bitwarden.com/help/attachments/#add-storage-space/).
+> Attachments on individual vault items and all Sends use the individual storage space granted by premium or business subscriptions. Attachments on items located in shared vaults use the shared vault's collective storage space. Learn how to [add storage space](https://bitwarden.com/help/attachments/#add-storage-space/).
 
 ## Next steps
 
@@ -70,3 +70,4 @@ Now that you have learned the basics of Bitwarden Send, we recommend:
 - [Creating your first Send](https://bitwarden.com/help/create-send/)
 - [Go premium for file Sends](https://bitwarden.com/help/password-manager-plans/#premium-individual/)
 - For a more in-depth overview of send, see [Bitwarden Send - How it works](https://bitwarden.com/blog/bitwarden-send-how-it-works/).
+- Share vault items directly with [Share via link](https://bitwarden.com/help/sharing/#share-via-link/)

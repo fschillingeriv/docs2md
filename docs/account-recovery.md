@@ -12,7 +12,7 @@ Losing a master password,[ two-step login method](https://bitwarden.com/help/set
 1. An [administrator](https://bitwarden.com/help/account-recovery/#who-can-recover-accounts/) resets the member's master password, two-step login method, or both. Bitwarden then sends a recovery link to the member's account email.
 2. With the [emailed recovery link](https://bitwarden.com/help/my-account-was-recovered/), the member can then reset their master password and/or set up a new two-step login method.
 
-Account recovery only affects credentials configured within Bitwarden. It **does not bypass SSO** or any two-factor authentication configured with your IdP. If your organization [requires SSO authentication](https://bitwarden.com/help/policies/#require-single-sign-on-authentication/), members will still be required to use these methods to access their account after recovery.
+Account recovery only affects credentials configured within Bitwarden. It **does not bypass SSO** or any two-factor authentication configured with your IdP. If your shared vault [requires SSO authentication](https://bitwarden.com/help/policies/#require-single-sign-on-authentication/), members will still be required to use these methods to access their account after recovery.
 
 > [!WARNING] Account recovery not related to deleted accounts
 > Account recovery does not restore deleted accounts. [Deleting an account](https://bitwarden.com/help/delete-member-accounts/) is permanent and cannot be undone.
@@ -27,7 +27,7 @@ Account recovery only affects credentials configured within Bitwarden. It **does
 
 ## How it works
 
-When a member of the organization enrolls in account recovery, that user's [encryption key](https://bitwarden.com/help/account-encryption-key/) is encrypted with the organization's public key. The result is stored as the **Account Recovery Key**.
+When a member of the shared vault enrolls in account recovery, that user's [encryption key](https://bitwarden.com/help/account-encryption-key/) is encrypted with the organization's public key. The result is stored as the **Account Recovery Key**.
 
 When an recovery action is taken:
 

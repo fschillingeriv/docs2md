@@ -39,6 +39,22 @@ Some browsers, including Microsoft Edge and Safari, use default shortcuts that o
 - **Safari**: Update the [Mac keyboard shortcuts](https://support.apple.com/en-ca/guide/mac-help/mchlp2271/mac). You may need to reassign the shortcut for Show/Hide Sidebar so the [autofill shortcut](https://bitwarden.com/help/keyboard-shortcuts/#autofill/) works.
 - **Firefox**: Update the [shortcut settings for extensions](https://support.mozilla.org/en-US/kb/manage-extension-shortcuts-firefox).
 
+## Web app shortcuts
+
+Use the following keyboard shortcuts to search, filter, and act on items in the Bitwarden web app.
+
+| To do this | Press |
+|------|------|
+| Focus the vault search field. | `Ctrl/Cmd` + `F` |
+| Clear the search text in a filter menu. | `Esc` Press again to close the menu. |
+| Open the bulk actions bar. | `Ctrl/Cmd` + `B` |
+
+In the web app, `Ctrl/Cmd` + `F` focuses the vault search field instead of opening your browser's find-in-page tool. Browser find can't reach vault items that aren't currently displayed in the list, so vault search returns more complete results.
+
+A hint next to the search field shows which shortcut applies: `Ctrl/Cmd` + `F` when the field is empty, and `Esc` when it contains text.
+
+These shortcuts also work with non-Latin keyboard layouts, such as Cyrillic, Greek, and Arabic.
+
 ## Desktop app shortcuts
 
 Use the following keyboard shortcuts to navigate the Bitwarden desktop app with your keyboard.
@@ -48,11 +64,13 @@ Use the following keyboard shortcuts to navigate the Bitwarden desktop app with 
 | To do this | Press |
 |------|------|
 | Lock the vault. | `Ctrl/Cmd` + `L` |
+| Search the vault (places the cursor in the search field). | `Ctrl/Cmd` + `F` |
 | Open Bitwarden preferences. | `Ctrl/Cmd` + `,` |
 | Reload the Bitwarden desktop app. | `Ctrl/Cmd` + `Shift` + `R` |
 | Quit the Bitwarden desktop app. | `Ctrl/Cmd` + `Q` |
-| Place the cursor in the vault's search box. | `Ctrl/Cmd` + `F` |
 | Open the [Bitwarden generator](https://bitwarden.com/help/generator/). | `Ctrl/Cmd` + `G` |
+
+The desktop app handles `Ctrl/Cmd` + `F` through its own menu shortcut, so no shortcut hint is shown next to the search field.
 
 ### Edit items
 

@@ -4,7 +4,7 @@ URL: https://bitwarden.com/help/about-sso/
 
 # About Single Sign-On
 
-Using single sign-on (SSO), [Enterprise organizations](https://bitwarden.com/help/about-organizations/#types-of-organizations/) can leverage their existing Identity Provider (IdP) to authenticate members with Bitwarden. SSO for Enterprise organizations include:
+Using single sign-on (SSO), [Enterprise organizations](https://bitwarden.com/help/about-organizations/#types-of-organizations/) can leverage their existing Identity Provider (IdP) to authenticate members with Bitwarden. SSO for Enterprise includes:
 
 - [SAML 2.0](https://bitwarden.com/help/configure-sso-saml/) and [OIDC](https://bitwarden.com/help/configure-sso-oidc/) configuration options that support integration with a wide variety of IdPs.
 - An [enterprise policy](https://bitwarden.com/help/policies/#require-single-sign-on-authentication/) to optionally **require** non-administrative members to log in to Bitwarden with SSO.
@@ -26,3 +26,6 @@ If you're new to Bitwarden, [start a 14-day Enterprise free trial](https://bitwa
 2. Test the [member login experience](https://bitwarden.com/help/using-sso/) using master password decryption.
 3. Assess whether a different [member decryption options](https://bitwarden.com/help/sso-decryption-options/) would fit your implementation, and if so begin configuration of that decryption option.
 4. Provide information to members, based on the specifics of your implementation, about how to[ log in with SSO](https://bitwarden.com/help/using-sso/).
+
+> [!NOTE] Block domains with GPO
+> If your organization vault uses log in with SSO, don't save identity provder (IdP) credentials to your vault, because you need them in order to access Bitwarden. To stop Bitwarden from offering to save them, administrators can [block the extension on the IdP's domain](https://bitwarden.com/help/browserext-deploy/#block-the-extension-on-your-identity-provider/) for all managed users.

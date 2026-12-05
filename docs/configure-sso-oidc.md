@@ -10,10 +10,12 @@ Users who [authenticate their identity using SSO](https://bitwarden.com/help/usi
 
 1. Log in to the Bitwarden [web app](https://bitwarden.com/help/getting-started-webvault/) and open the Admin Console using the product switcher:
 
-![Product switcher](https://bitwarden.com/assets/2uxBDdQa6lu0IgIEfcwMPP/e3de3361749b6496155e25edcfdcf08b/2024-12-02_11-19-56.png)
+![Switch between products](https://bitwarden.com/assets/2uxBDdQa6lu0IgIEfcwMPP/44c91811c096d159ede1222f550f4076/2026-10-05_10-53-05.png)
+*Switch between products*
 2. Navigate to **Settings** → **Single sign-on**, and enter a unique **SSO Identifier** for your organization:
 
-![Enter an identifier ](https://bitwarden.com/assets/6pr4tqMnrLCvwDBMlba5x7/7ef7563f7017f58adffff5d15ac68512/2024-12-04_09-39-25.png)
+![Single sign-on setup](https://bitwarden.com/assets/20720mRAluo6crSdTiYJrn/bb401dd7f7f22823e78de95ef35169f1/2026-10-06_09-29-24.png)
+*Single sign-on setup*
 3. Proceed to **Step 2: Enable login with SSO**.
 
 > [!NOTE] Sharing organization identifier
@@ -23,9 +25,7 @@ Users who [authenticate their identity using SSO](https://bitwarden.com/help/usi
 
 Once you have your SSO identifier, you can proceed to enabling and configuring your integration. To enable login with SSO:
 
-1. On the **Settings** → **Single sign-on** view, check the **Allow SSO authentication** checkbox:
-
-![OIDC configuration](https://bitwarden.com/assets/51wSToXTHHVmBCrLrE8T0E/85aa432ea19eadf0195317f4f233e973/2024-12-04_09-41-46.png)
+1. On the **Settings** → **Single sign-on** view (see above), check the **Allow SSO authentication** checkbox.
 2. From the **Type** dropdown menu, select the **OpenID Connect** option. If you intend to use SAML instead, switch over the the [SAML Configuration guide](https://bitwarden.com/help/configure-sso-saml/).
 
 > [!TIP] Self-hosting, use alternative Member Decryption Options.

@@ -2,12 +2,12 @@
 URL: https://bitwarden.com/help/import-data/
 ---
 
-# Import to your Vault or Collections
+# Import to your Vaults
 
 Import logins and data from different password managers, other Bitwarden vaults, or [encrypted exports](https://bitwarden.com/help/encrypted-export/) to instantly transfer your information and skip manual entry. You can import data from any password management solution that allows exports.
 
 > [!TIP] Import to org instead of individual
-> This article covers importing to your own vault or [to a collection](https://bitwarden.com/help/import-data/#import-to-a-collection/) that you have access to. If you're administering an organization, you may need to [import to an organization](https://bitwarden.com/help/import-to-org/) instead.
+> This article covers importing to your own vault or to a [shared folder](https://bitwarden.com/help/about-shared-folders/) that you have access to. If you're an administrator of a shared vault, you may prefer to [import to a shared vault](https://bitwarden.com/help/import-to-shared-vault/) instead.
 
 ## Common password manager & file type imports
 
@@ -22,7 +22,7 @@ Bitwarden supports data imports from many common password management solutions, 
 
 [Additional file types](https://bitwarden.com/help/import-faqs/#q-what-file-formats-does-bitwarden-support-for-import/) from other password managers are compatible with Bitwarden. If your solution isn’t listed but can export data, edit the file to match a [supported format](https://bitwarden.com/help/condition-bitwarden-import/).
 
-## Import to your individual vault
+## Import to your vault
 
 Data can be imported to Bitwarden from the web app, browser extension, desktop app, and CLI. Data is [encrypted](https://bitwarden.com/help/what-encryption-is-used/) locally before being sent to the server for storage.
 
@@ -31,33 +31,33 @@ Data can be imported to Bitwarden from the web app, browser extension, desktop a
 > 
 > - Upload [file attachments](https://bitwarden.com/help/attachments/) to the new vault individually.
 > - Re-create [Sends](https://bitwarden.com/help/about-send/) in the new vault.
+> - Passkeys can be imported from [Bitwarden JSON export](https://bitwarden.com/help/export-your-data/#export-file-types/) or [Credential Exchange (CXP)](https://bitwarden.com/help/storing-passkeys/#export-and-import-passkeys/).
 
 ### Web app
 
 To import data to your Bitwarden vault:
 
-1. Select **Tools**.
-2. Select **Import**:
+1. Navigate to the **All items** view and select **Import**:
 
-![Import items](https://bitwarden.com/assets/1NbyPb9dN545ZqKGRZYB3x/e6b8f3f31aa82bb05cef12c5a5c4c193/2025-12-17_11-25-08.png)
+![Import items](https://bitwarden.com/assets/1NbyPb9dN545ZqKGRZYB3x/97c596088abbf87d2d281adba072b29e/2026-10-06_16-40-58.png)
 *Import items*
-3. From the **Vault** dropdown menu, select where to save the data:
+2. From the **Vault** dropdown menu, select where to save the data:
 
- - To save data in your personal vault, select **My vault**. (Optional) Choose an existing [**Folder**](https://bitwarden.com/help/folders/) to organize the imported items.
+ - To save data in your personal vault, select **My vault**. (*Optional*) Choose an existing [**folder**](https://bitwarden.com/help/folders/) to organize the imported items.
 
 > [!NOTE] Choosing a folder with a folder defined in the import.
 > If your data file contains folders from your previous password manager and you select a destination folder from the dropdown menu, the imported folders will be nested inside the folder you selected.
- - To save data in an organization's vault, select the organization's name. (Optional) Choose a [Collection](https://bitwarden.com/help/create-collections/) to organize the imported items and share with other members. (You can only choose a collection where you have [**can manage**](https://bitwarden.com/help/about-collections/#collections-permissions/) permission.)
-4. From the **File format** dropdown menu, select the [file format](https://bitwarden.com/help/import-faqs/#q-what-file-formats-does-bitwarden-support-for-import/) of your exported data.
-5. To enter your data, do one of the following:
+ - To save data in a shared vault, select the shared vault's name. (*Optional*) Choose a [shared folder](https://bitwarden.com/help/add-shared-folders/) to organize the imported items and share with other members. (You can only choose a shared folder for which you have [**Manage**](https://bitwarden.com/help/about-collections/#collections-permissions/) permission.)
+3. From the **File format** dropdown menu, select the [file format](https://bitwarden.com/help/import-faqs/#q-what-file-formats-does-bitwarden-support-for-import/) of your exported data.
+4. To enter your data, do one of the following:
 
- - Select **Choose File** and pick the exported file from your computer.
+ - Select **Choose file** and pick the exported file from your computer.
  - Copy and paste the contents of your exported file into the text box.
 
 > [!WARNING] Duplicative Imports
 > Importing does not check for duplicates. If you import the same file more than once or import items already in your vault, duplicate items will be created.
-6. Select **Import**. If you're importing a password-protected `.json `file, enter the password into the **Confirm vault import** window that appears.
-7. After your data is imported, delete the exported data file from your computer. This will protect you in the event your computer is compromised. If you're importing to Bitwarden from another password manager or browser, you may also want to delete data from that tool.
+5. Select **Import**. If you're importing a password-protected `.json `file, enter the password into the **Confirm vault import** window that appears.
+6. After your data is imported, delete the exported data file from your computer. This will protect you in the event your computer is compromised. If you're importing to Bitwarden from another password manager or browser, you may also want to delete data from that tool.
 
 ### Browser extension
 
@@ -68,13 +68,13 @@ To import data to your vault:
 3. Select **Import items**. A new window will appear**.**
 4. From the **Vault** dropdown menu, select where to save the data:
 
- - To save data in your personal vault, select **My vault**. (Optional) Choose an existing [**Folder**](https://bitwarden.com/help/folders/) to organize the imported items.
+ - To save data in your personal vault, select **My vault**. (*Optional*) Choose an existing [**folder**](https://bitwarden.com/help/folders/) to organize the imported items.
 
 > [!NOTE] Choosing a folder with a folder defined in the import.
 > If your data file contains folders from your previous password manager and you select a destination folder from the dropdown menu, the imported folders will be nested inside the folder you selected.
- - To save data in an organization's vault, select the organization's name. (Optional) Choose a [Collection](https://bitwarden.com/help/create-collections/) to organize the imported items and share with other members. (You can only choose a collection where you have [**can manage**](https://bitwarden.com/help/about-collections/#collections-permissions/) permission.)
+ - To save data in a shared vault, select the shared vault's name. (*Optional*) Choose a [shared folder](https://bitwarden.com/help/add-shared-folders/) to organize the imported items and share with other members. (You can only choose a shared folder for which you have [**Manage**](https://bitwarden.com/help/about-collections/#collections-permissions/) permission.)
 5. From the **File format** dropdown menu, select the [import file format](https://bitwarden.com/help/import-faqs/#q-what-file-formats-does-bitwarden-support-for-import/).
-6. Select **Choose File** and pick the file or copy and paste your file’s contents into the text box.
+6. Select **Choose file** and pick the file or copy and paste your file’s contents into the text box.
 
 > [!WARNING] Duplicative Imports
 > Importing does not check for duplicates. If you import the same file more than once or import items already in your vault, duplicate items will be created.
@@ -132,16 +132,19 @@ To import data using a mobile device with **Android 14+**:
 
 To import data to your vault:
 
-1. Select **Import** from the navigation menu.
+1. Navigate to the **All items** view and select **Import**:
+
+![Import from desktop](https://bitwarden.com/assets/6SMAerKWKmPG68LgXdQfii/c009aefa7d56c6929f78fadce905785e/2026-10-06_16-50-59.png)
+*Import from desktop*
 2. From the **Vault** dropdown menu, select where to save the data:
 
- - To save data in your personal vault, select **My vault**. (Optional) Choose an existing [**Folder**](https://bitwarden.com/help/folders/) to organize the imported items.
+ - To save data in your personal vault, select **My vault**. (*Optional*) Choose an existing [**folder**](https://bitwarden.com/help/folders/) to organize the imported items.
 
 > [!NOTE] Choosing a folder with a folder defined in the import.
 > If your data file contains folders from your previous password manager and you select a destination folder from the dropdown menu, the imported folders will be nested inside the folder you selected.
- - To save data in an organization's vault, select the organization's name. (Optional) Choose a [Collection](https://bitwarden.com/help/create-collections/) to organize the imported items and share with other members. (You can only choose a collection where you have [**can manage**](https://bitwarden.com/help/about-collections/#collections-permissions/) permission.)
+ - To save data in a shared vault, select the shared vault's name. (*Optional*) Choose a [shared folder](https://bitwarden.com/help/add-shared-folders/) to organize the imported items and share with other members. (You can only choose a shared folder for which you have [**Manage**](https://bitwarden.com/help/about-collections/#collections-permissions/) permission.)
 3. From the **File format** dropdown menu, select the [import file format](https://bitwarden.com/help/import-faqs/#q-what-file-formats-does-bitwarden-support-for-import/).
-4. Select **Choose File** and pick the file or copy and paste your file’s contents into the text box.
+4. Select **Choose file** and pick the file or copy and paste your file’s contents into the text box.
 
 > [!WARNING] Duplicative Imports
 > Importing does not check for duplicates. If you import the same file more than once or import items already in your vault, duplicate items will be created.
@@ -164,14 +167,14 @@ bw import <format> /Users/myaccount/Documents/mydata.csv
 
 After your data is imported, delete the exported data file from your computer. This will protect you in the event your computer is compromised. If you're importing to Bitwarden from another password manager or browser, you may also want to delete data from that tool.
 
-## Import to a collection
+## Import to a shared vault
 
-Import data to a [collection](https://bitwarden.com/help/create-collections/) to organize and share items with like your immediate teammates or family. If you're administering a Bitwarden organization, consider [importing data to an organization](https://bitwarden.com/help/import-to-org/) instead.
+Import data to a [shared folder](https://bitwarden.com/help/add-shared-folders/) to organize and share items with your teammates or family by selecting the **Vault** to import to choosing which shared folder to include the imported items in:
 
-When on the **Import** page, select your organization’s **Vault** and the **Collection**:
+![Import to a shared vault](https://bitwarden.com/assets/5i5K8TyWXdbpJLNlsfyd3v/8aee7eeb760348a3788e915e0d1c2c87/2026-11-13_13-37-49.png)
+*Import to a shared vault*
 
-![Import to a collection](https://bitwarden.com/assets/5i5K8TyWXdbpJLNlsfyd3v/ff5bd0dedb26341e355c8537faafee2e/2025-12-17_11-28-45.png)
-*Import to a collection*
+If you're an administrator of a shared vault, you may prefer to [import to a shared vault](https://bitwarden.com/help/import-to-shared-vault/) instead.
 
 ## Troubleshoot import errors
 
@@ -183,9 +186,9 @@ Imported files can contain up to:
 
 - 40,000 items
 - 2,000 folders
-- 2,000 collections
+- 2,000 shared folders
 - 7,000 item-folder relationships (For example, a single item in three folders is counted as three item-folder relationships.)
-- 80,000 item-collection relationships (For example, a single item in three collections is counted as three item-collection relationships.)
+- 80,000 item-shared folder relationships (For example, a single item in three shared folders is counted as three item-shared folder relationships.)
 
 If your file is too large, split it into smaller ones and import each separately.
 
@@ -213,17 +216,17 @@ To fix this error and upload your data:
 
 ### File contains unassigned items
 
-Organization users (not [admins or owners](https://bitwarden.com/help/user-types-access-control/#member-roles/)) must assign all imported credentials to at least one collection. There are two ways to fix this import error:
+Members of shared vaults (except members with the [admin or owne](https://bitwarden.com/help/user-types-access-control/#member-roles/) roles) must assign all imported credentials to at least one shared folder. There are two ways to fix this import error:
 
-- Assign an existing collection where you have the **Manage collection** permission.
-- Create a new collection for the unassigned items. [Customize your import file](https://bitwarden.com/help/condition-bitwarden-import/) by entering a new collection name. This will automatically create that collection and add the items to it.
+- Assign an existing shared folder where you have the **Manage** permission.
+- Create a new shared folder for the unassigned items. [Customize your import file](https://bitwarden.com/help/condition-bitwarden-import/) by entering a new shared folder name. This will automatically create that shared folder and add the items to it.
 
 > [!NOTE] File contains unassigned items error
-> To minimize this error, turn on the [Restrict collection creation to owners and admins setting](https://bitwarden.com/help/collection-management/#collection-management-settings/) to prevent users from creating collections.
+> To minimize this error, turn on the [Restrict shared folder creation to owners and admins setting](https://bitwarden.com/help/collection-management/#collection-management-settings/) to prevent members from creating shared folder.
 
-### Organization can only have a maximum of two collections
+### Shared vault can only have a maximum of two shared folders
 
-Free organizations can have up to two [collections](https://bitwarden.com/help/about-shared-folders/). If you try importing a file that specifies more than two collections, an import error will appear. There are a few options to correct this:
+Free 2-person shared vaults can have up to two [shared folders](https://bitwarden.com/help/about-shared-folders/). If you try importing a file that specifies more than two shared folders, an import error will appear. There are a few options to correct this:
 
-- If you are trying to import a `.csv` or `.json`, [edit the file](https://bitwarden.com/help/condition-bitwarden-import/) to remove the additional collections.
-- Upgrade your plan so you can create more collections and import your file as-is.
+- If you are trying to import a `.csv` or `.json`, [edit the file](https://bitwarden.com/help/condition-bitwarden-import/) to remove the additional shared folders.
+- Upgrade your plan so you can create more shared folders and import your file as-is.

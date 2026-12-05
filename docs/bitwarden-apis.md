@@ -8,7 +8,7 @@ Bitwarden currently offers two APIs with differing sets of functionality and use
 
 ## Public API
 
-The Bitwarden Public API provides organizations with a suite of tools for managing members, collections, groups, event logs, and policies.
+The Bitwarden Public API provides organizations with a suite of tools for managing members, shared folders, groups, event logs, and policies.
 
 The Public API is a RESTful API with predictable resource-oriented URLs, accepts JSON-encoded request bodies, returns JSON-encoded responses, and uses standard HTTP response codes, authentication, and verbs.
 

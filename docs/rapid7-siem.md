@@ -27,10 +27,11 @@ To start, you will need an account with Rapid7 with access to InsightConnect. Cr
 ![Bitwarden New Connection](https://bitwarden.com/assets/4iHermwAq1WYzraF6pnoK6/a3a841ef3c806242783236c034a80f25/new_connection.png)
 5. In a new tab or window, access your Bitwarden organization's **Client ID** and **Client Secret.** Log in to the Bitwarden web app and open the Admin Console using the product switcher:
 
-![Product switcher](https://bitwarden.com/assets/2uxBDdQa6lu0IgIEfcwMPP/e3de3361749b6496155e25edcfdcf08b/2024-12-02_11-19-56.png)
-6. Navigate to your organization's **Settings** → **Organization info** screen and select the **View API key**button. You will be asked to re-enter your master password in order to access your API key information.
+![Switch between products](https://bitwarden.com/assets/2uxBDdQa6lu0IgIEfcwMPP/44c91811c096d159ede1222f550f4076/2026-10-05_10-53-05.png)
+6. Navigate to the Admin Console's **Settings** → **Organization info** screen and select the **View API key**button. You will be asked to re-enter your master password in order to access your API key information.
 
-![Organization api info](https://bitwarden.com/assets/6gHjAyqgeqDj6UPT6agsBK/3a614e043cb3836a41bd68f226835e53/2024-12-04_09-51-07.png)
+![Organization API Key](https://bitwarden.com/assets/6gHjAyqgeqDj6UPT6agsBK/748afa97ebdfcde3cdeba06da96403e3/Organization_api_info.png)
+*Organization API Key*
 7. Copy the `client_id` and `client_secret` values. Return to the Create a Cloud Connection window:
 
  1. Paste the `client_id` value into the **Client ID** field.

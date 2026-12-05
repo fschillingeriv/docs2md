@@ -6,7 +6,7 @@ URL: https://bitwarden.com/help/self-host-an-organization/
 
 ## Step 1: Install and deploy your server
 
-Before you can self-host an organization, you'll need to install and deploy Bitwarden to your server. Bitwarden can be run, using Docker, on Linux and Windows machines. While there are a variety of methods for installing Bitwarden, including methods for offline or air-gapped environments, we recommend starting with one of these guides:
+Before you can self-host an organization vault, you'll need to install and deploy Bitwarden to your server. Bitwarden can be run, using Docker, on Linux and Windows machines. While there are a variety of methods for installing Bitwarden, including methods for offline or air-gapped environments, we recommend starting with one of these guides:
 
 - [Install and Deploy - Linux](https://bitwarden.com/help/install-on-premise-linux/)
 - [Install and Deploy - Windows](https://bitwarden.com/help/install-on-premise-windows/)
@@ -34,7 +34,7 @@ Once you've made changes to your environment variables, perform a `./bitwarden.s
 
 ### Start a cloud organization
 
-At this stage, you're ready to start your organization and port it over to your self-hosted server. For billing purposes, organizations must first be created in the Bitwarden cloud web vault ([https://vault.bitwarden.com](https://vault.bitwarden.com)). Follow [these instructions](https://bitwarden.com/help/about-organizations/#create-an-organization/) to create an organization.
+At this stage, you're ready to start your organization vault and port it over to your self-hosted server. For billing purposes, organizations must first be created in the Bitwarden cloud web vault ([https://vault.bitwarden.com](https://vault.bitwarden.com)). Follow [these instructions](https://bitwarden.com/help/about-organizations/#create-an-organization/) to create an organization vault.
 
 ### Start a self-hosted organization
 
@@ -48,7 +48,7 @@ Next, setup your self-hosted organization for billing and license sync from your
 
 - Enabling easier license updating when you change your [organization's seat count](https://bitwarden.com/help/manage-subscription-seats-in-your-organization/#self-hosted-billing/).
 - Enabling easier license updating when your subscription comes to its renewal date.
-- Unlocking [sponsored Families organizations](https://bitwarden.com/help/families-for-enterprise/) for members of Enterprise organizations.
+- Unlocking [sponsored Families organization vaults](https://bitwarden.com/help/families-for-enterprise/) for members of Enterprise organizations.
 
 Follow [these instructions](https://bitwarden.com/help/licensing-on-premise/#update-a-renewed-organization-license/) to setup billing and license sync for your organization.
 
@@ -63,7 +63,7 @@ You're now ready to start administering your self-hosted organization! Here's ho
 
 ### Invite your admin team
 
-Every all-star organization needs an all-star admin team. Start inviting high-privileged members who can help you build a foundation for secure credential sharing with Bitwarden. If you’re building an Enterprise organization, you can give members [highly-flexible custom permissions to fit your needs](https://bitwarden.com/help/user-types-access-control/#custom-role/).
+Every all-star organization vault needs an all-star admin team. Start inviting high-privileged members who can help you build a foundation for secure credential sharing with Bitwarden. If you’re building an Enterprise vault, you can give members [highly-flexible custom permissions to fit your needs](https://bitwarden.com/help/user-types-access-control/#custom-role/).
 
 For protective redundancy, we recommend including at least one other **organization owner**in [your newly-formed admin team](https://bitwarden.com/help/managing-users/#add-new-members/).
 
@@ -73,11 +73,11 @@ Your business has unique security needs. Use policies to build a consistent depl
 
 ### Import your data
 
-Is your business coming to Bitwarden from another password manager? Good news! You can import that data directly to your organization to [avoid a painful day of copy-and-pasting](https://bitwarden.com/help/import-to-org/). 
+Is your business coming to Bitwarden from another password manager? Good news! You can import that data directly to your organization to [avoid a painful day of copy-and-pasting](https://bitwarden.com/help/import-to-shared-vault/). 
 
-### Build groups & collections
+### Build groups & shared folders
 
-Once you've got items in your vault, it's a good time to set up collections and groups to ensure that the *right *users have access to the *right *credentials. Every organization is different, but here are some tips to help you [get started with collections](https://bitwarden.com/help/about-collections/#using-collections/) and [get started with groups](https://bitwarden.com/help/about-groups/#using-groups/).
+Once you've got items in your vault, it's a good time to set up shared folders and groups to ensure that the *right *users have access to the *right *credentials. Every organization is different, but here are some tips to help you [get started with shared folders](https://bitwarden.com/help/about-collections/#using-collections/) and [get started with groups](https://bitwarden.com/help/about-groups/#using-groups/).
 
 ### Invite your team
 
@@ -87,7 +87,7 @@ It's finally time to start inviting users! If you use an identity provider or di
 
 ### Invite your admin team
 
-Every all-star organization needs an all-star admin team. Start inviting high-privileged members who can help you build a foundation for secure secret sharing with Bitwarden.
+Every all-star organization vault needs an all-star admin team. Start inviting high-privileged members who can help you build a foundation for secure secret sharing with Bitwarden.
 
 For protective redundancy, we recommend including at least one other **organization owner**in [your newly-formed admin team](https://bitwarden.com/help/manage-your-secrets-org/#member-roles/).
 

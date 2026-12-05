@@ -13,7 +13,8 @@ Access tokens are never stored in Bitwarden databases and cannot be retrieved, s
 1. Select **Machine accounts**from the navigation.
 2. Select the machine account to create an access token for, and open the **Access tokens** tab:
 
-![Create access token](https://bitwarden.com/assets/6EINDaXiPQp9qQcO6q1zt5/259e6c2c6e91e0df63c83d03a89ac4a2/2024-12-03_11-31-26.png)
+![Create access token](https://bitwarden.com/assets/6EINDaXiPQp9qQcO6q1zt5/83777aa19c642f362ca85a306ad1543f/2026-10-15_10-57-35.png)
+*Create access token*
 3. Select the **Create access token**button.
 4. On the Create Access Token window, provide:
 
@@ -22,7 +23,8 @@ Access tokens are never stored in Bitwarden databases and cannot be retrieved, s
 5. Select the **Create access token**button when you're finished configuring the token.
 6. A window will appear printing your access token to the screen. Save your token somewhere safe before closing this window, as your token **will not be stored and cannot be retrieved later**:
 
-![Access token example](https://bitwarden.com/assets/3QfpdSQai2hFrWGdGSlQRN/a5a5483cfbbbf690a8436043be58cea7/2024-12-03_11-32-26.png)
+![Access token example](https://bitwarden.com/assets/3QfpdSQai2hFrWGdGSlQRN/1c942d4bee1443de72ce8b124513eae5/2026-10-15_10-58-05.png)
+*Access token example*
 
 This access token is the authentication vehicle through which you'll be able to script secret injection and editing by your machines and applications. 
 
@@ -52,4 +54,5 @@ At any time, you can revoke an access token. Revoking a token immediately preven
 1. Select **Machine accounts**from the navigation, and open the **Access tokens**tab.
 2. For the access token you want to revoke, use the (⋮ ) options menu to select **Revoke access token**:
 
-![Revoke access token](https://bitwarden.com/assets/1rujDBqHJ6lYy26kqmTZw4/38b09b908992c91639a49012adbec93c/2024-12-03_13-40-17.png)
+![Revoke access token](https://bitwarden.com/assets/1rujDBqHJ6lYy26kqmTZw4/4c706d313a8e60ae3b871e1137c1c93b/2026-10-15_11-41-48.png)
+*Revoke access token*

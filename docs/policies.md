@@ -7,7 +7,7 @@ URL: https://bitwarden.com/help/policies/
 Enterprise policies allow Enterprise organizations to enforce security rules and default settings for all members, like mandating the use of a two-step login.
 
 > [!TIP] Suggest collection settings
-> Owners choose who can create, manage, or delete collections across an organization from [collection settings](https://bitwarden.com/help/collection-management/).
+> Owners choose who can create, manage, or delete shared folders across an organization from [shared folder settings](https://bitwarden.com/help/shared-folder-settings/).
 
 ## Set Enterprise policies
 
@@ -21,8 +21,8 @@ Owners and admins can configure Enterprise policies. Enterprise policies are app
 3. Select **Policies**.
 4. Select the name of the policy you want to change:
 
-![Set Enterprise policies](https://bitwarden.com/assets/2flohk6BsRKvazjztwvzsJ/66bdf4f937a1d37646207c79e6ec24be/Set_Enterprise_policies.png)
-*Set Enterprise policies*
+![Set policies](https://bitwarden.com/assets/2flohk6BsRKvazjztwvzsJ/e41b013af3567a47e42facaeae6381f3/2026-10-14_14-30-45.png)
+*Set policies*
 5. Check or uncheck **Turn on**.
 6. (Optional) If more options appear, configure them.
 7. Select **Save**.
@@ -86,7 +86,7 @@ Turn on the **Remove export**policy to prohibit members of your organization fro
 
 In the web app and CLI, a message is displayed to users indicating that a policy is affecting their options. In other clients, the option will simply be disabled:
 
-![Vault export removed](https://bitwarden.com/assets/5E2871D2vZBzveBmVyv9lO/b89f979980566dda40928db1ce450507/2024-10-14_08-50-45.png)
+![Vault export removed](https://bitwarden.com/assets/5E2871D2vZBzveBmVyv9lO/987d4cf2a6841af4c7084f313465018f/2026-10-14_14-46-37.png)
 *Vault export removed*
 
 ## Authentication
@@ -289,7 +289,7 @@ Turn on the **Automatic user confirmation** policy to automatically confirm memb
 
 Turn on the **Vault banner** policy to share important messages with your organization's members, such as system announcements or security reminders. The banner appears at the top of the vault in the web app, browser extension, and desktop app:
 
-![Vault banner](https://bitwarden.com/assets/7y6HtjE0nXjfQc11xR1Lf4/659399cb76287cbd359313bdc96cc9b7/b31491d1-7e1d-4b0b-945d-cf5a05ef80a2.png)
+![Vault banner](https://bitwarden.com/assets/7y6HtjE0nXjfQc11xR1Lf4/350d4976d4bcac1e725391179aa38ea1/2026-10-14_14-50-59.png)
 
 To create a banner:
 

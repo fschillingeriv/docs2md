@@ -5,12 +5,12 @@ URL: https://bitwarden.com/help/attachments/
 # File Attachments
 
 > [!NOTE] Attachments only available if you're paying
-> File attachments are available for Premium users and members of paid [organizations](https://bitwarden.com/help/about-organizations/). These upgraded plans include 5GB of encrypted storage for file attachments per user. [More storage](https://bitwarden.com/help/attachments/#add-storage-space/) can be purchased in 1GB increments.
+> File attachments are available for Premium users and members of paid [plans](https://bitwarden.com/help/about-organizations/). These upgraded plans include 5GB of encrypted storage for file attachments per user. [More storage](https://bitwarden.com/help/attachments/#add-storage-space/) can be purchased in 1GB increments.
 
 Files can be attached to any vault item, including [shared](https://bitwarden.com/help/sharing/) vault items, from any Bitwarden app. A file of any type that's 500 MB or smaller (100 MB or smaller, if uploading from mobile) can be attached to an item and up to 5 GB of total attachments (unless more storage is added) can be uploaded per account. Attachments are encrypted and decrypted locally, meaning no unencrypted attachment data is transported over the internet or stored by the server.
 
 > [!NOTE] Sends and Attachments utilize storage space
-> Attachments on individual vault items and all Sends use the individual storage space granted by premium subscriptions or organizations. Attachments on organization owned items use shared organizational storage space. Learn how to [add storage space](https://bitwarden.com/help/attachments/#add-storage-space/).
+> Attachments on individual vault items and all Sends use the individual storage space granted by premium or business subscriptions. Attachments on items located in shared vaults use the shared vault's collective storage space. Learn how to [add storage space](https://bitwarden.com/help/attachments/#add-storage-space/).
 
 ## Upload an attachment
 
@@ -100,10 +100,10 @@ To create an export that includes attachments:
 
 To export your attachments from the web app:
 
-1. Select **Tools** → **Export**from the navigation:
+1. Select **My vault** and then **Settings** → **Export**from the navigation:
 
-![Export items](https://bitwarden.com/assets/5PUGzasNsQnABG9gtso4o3/4e4880193ff45c22f0474c129e68e4e3/2025-12-17_11-43-59.png)
-*Export items*
+![Export vault items](https://bitwarden.com/assets/5PUGzasNsQnABG9gtso4o3/100b56341aac43f95f9730f03d94320f/2026-10-07_13-15-11.png)
+*Export vault items*
 2. From the **File format** dropdown, select `.zip (with attachments)`. Currently, attachments can only be exported from your individual vault.
 3. Select **Export**. You will need to confirm your permission to do this using your master password or an email verification code.
 
@@ -114,9 +114,9 @@ Your export file will be sent to your Downloads folder or wherever your web brow
 To export your attachments from the browser extension:
 
 1. Open the **Settings** tab.
-2. Select **Vault options** and then **Export vault**.
+2. Select **Vault options** and then choose **My vault** from the **Export from** dropdown.
 3. From the **File format** dropdown, select `.zip (with attachments)`. Currently, attachments can only be exported from your individual vault.
-4. Select **Export vault** button to finish. You will need to confirm your permission to do this using your master password or an email verification code.
+4. Select **Export**button to finish. You will need to confirm your permission to do this using your master password or an email verification code.
 
 Your export file will be sent to your Downloads folder or wherever your web browser is set to download files to.
 
@@ -124,9 +124,10 @@ Your export file will be sent to your Downloads folder or wherever your web brow
 
 To export your attachments from the desktop app:
 
-1. From the menu bar, navigate to **File** → **Export vault**.
-2. From the **File Format** dropdown, select `.zip (with attachments)`. Currently, attachments can only be exported from your individual vault.
-3. Select **Export vault**. You will need to confirm your permission to do this using your master password or an email verification code.
+1. From the menu bar, navigate to **File** → **Export**.
+2. From the **Export from** dropdown, select **My vault**.
+3. From the **File Format** dropdown, select `.zip (with attachments)`. Currently, attachments can only be exported from your individual vault.
+4. Once you are finished, select **Export**. You will need to confirm your permission to do this using your master password or an email verification code.
 
 Your export file will be sent to your Downloads folder or wherever your web browser is set to download files to.
 
@@ -197,7 +198,7 @@ For more information, please refer to the Bitwarden [CLI documentation](https://
 
 ## Add storage space
 
-Paid users and members of paid [organizations](https://bitwarden.com/help/about-organizations/) have 5GB of encrypted storage for file attachments. Individuals and organizations can purchase additional storage space by completing the following steps:
+All paid users, including members of [shared vaults](https://bitwarden.com/help/about-organizations/) have 5GB of encrypted storage for file attachments. Additional storage space can be purchased for individual and shared vaults by completing the following steps:
 
 > [!NOTE] Adding Storage Billing Impact
 > Adding storage space will adjust your billing totals and immediately charge your payment method. The first charge will be prorated for the remainder of the current billing cycle.
@@ -207,30 +208,27 @@ Paid users and members of paid [organizations](https://bitwarden.com/help/about-
 To add storage space in your individual vault:
 
 1. In the Bitwarden web app, navigate to**Settings**→ **Subscription.**
-2. In the Storage section, select the **Add Storage** button:
-
-![Add storage to individual vault](https://bitwarden.com/assets/113yhHwt2fIgkjWjmPgCa4/f3df4d33206d35873c92266a546a9ed6/Add_storage_to_individual_vault.png)
-*Add storage to individual vault*
+2. In the Storage section, select the **Add Storage** button.
 3. Using the counter, choose the number of **GB of Storage to Add** and select **Submit**.
 
-### Organization
+### Shared
 
-To add storage space in your organization vault:
+To add storage space in your shared vault:
 
 1. In the Bitwarden web app, Open the Admin Console using the product switcher:
 
-![Product switcher](https://bitwarden.com/assets/2uxBDdQa6lu0IgIEfcwMPP/e3de3361749b6496155e25edcfdcf08b/2024-12-02_11-19-56.png)
-*Product switcher*
+![Switch between products](https://bitwarden.com/assets/2uxBDdQa6lu0IgIEfcwMPP/44c91811c096d159ede1222f550f4076/2026-10-05_10-53-05.png)
+*Switch between products*
 2. From the navigation, select **Billing**→ **Subscription**.
 3. In the Manage subscription section, select the **Add Storage** button:
 
-![Add storage to organization vault](https://bitwarden.com/assets/6tMMQEzEKXIRSa9fIUXuoh/3d9f81b717d3cee9681f1feda97d1b91/2024-12-02_15-28-55.png)
+![Add storage to organization vault](https://bitwarden.com/assets/6tMMQEzEKXIRSa9fIUXuoh/7b0f2e8e9ea6dc08fc24bba1ede100f9/Add_storage_to_organization_vault.png)
 *Add storage to organization vault*
 4. Using the counter, choose the number of **GB of Storage to Add** and select **Submit**.
 
 ### Self-hosted
 
-While attachment storage is still tied to being a paid user or member of an organization when self-hosted, the **amount of storage** space is only limited by how much space is available on the volume that contains your attachments directory, with an upward limit of 10 TB (10240 GB). Users and admins **do not** need to change any values to increase that limit.
+While attachment storage is still tied to being a paid user or member of a paid organization when self-hosted, the **amount of storage** space is only limited by how much space is available on the volume that contains your attachments directory, with an upward limit of 10 TB (10240 GB). Users and admins **do not** need to change any values to increase that limit.
 
 ## Fixing old attachments
 

@@ -21,7 +21,7 @@ Use this checklist to help drive adoption, ensuring ongoing engagement of Bitwar
 
 - [Customer activation kit](https://bitwarden.com/help/customer-activation-kit/)
 - [Bitwarden posters](https://bitwarden.com/resources/bitwarden-posters/)
-- [Bitwarden brand materials](https://bitwarden.com/brand/)
+- [Bitwarden brand materials](https://bitwarden.com/brand-old/)
 - [Onboarding email templates](https://bitwarden.com/help/customer-success-hub/)
 
 ## Training and enablement

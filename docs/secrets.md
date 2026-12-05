@@ -21,7 +21,7 @@ To create a new secret:
 
 1. Use the **New** dropdown to select **Secret**:
 
-![Create a secret](https://bitwarden.com/assets/3uEcZ7G5L2TJM4QgMmFZ4H/24d73aa7121de9c77383f51de618db02/2024-12-03_11-29-17.png)
+![Add a secret](https://bitwarden.com/assets/3uEcZ7G5L2TJM4QgMmFZ4H/4192e22ff77d72bde918a13e02771b28/2026-10-15_10-50-01.png)
 2. On the New Secret window's top-most section, enter a **Name**and **Value**. Adding **Notes**is optional.
 3. Within **Project**, pick an existing [project to associate with the secret](https://bitwarden.com/help/secrets/#add-secrets-to-a-project/) or create a new project to that will include the secret. Each secret can only be associated with a single project at a time.
 4. Optionally, use the **People** and **Machine accounts** tabs to grant people or machine accounts direct access to the secret.

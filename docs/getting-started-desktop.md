@@ -6,9 +6,9 @@ URL: https://bitwarden.com/help/getting-started-desktop/
 
 The Bitwarden desktop app brings a full vault experience straight out of your browser and into your desktop. The desktop app supports up to five logged-in accounts at a time, making it easy to switch between personal and work accounts at any moment ([learn more](https://bitwarden.com/help/account-switching/)).
 
-In the 🔒 **My** **Vault** view, you can browse all your items, including items owned by an organization that you are a member of. Use the Vaults dropdown to filter for items in **All Vaults**, **My Vault,**and any organization vaults.
+In the **All** I**tems** view, you can browse all your items, including items shared with you from a shared vault that you are a member of. Use **Vaults**list in the navigation to select **All items**, **My vault,**and any shared vaults.
 
-![Password Manager on desktop](https://bitwarden.com/assets/79qrrbQ4Oi7ZGUnSrE3VpZ/9e8a86298c65c028e9280a36d0bcb99f/2026-01-28_09-42-19.png)
+![Password Manager on desktop](https://bitwarden.com/assets/79qrrbQ4Oi7ZGUnSrE3VpZ/348ecc7e1c40647e07736a8d312d7868/2026-11-09_13-25-38.png)
 *Password Manager on desktop*
 
 ## First steps
@@ -19,14 +19,14 @@ Let's start your desktop app journey by adding a new login item to your vault an
 
 [Folders](https://bitwarden.com/help/folders/) are a great way to make sure you can always find vault items when you need to use them. To create a folder:
 
-1. In the first column of the desktop app, select + **Add** next to **Folders**.
+1. In the desktop app, select + **Add** and choose **Folder**.
 2. Give your folder a name (for example `Social Media`) and select [save] **Save.**
 
 ### Add a login
 
 Now, let's add a login to your new folder. To create a new login item:
 
-1. In the middle column, select + **Add**. An Add Item panel will be displayed in the third column.
+1. Select + **Add**. An Add Item panel will be displayed in the third column.
 2. Choose which type of item to create (in this case, select **Login**).
 3. Enter the basic information for this login. For now, give the item:
 
@@ -36,7 +36,8 @@ Now, let's add a login to your new folder. To create a new login item:
 4. Select the + **New URI**button and enter the URL where you log in to the account (for example, `https://x.com/i/flow/login`).
 
 ![X.com Login URI](https://bitwarden.com/assets/5jf74Y0xH5LXouxuBLfER0/02aca3fb33feb85d0a05ecbd06e00ba5/x.comlogin_close_up.png)
-5. Select a folder from the Folder dropdown. If you are following our example, choose the Social Media folder we just created!
+*X.com Login URI*
+5. Select a folder from the **My folders** dropdown. If you are following our example, choose the Social Media folder we just created!
 6. Nice work! Select [save] **Save**to finish.
 
 > [!TIP] Import from desktop app
@@ -64,7 +65,7 @@ Do you have multiple Bitwarden accounts, perhaps one for personal use and one fo
 
 To login to an additional account, select the currently logged-in account from the top-right of the desktop app and select + **Add Account:**
 
-![Switch accounts on desktop](https://bitwarden.com/assets/7fpUmakpNIByzoWQa1cU8L/bd9e35756805bba8bd35bc43c7630aaf/2026-04-23_09-27-28.png)
+![Switch accounts on desktop](https://bitwarden.com/assets/7fpUmakpNIByzoWQa1cU8L/9c8cda2c8b1aaf32991475dc57af6d90/2026-10-05_10-11-28.png)
 *Switch accounts on desktop*
 
 Once you log in to your second account, you can quickly swap between them from the same menu, which will also show the current status of each account's vault (*locked *or *unlocked*). If you log out of one of these accounts, it will be removed from this list.
@@ -169,12 +170,7 @@ One of the most popular desktop app settings is [unlock with biometrics](https:/
 *Unlock with system authentication*
 
 Check the **Unlock with system authentication**checkbox to proceed. You machine will prompt you to input your verification to confirm.
-3. Once enabled, use **Unlock with system authentication** button on the unlock screen to unlock your vault.
-
-![Unlock vault system authentication](https://bitwarden.com/assets/6UIFh90LrxZzgrbacuMw3o/ef9b39a24775d098f1ad9825094206f0/Aug_15_Screenshot_from_Bitwarden__1_.png)
-*Unlock vault system authentication*
-
-Security settings are set per-account, so if you want to enable biometric unlock for another account you'll need to go through these steps again!
+3. Once enabled, use **Unlock with system authentication** button on the unlock screen to unlock your vault. Security settings are set per-account, so if you want to enable biometric unlock for another account you'll need to go through these steps again!
 
 ### Start Bitwarden automatically
 

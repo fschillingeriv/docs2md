@@ -48,8 +48,8 @@ Once you have your **HTTP Event Collector URL** and **HTTP Event Collector Token
 2. In the Admin Console, go to **Integrations** → **Event management.**
 3. Find the **Blumira** card and select **Connect**:
 
-![Connect to Blumira from Bitwarden](https://bitwarden.com/assets/21ppzLWsQU55qNt44Hf2sN/8630153cae92e04e5c15babb1c2e010d/2026-05-20_10-14-45.png)
-*Connect to Blumira from Bitwarden*
+![Admin Console, Event Management](https://bitwarden.com/assets/1eVEp2giglyZSo8X4tBQ0E/6a322073a03aebf00c21be4aaa5bbe23/2026-10-16_11-27-19.png)
+*Admin Console, Event Management*
 4. Enter your **HTTP Event Collector URL** and **HTTP Event Collector Token**.
 5. Select **Save**.
 

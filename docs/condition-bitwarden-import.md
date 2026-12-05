@@ -6,7 +6,7 @@ URL: https://bitwarden.com/help/condition-bitwarden-import/
 
 This article describes how to format` .csv` and `.json` files for importing into Bitwarden. The formats are identical to [Bitwarden vault exports](https://bitwarden.com/help/export-your-data/). To select a file type and format, determine the destination vault and which item types you need to import:
 
-- Format your file based on whether you're importing to an [individual](https://bitwarden.com/help/import-data/#import-to-your-individual-vault/) or [organization vault](https://bitwarden.com/help/import-to-org/#import-to-an-organization-vault/).
+- Format your file based on whether you're importing to an [individual vault](https://bitwarden.com/help/import-data/#import-to-your-individual-vault/) or [shared vault](https://bitwarden.com/help/import-to-org/#import-to-an-organization-vault/).
 - Bitwarden `.csv` files only include logins and secure notes. If you need to also handle identities and cards, use a `.json` file.
 
 > [!NOTE] Items not imported
@@ -14,6 +14,7 @@ This article describes how to format` .csv` and `.json` files for importing into
 > 
 > - Upload [file attachments](https://bitwarden.com/help/attachments/) to the new vault individually.
 > - Re-create [Sends](https://bitwarden.com/help/about-send/) in the new vault.
+> - Passkeys can be imported from [Bitwarden JSON export](https://bitwarden.com/help/export-your-data/#export-file-types/) or [Credential Exchange (CXP)](https://bitwarden.com/help/storing-passkeys/#export-and-import-passkeys/).
 
 > [!NOTE] import files case sensitive
 > Headers and field names are case-sensitive in `.csv` and `.json` import files, respectively. For example, `Login_Username` will **not** be recognized the same as `login_username`, and will result in an import error. Match the casing shown in the examples on this page exactly.
@@ -42,7 +43,7 @@ Social,1,login,Twitter,,,0,twitter.com,me@example.com,password123,
 
 When importing this file, select **Bitwarden (csv)** as your file format.
 
-### .csv for organization
+### .csv for shared vault
 
 ⬇️ [Download sample csv](https://bitwarden.com/assets/YYnGrBJO8O5Xv2O0dFW9Z/6de667ded7567da41dcdf4af5186311a/bitwarden_export_org.csv)
 
@@ -62,8 +63,8 @@ collections,type,name,notes,fields,reprompt,login_uri,login_username,login_passw
 "Finance",note,My Note,"This is a secure note.",,0,,,
 ```
 
-> [!TIP] Conditioning nested collections into a .csv
-> If you're conditioning a `.csv` with nested collections, create dedicated entries for **each collection that does not have an an item in it**, for example:
+> [!TIP] Conditioning nested shared folders into a .csv
+> If you're conditioning a `.csv` with [nested shared folders](https://bitwarden.com/help/about-shared-folders/#nesting-shared-folders/) (`collections` in the file format), create dedicated entries for **each shared folder that does not have an item in it**, for example:
 > 
 > 
 > ```bash
@@ -143,7 +144,7 @@ Create a UTF-8 encoded plaintext file in the following format:
 
 When importing this file, select **Bitwarden (json)** as your file format.
 
-### .json for organization
+### .json for shared vault
 
 ⬇️ [Download sample json](https://bitwarden.com/assets/2Pui1E5uLs2FSw6GhO6pdU/141c68c6ad63ea8f395067c02592ddbc/organization.json)
 
@@ -201,14 +202,14 @@ Create a UTF-8 encoded plaintext file in the following format:
 
 When importing this file, select **Bitwarden (json)** as your file format.
 
-### Import to existing collections
+### Import to existing shared folders
 
-By conditioning your organization .`json` file appropriately, you can import new login items to pre-existing [collections](https://bitwarden.com/help/about-shared-folders/). 
+By conditioning your shared vault .`json` file appropriately, you can import new login items to pre-existing [shared folders](https://bitwarden.com/help/about-shared-folders/). 
 
-The following example demonstrates the proper format for importing a single item into a pre-existing collection. Note that you will need to:
+The following example demonstrates the proper format for importing a single item into a pre-existing shared folder. Note that you will need to:
 
-- Obtain organization and collection IDs. These can be obtained by navigating to the collection in your web app and pulling them from the address bar (e.g. `https://vault.bitwarden.com/#/organizations/<organizationId>/vault?collectionId=<collectionId>`).
-- Define a `"collections": []` array that contains data for the pre-existing collection, including organization and collection IDs (see above) as well as its name. As long as these 3 data points match, a new collection will not be created on import and instead items in the file will be imported to the pre-existing collection.
+- Obtain organization and shared folder IDs (`collectionId` in the file format). These can be obtained by navigating to the shared folder in your web app and pulling them from the address bar (e.g. `https://vault.bitwarden.com/#/organizations/<organizationId>/vault?collectionId=<collectionId>`).
+- Define a `"collections": []` array that contains data for the pre-existing shared folder, including IDs (see above) as well as names. As long as these three data points match, a new shared folder will not be created on import and instead items in the file will be imported to the pre-existing shared folder.
 
 ```
 {
@@ -284,4 +285,4 @@ The `"login":`, `"secureNote":`, `"card":`, and `"identity":` objects can be imp
 
 ## Import into Bitwarden
 
-Once your `.csv` or `.json` file is ready, import it to an [individual vault](https://bitwarden.com/help/import-data/#import-to-your-individual-vault/) or [organization vault](https://bitwarden.com/help/import-to-org/#import-to-an-organization-vault/). Select **Bitwarden (csv)** or **Bitwarden (json)** from the **File format** list.
+Once your `.csv` or `.json` file is ready, import it to an [individual vault](https://bitwarden.com/help/import-data/#import-to-your-individual-vault/) or [shared vault](https://bitwarden.com/help/import-to-org/#import-to-an-organization-vault/). Select **Bitwarden (csv)** or **Bitwarden (json)** from the **File format** list.

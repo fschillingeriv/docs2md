@@ -14,9 +14,9 @@ To schedule syncs, use **Cron** in Unix-like environments including Linux and Ma
 
 When running a cron job, we recommend doing so as a dedicated Directory Connector user. Create a `bwdc` user if you haven't already, and add that user to the `etc/cron.allow` list. This will allow a non-Root user to set up and run cron jobs.
 
-In order to continue, you will also need your organization's [API key](https://bitwarden.com/help/public-api/#authentication/) `client_id` and `client_secret`, which can be obtained by an organization **owner** from the Web Vault by navigating to organization **Settings** → **My Organization**.
+In order to continue, you will also need your organization's [API key](https://bitwarden.com/help/public-api/#authentication/) `client_id` and `client_secret`, which can be obtained by an **owner** from the web app by navigating to Admin Console's **Settings** →**Organization info** page.
 
-### Setup a sync script
+### Set up a sync script
 
 In order avoid session timeouts, we recommend creating a shell script to run through cron. This script should securely read your `client_secret` to complete the login, and run a `bwdc sync` command that writes output to `bwdc.log`.
 
@@ -38,7 +38,7 @@ In order avoid session timeouts, we recommend creating a shell script to run thr
 > bwdc sync
 > ```
 
-### Setup the cron job
+### Set up the cron job
 
 As the permitted `bwdc` user:
 
@@ -81,9 +81,9 @@ Use the following reference when scheduling syncs via cron to ensure you're sche
 
 When running a task, we recommend doing so as a dedicated Directory Connector user. Create a `bwdc` user if you haven't already.
 
-In order to continue, you will also need your organization's [API key](https://bitwarden.com/help/public-api/#authentication/) `client_id` and `client_secret`, which can be obtained by an organization **owner** from the web app by navigating to organization **Settings** → **My Organization**.
+In order to continue, you will also need your organization's [API key](https://bitwarden.com/help/public-api/#authentication/) `client_id` and `client_secret`, which can be obtained by an **owner** from the web app by navigating to Admin Console's **Settings** → **Organization info** page.
 
-### Setup a sync script
+### Set up a sync script
 
 In order to avoid session timeouts, you will need to create a script to run as the Task Scheduler action. This script should securely read your `client_secret` to complete the login, and run a `bwdc sync` command that writes output to `bwdc.log`.
 

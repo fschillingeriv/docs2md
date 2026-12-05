@@ -16,7 +16,7 @@ If you set up more than one two-step login method, try another one. When on the 
 
 ### Account recovery
 
-If you are a member of an organization that's using [account recovery](https://bitwarden.com/help/account-recovery/), and you're [enrolled](https://bitwarden.com/help/account-recovery-enrollment/#self-enrollment/) in account recovery, an administrator can reset two-step login for your Bitwarden account.
+If you are a member of an organization that uses [account recovery](https://bitwarden.com/help/account-recovery/), and you're [enrolled](https://bitwarden.com/help/account-recovery-enrollment/#self-enrollment/) in account recovery, an administrator can reset two-step login for your Bitwarden account.
 
 ### Recovery code
 
@@ -24,13 +24,13 @@ You can [use your recovery code](https://bitwarden.com/help/two-step-recovery-co
 
 A recovery code looks like this when you retrieve it from your account’s security settings:
 
-![Example recovery code](https://bitwarden.com/assets/64piqJsX7vN25To16iRFIp/09e977fae9485c0764f832c6bb4b4b04/2024-12-02_11-24-35.png)
+![Example recovery code](https://bitwarden.com/assets/64piqJsX7vN25To16iRFIp/cfaad20276fbf9022340914a4d122299/2026-10-12_15-58-24.png)
 *Example recovery code*
 
 > [!NOTE] Recovery Codes + Duo for Orgs
-> Recovery codes will not deactivate Duo for organizations. If you are locked out of your vault by an organizational Duo prompt, reach out to the Duo administrator at your company for help bypassing the prompt.
+> Recovery codes will not deactivate Duo when it's setup by administrators of a shared vault. If you are locked out of your vault by an such a Duo prompt, reach out to the Duo administrator at your company for help bypassing the prompt.
 > 
-> If you're not sure whether the Duo prompt is setup personally or by your organization, try selecting **Use another two-step login method**.
+> If you're not sure whether the Duo prompt is setup personally or by administrators of a shared vault, try selecting **Use another two-step login method**.
 
 ### Trusted emergency contact
 

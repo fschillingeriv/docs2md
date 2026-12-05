@@ -20,7 +20,8 @@ These notifications are active by default, but can be turned off from the browse
 
 When Bitwarden detects that you're creating a new passkey for a website, or if you're being prompted to login with a passkey that you have saved in Bitwarden, Bitwarden will prompt you to either save a new passkey or log in with an already-saved one:
 
-![Log in with passkey](https://bitwarden.com/assets/5KeuUZox5shd0zDMxPHKXn/1aab35dfceed0ed9cdb17b143be9a890/2024-10-29_11-39-33.png)
+![Log in with passkey](https://bitwarden.com/assets/5KeuUZox5shd0zDMxPHKXn/e28ff9f8b9e8716437963fb00c2aff5d/2026-10-19_15-49-23.png)
+*Log in with passkey*
 
 More information can be found in [Autofill Passkeys](https://bitwarden.com/help/storing-passkeys/).
 
@@ -30,7 +31,7 @@ When Bitwarden detects that you've entered login information for a page that isn
 
 ![Ask to add login](https://bitwarden.com/assets/4vsurEuH5deik26BWn4n1p/82757186b081890fbe92b4d73baeae53/screenshot_7.png)
 
-From this notification, you can select whether to store this among your personal items (i.e. **My vault**) or with an organization. You can also edit the item before saving it using the edit [pencil-square] button.
+From this notification, you can select whether to store this among your personal items (i.e. **My vault**) or in a shared vault. You can also edit the item before saving it using the edit [pencil-square] button.
 
 ## Ask to update existing login
 
@@ -42,5 +43,5 @@ When Bitwarden detects that login information you enter on a form for an item yo
 
 When using the browser extension to **Autofill**a login item that does not have a URI matching the website you are on, the browser extension will give you the option to save the new URI to the item:
 
-![Confirm Autofill](https://bitwarden.com/assets/67h2UzB5cit1oVpEKTUcVs/dfeadfd6749961b76fb9746a36cc9085/2025-12-04_09-37-06.png)
+![Confirm Autofill](https://bitwarden.com/assets/67h2UzB5cit1oVpEKTUcVs/ccd62676c1ae4f419b91c9e0ad0a39b5/2026-10-20_14-19-44.png)
 *Confirm Autofill*

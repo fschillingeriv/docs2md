@@ -25,8 +25,8 @@ If you skipped the prompt during installation, the Bitwarden browser extension o
 1. Navigate to the ⚙️ **Settings** tab in the Bitwarden browser extension and then select **Autofill**.
 2. Click to enable the **Make Bitwarden your default password manager**.
 
-![Make Bitwarden your default](https://bitwarden.com/assets/5fyBdu5X6JCLu2UsaqYUO0/5cbd0a186251fe8916b5a01be1f3efb8/2026-07-14_14-59-21.png)
-*Make Bitwarden your default*
+![Make Bitwarden your default password manager](https://bitwarden.com/assets/5fyBdu5X6JCLu2UsaqYUO0/bc9c3315e2c4617e6e017c578813499b/2026-10-13_10-47-52.png)
+*Make Bitwarden your default password manager*
 3. A dialogue will appear on screen, select **Allow** to give Bitwarden permission to make changes to your browser settings.
 
 ## Manually from your browser settings

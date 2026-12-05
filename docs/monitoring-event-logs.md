@@ -12,7 +12,8 @@ These events have been selected from the [Bitwarden Event logs](https://bitwarde
 
 Various SIEM platforms integrate with Bitwarden to review critical information on day to day vault usage. 
 
-![Panther JSON Object](https://bitwarden.com/assets/1wHDe1snFJ4NB1G13VBUBC/71def83a275e8bf25e25488b872a02f0/Header_object.png)
+![Panther JSON object](https://bitwarden.com/assets/1wHDe1snFJ4NB1G13VBUBC/71def83a275e8bf25e25488b872a02f0/Header_object.png)
+*Panther JSON object*
 
 SIEM event monitoring platforms will provide specific fields which should be monitored to maintain high security standards:
 
@@ -21,7 +22,7 @@ SIEM event monitoring platforms will provide specific fields which should be mon
 | `actingUserEmail` | The email of the user performing the action. |
 | `actingUserId` | Unique id of user performing action. |
 | `actingUserName` | Name of the user performing an action. |
-| `collectionId` | Organization collection id. |
+| `collectionId` | Organization shared folder id. |
 | `device` | Numerical id of device. Exact mapping can be located [here](https://github.com/bitwarden/server/blob/d50ad97e6eeb733af9c069a949939b0567ba936d/src/Core/Enums/DeviceType.cs#L4). |
 | `ipAddress` | The ip address that performed the event. |
 | `itemId` | Vault item (cipher, secure note, etc..) of the organization vault. |
@@ -86,7 +87,7 @@ Specific events may be monitored in order to track critical actions made by high
  - `1512` Restored organization access for `user-identifier`
  - `1513` Approved device for `user-identifier`
  - `1600` Edited organization settings
- - `1609` Modified collection management setting
+ - `1609` Modified shared folder management setting
  - `1700` Modified policy `policy-identifier`
  - `2001` Removed domain `domain-name`
 - Exporting organization vault information
@@ -99,7 +100,7 @@ Specific events may be monitored in order to track critical actions made by high
 
  - `1101` Edited item `item-identifier`
  - `1105` Moved item `item-identifier` to an organization
- - `1106` Edited collections for item `item-identifier`
+ - `1106` Edited shared folder for item `item-identifier`
  - `1107` Viewed item `item-identifier`
  - `1108` Viewed password for item `item-identifier`
  - `1109` Viewed hidden field for item `item-identifier`

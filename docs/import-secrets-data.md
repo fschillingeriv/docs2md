@@ -4,13 +4,7 @@ URL: https://bitwarden.com/help/import-secrets-data/
 
 # Import Data
 
-Import data to Secrets Manager for easy migration from another organization or secrets management solution. Secrets Manager supports direct import of both [secrets](https://bitwarden.com/help/secrets/) and [projects](https://bitwarden.com/help/projects/). [Machine accounts](https://bitwarden.com/help/machine-accounts/) and [access tokens](https://bitwarden.com/help/access-tokens/) cannot be imported. 
-
-[![Vimeo Video](https://vumbnail.com/854758635.jpg)](https://vimeo.com/854758635)
-*[Watch on Vimeo](https://vimeo.com/854758635)*
-
-**Video Chapters:**
-Learn more about secrets [here](https://bitwarden.com/help/secrets/).
+Import data to Secrets Manager for easy migration from another vault or secrets management solution. Secrets Manager supports direct import of both [secrets](https://bitwarden.com/help/secrets/) and [projects](https://bitwarden.com/help/projects/). [Machine accounts](https://bitwarden.com/help/machine-accounts/) and [access tokens](https://bitwarden.com/help/access-tokens/) cannot be imported. 
 
 ## Condition an import file
 
@@ -105,7 +99,8 @@ To import your `.json` file to Secrets Manager:
 
 1. Select **Settings**→ **Import data** from the left-hand navigation:
 
-![Import data](https://bitwarden.com/assets/1YQuiYqXIuYYG1TpXoSJoU/f76b3ee08dda7b470f96da9ebbe4f9b1/2024-12-03_11-28-29.png)
+![Import secrets data](https://bitwarden.com/assets/1YQuiYqXIuYYG1TpXoSJoU/d15452e8b0b75791b3c90b24192c14c6/2026-10-12_16-09-24.png)
+*Import secrets data*
 2. Select **Choose File**and choose a `.json` file for import, or **Copy & paste import contents** into the input box.
 3. Select the **Import data** button. When prompted, enter your master password.
 

@@ -4,125 +4,118 @@ URL: https://bitwarden.com/help/sharing/
 
 # Share Items
 
-Bitwarden provides two methods for sharing a vault item: add it to an organization collection to give members ongoing access, or create a link that gives anyone temporary access to a copy of the item's contents. This article covers both methods so you can choose which option will best meet the recipient's needs.
+Bitwarden provides two methods for sharing a vault item: add it to a shared folder to give members ongoing access, or create a link that gives anyone temporary access to a copy of the item's contents. This article covers both methods so you can choose which option will best meet the recipient's needs.
 
-- Share with [organization collections](https://bitwarden.com/help/sharing/#organization-sharing/)
+- Share with[ shared folders](https://bitwarden.com/help/sharing/#organization-sharing/) to allow members of a shared vault ongoing access to an item through shared permissions.
+- Share [via link](https://bitwarden.com/help/sharing/#share-via-link/) to create a Send containing a copy of a vault item. Recipients can view the copy until the link expires, but they can't access or change the original item. Share via link is available on the browser extension, desktop app, and web app.
 
- - Sharing with a collection gives members of an organization ongoing access to an item through shared permissions.
-- Share [via link](https://bitwarden.com/help/sharing/#share-via-link/)
+## Using shared folders
 
- - Share via link creates a Send containing a copy of a vault item. Recipients can view the copy until the link expires, but they can't access or change the original item. Share via link is available on the browser extension, desktop app, and web app.
+Using Shared folders requires membership in an [shared vault](https://bitwarden.com/help/about-organizations/). Sharing an item means two things:
 
-## Organization sharing
+- Adding the item to an [shared vault](https://bitwarden.com/help/about-organizations/). This transfers ownership of the item to the vault you're sharing it with.
+- Adding the item to one or more [shared folders](https://bitwarden.com/help/about-shared-folders/). The **Access** settings set on those shared folders determine who will have access to it.
 
-Sharing using collections requires membership in an [organization](https://bitwarden.com/help/about-organizations/). Using Bitwarden, sharing an item means two things:
-
-- Adding the item to an [organization](https://bitwarden.com/help/about-organizations/). This transfers ownership of the item to the organization you're sharing it with.
-- Adding the item to one or more [collections](https://bitwarden.com/help/about-shared-folders/). The **Access** settings set on those collections determine who will have access to it.
-
-Sharing with collections requires organization membership.
+Using shared folders requires membership in a shared vault.
 
 ### Share new items
 
-Whether you're **Adding items** to your organization or **Importing items** to your organization, you can specify who they should be shared with right from the start. You can add or import items to any collection that you have the right [permissions](https://bitwarden.com/help/collection-permissions/) for:
+Whether you're **Adding items** to your shared vault or **Importing items** to your shared vault, you can specify who they should be shared with right from the start. You can add or import items to any shared folder that you have the right [permissions](https://bitwarden.com/help/shared-folder-permissions/) for:
 
 ### Adding items
 
 To add a new shared item from the web app, browser extension, mobile, or desktop:
 
-1. On the **Vault** view of any Bitwarden app, select the + **Add** button and select the desired item type.
+1. On the **All items** view of any Bitwarden app, select the + **Add** button and select the desired item type.
 
 > [!TIP] Can also be done from Admin Console
 > Organization [owners, admins, and some custom users](https://bitwarden.com/help/user-types-access-control/) can also take this step directly from the **Admin Console** to skip some of the steps in this process.
-2. Using the **Owner** dropdown, choose the organization you want this item to be owned by.
-3. Using the **Collections** dropdown, choose the collection(s) to share this item with. The **Access** settings set on those collections determine who will have access to it.
+2. Using the **Vault** dropdown, choose the shared vault you want this item to be owned by.
+3. Using the **Shared folders** dropdown, choose the shared folder(s) to share this item with. The **Access** settings set on those shared folders determine who will have access to it.
 4. Fill in the rest of the relevant information for the item and select **Save** to complete sharing.
 
 > [!NOTE] Reminder, sharing means org ownership
-> **Reminder**: Sharing an item involves giving ownership of it to the organization. [Permissions for a collection](https://bitwarden.com/help/collection-permissions/) should be well managed by the administrative team because members with the right level of permission have the ability to alter or delete a shared item. You can tell that an item is owned by the organization by the badge next to its name:
+> **Reminder**: Sharing an item involves giving ownership of it to the shared vault. [Permissions for a shared folder ](https://bitwarden.com/help/shared-folder-permissions/)should be managed by the administrative team, because members with the right level of permission have the ability to alter or delete a shared item. You can tell that an item is owned by the shared vault by the badge next to its name:
 > 
 > 
 > 
-> ![Shared item badge](https://bitwarden.com/assets/6tnBV4hUxUNtWvGNAp8eua/215f54e0a26f5a1b2d41e18119fdcd71/2024-12-02_15-31-38.png)
-> *Shared item badge*
+> ![Shared folder badge](https://bitwarden.com/assets/2RfEdomFa7fgOexbpHapvf/cee1a8674e8defab8444b45ebfed2513/Shared_item_badge.png)
+> *Shared folder badge*
 
 ### Importing items
 
-When importing items to Password Manager, you can import them directly to a shared context. If you're importing more than just a few items, we recommend referring to the [Import to an organization](https://bitwarden.com/help/import-to-org/) article.
+When importing items to Password Manager, you can import them directly to a shared context. If you're importing more than just a few items, we recommend referring to the [Import to a shared vault](https://bitwarden.com/help/import-to-shared-vault/) article.
 
-1. Navigate to **Tools**→ **Import data**.
+1. From **All items** view, select **Import**.
 
 > [!TIP] Can also be done from Admin Console
 > Organization [owners, admins, and some custom users](https://bitwarden.com/help/user-types-access-control/) can also take this step directly from the **Admin Console** to skip some of the steps in this process.
-2. Using the **Vault** dropdown, choose the organization you want this item to be owned by.
-3. Using the **Collection** dropdown, choose the collection to share this item with. The **Access** settings set on those collections determine who will have access to it.
+2. Using the **Vault** dropdown, choose the shared vault you want these items to be owned by.
+3. Using the **Shared folder** dropdown, choose the shared folder to add this item to. The **Access** settings set on those Shared folders determine who will have access to it.
 4. Choose the **File format** and **Select the import file**.
-5. Select **Import data** to complete sharing.
+5. Select **Import**to complete sharing.
 
 > [!NOTE] Reminder, sharing means org ownership
-> **Reminder**: Sharing an item involves giving ownership of it to the organization. [Permissions for a collection](https://bitwarden.com/help/collection-permissions/) should be well managed by the administrative team because members with the right level of permission have the ability to alter or delete a shared item. You can tell that an item is owned by the organization by the badge next to its name:
+> **Reminder**: Sharing an item involves giving ownership of it to the shared vault. [Permissions for a shared folder ](https://bitwarden.com/help/shared-folder-permissions/)should be managed by the administrative team, because members with the right level of permission have the ability to alter or delete a shared item. You can tell that an item is owned by the shared vault by the badge next to its name:
 > 
 > 
 > 
-> ![Shared item badge](https://bitwarden.com/assets/6tnBV4hUxUNtWvGNAp8eua/215f54e0a26f5a1b2d41e18119fdcd71/2024-12-02_15-31-38.png)
-> *Shared item badge*
+> ![Shared folder badge](https://bitwarden.com/assets/2RfEdomFa7fgOexbpHapvf/cee1a8674e8defab8444b45ebfed2513/Shared_item_badge.png)
+> *Shared folder badge*
 
 ### Share existing items
 
-You might find that an item currently owned by you needs to be shared with other members of your organization. Items can be shared with any collection that you have the right [permissions](https://bitwarden.com/help/collection-permissions/) for, from any Bitwarden app:
+You might find that an item currently owned by you needs to be shared with other members of your shared vault. Items can be added to any shared folder that you have the right [permissions](https://bitwarden.com/help/shared-folder-permissions/) for, from any Bitwarden app:
 
 ### Web app
 
-The most universal method for sharing existing items using the web app can be used to share items that will be brand new to your organization, or to simply add more collections to the list it's shared with:
+From the web app:
 
-1. In the **Vaults** view, select the item(s) to share using the checkbox(es).
+1. In the **All items**view, select the item(s) to share using the checkbox(es).
 
 > [!TIP] Can also be done from Admin Console
 > Organization [owners, admins, and some custom users](https://bitwarden.com/help/user-types-access-control/) can also take this step directly from the **Admin Console** to skip some of the steps in this process.
-2. Using the action bar, select **Assign to collections**:
+2. Using the action bar, select **Add to Shared folder**:
 
-![Assign to collections](https://bitwarden.com/assets/stm9byteqzZn9dvqonHrc/000099fa7e49dffd712f1c94b966fa09/assign_to_collections.png)
-*Assign to collections*
-3. On the **Assign to collections** pop-up:
+![Assign to shared folders in bulk](https://bitwarden.com/assets/1u6EPNgAlCnvC9DcmUIosQ/dc20796df6350c58c981e7da60bf0268/Assign_to_Shared_folder.png)
+*Assign to shared folders in bulk*
+3. On the **Add to Shared folder** pop-up:
 
- - Use the **Move to organization** dropdown to choose the organization you want this item to be owned by.
- - Use the **Select collections to assign** dropdown to choose the collection(s) to share this item with. The **Access** settings set on those collections determine who will have access to it.
+ - Use the **Vault** dropdown to choose the shared vault you want this item to be owned by.
+ - Use the **Shared folder** dropdown to choose the shared folder(s) to share this item with. The **Access** settings set on those shared folders determine who will have access to it.
 4. Select **Assign** to complete sharing.
 
 ### More methods for sharing
 
 The previously described method is the most universal and simplified, however there are a few other methods for sharing you may have access to:
 
-- **Share from the Admin Console**: As mentioned previously, organization [owners, admins, and some custom users](https://bitwarden.com/help/user-types-access-control/) can streamline sharing by doing so directly from the Admin Console:
+- **Share from the Admin Console**: As mentioned previously, organization [owners, admins, and some custom users](https://bitwarden.com/help/user-types-access-control/) can streamline sharing by doing so directly from the Admin Console.
+- **Edit an item directly**: If you need to make changes to an individual item prior to sharing it, open the item and, in the **Edit** view, use the **Vault**and **Shared folders** dropdowns to choose who to share it with while you're making the necessary changes:
 
-![Assign to shared folders in bulk](https://bitwarden.com/assets/1u6EPNgAlCnvC9DcmUIosQ/dc20796df6350c58c981e7da60bf0268/Assign_to_Shared_folder.png)
-*Assign to shared folders in bulk*
-- **Edit an item directly**: If you need to make changes to an individual item prior to sharing it, open the item and, in the **Edit** view, use the **Owner**and **Collections** dropdowns to choose who to share it with while you're making the necessary changes:
-
-![Change item ownership](https://bitwarden.com/assets/34zUaUOVRSXEv90fQiq5mD/e1e41fb5b40e3efcd974c770b101ad55/2025-01-28_10-40-03.png)
+![Change item ownership](https://bitwarden.com/assets/34zUaUOVRSXEv90fQiq5mD/2fa3e73132906b02de32c3ea14d0de06/Change_item_ownership.png)
 *Change item ownership*
 
 ### Browser extension
 
 To share an existing item from the browser extension:
 
-1. In the **Vault**view, use the ⋮ options menu for the item you want to share and select **Assign to collections**:
+1. In the **All items**view, use the ⋮ options menu for the item you want to share and select **Add to shared folder**:
 
 ![Browser extension assign to Shared folder](https://bitwarden.com/assets/7t3FoxPnpWGQAEzH1ERVDi/2da511078fe639476ea39a3a25bac490/Browser_extension_assign_to_collections.png)
 *Browser extension assign to Shared folder*
-2. On the **Assign to collections** pop-up:
+2. On the **Add to shared folder** pop-up:
 
- - Use the **Move to organization** dropdown to choose the organization you want this item to be owned by.
- - Use the **Select collections to assign** dropdown to choose the collection(s) to share this item with. The **Access** settings set on those collections determine who will have access to it.
+ - Use the **Vault** dropdown to choose the shared vault you want this item to be owned by.
+ - Use the **Shared folder** dropdown to choose the shared folder(s) to share this item with. The **Access** settings set on those shared folders determine who will have access to it.
 3. Select **Assign** to complete sharing.
 
 ### More methods for sharing
 
 There are a few other ways to share an item:
 
-- **Edit an item directly**: If you need to make changes to an individual item prior to sharing it, open the item and, in the **Edit** view, use the **Owner**and **Collections** dropdowns to choose who to share it with while you're making the necessary changes:
+- **Edit an item directly**: If you need to make changes to an individual item prior to sharing it, open the item and, in the **Edit** view, use the **Vault**and **My folders** dropdowns to choose who to share it with while you're making the necessary changes:
 
-![Share while editing on browser](https://bitwarden.com/assets/X73xPwnn5yKQtHhAC8U0H/480609793077866d21105593767d7448/2025-07-29_09-33-57.png)
+![Share while editing on browser](https://bitwarden.com/assets/X73xPwnn5yKQtHhAC8U0H/e620e9042595bbdb1c12bd09a601b305/Share_while_editing_browser.png)
 *Share while editing on browser*
 
 ### Mobile
@@ -134,36 +127,36 @@ To share an existing item from the mobile app:
 3. On the **Move to Organization** panel:
 
  - Use the **Organization** dropdown to choose the organization you want this item to be owned by.
- - Use the **Collections**selectors to choose the collection(s) to share this item with. The **Access** settings set on those collections determine who will have access to it.
+ - Use the **Shared folder**selectors to choose the shared folder(s) to share this item with. The **Access** settings set on those shared folders determine who will have access to it.
 4. Tap **Move**to complete sharing.
 
 ### More methods for sharing
 
 There are a few other ways to share an item:
 
-- **Edit an item directly**: If you need to make changes to an individual item prior to sharing it, open the item and, in the **Edit** view, use the **Owner**and **Collections** dropdowns to choose who to share it with while you're making the necessary changes.
+- **Edit an item directly**: If you need to make changes to an individual item prior to sharing it, open the item and, in the **Edit** view, use the **Owner**and **Shared fodlers** dropdowns to choose who to share it with while you're making the necessary changes.
 
 ### Desktop
 
 To share an existing item from the desktop app:
 
-1. In the **Vault**view, select the item(s) you want to share and then select **Assign to collections** on the action bar:
+1. In the **All items**view, select the item(s) you want to share and then select **Add to shared folder** on the action bar:
 
-![Assign to collection on desktop](https://bitwarden.com/assets/1xswcoVXzvNiKuWhkRSSkS/b654f435182377846e35c4865bea2b68/Assign_to_collection_desktop.png)
+![Assign to collection on desktop](https://bitwarden.com/assets/1xswcoVXzvNiKuWhkRSSkS/51032a88e821dddb13b586211d285af2/Assign_to_collection_on_desktop.png)
 *Assign to collection on desktop*
-2. On the **Assign to collections** pop-up:
+2. On the **Add to shared folder** pop-up:
 
- - Use the **Move to organization** dropdown to choose the organization you want this item to be owned by.
- - Use the **Select collections to assign** dropdown to choose the collection(s) to share this item with. The **Access** settings set on those collections determine who will have access to it.
+ - Use the **Vault** dropdown to choose the shared vault you want this item to be owned by.
+ - Use the **Shared folder** dropdown to choose the shared folder(s) to share this item with. The **Access** settings set on those shared folders determine who will have access to it.
 3. Select **Assign** to complete sharing.
 
 ### More methods for sharing
 
 There are a few other ways to share an item:
 
-- **Edit an item directly**: If you need to make changes to an individual item prior to sharing it, open the item and, in the **Edit** view, use the **Owner**and **Collections** dropdowns to choose who to share it with while you're making the necessary changes:
+- **Edit an item directly**: If you need to make changes to an individual item prior to sharing it, open the item and, in the **Edit** view, use the **Vault** and **Shared folder** dropdowns to choose who to share it with while you're making the necessary changes:
 
-![Share while editing on desktop](https://bitwarden.com/assets/4U6pHkqLgt3miuwFLJ9tkH/caeb931f14a8a6b10ba7e299a705e083/2026-04-23_11-41-17.png)
+![Share while editing on desktop](https://bitwarden.com/assets/4U6pHkqLgt3miuwFLJ9tkH/1328a9f6198689629074c40b9ce38593/Share_while_editing_on_desktop.png)
 *Share while editing on desktop*
 
 ### CLI
@@ -184,40 +177,40 @@ For more information, please refer to the Bitwarden [CLI documentation](https:/
 ### After items are shared
 
 > [!NOTE] Reminder, sharing means org ownership
-> **Reminder**: Sharing an item involves giving ownership of it to the organization. [Permissions for a collection](https://bitwarden.com/help/collection-permissions/) should be well managed by the administrative team because members with the right level of permission have the ability to alter or delete a shared item. You can tell that an item is owned by the organization by the badge next to its name:
+> **Reminder**: Sharing an item involves giving ownership of it to the shared vault. [Permissions for a shared folder ](https://bitwarden.com/help/shared-folder-permissions/)should be managed by the administrative team, because members with the right level of permission have the ability to alter or delete a shared item. You can tell that an item is owned by the shared vault by the badge next to its name:
 > 
 > 
 > 
-> ![Shared item badge](https://bitwarden.com/assets/6tnBV4hUxUNtWvGNAp8eua/215f54e0a26f5a1b2d41e18119fdcd71/2024-12-02_15-31-38.png)
-> *Shared item badge*
+> ![Shared folder badge](https://bitwarden.com/assets/2RfEdomFa7fgOexbpHapvf/cee1a8674e8defab8444b45ebfed2513/Shared_item_badge.png)
+> *Shared folder badge*
 
 ### Reclaim shared item ownership
 
-Users with the [Manage collection permission](https://bitwarden.com/help/collection-permissions/) for the collection(s) an item is stored in can choose to stop sharing an item with an organization:
+To stop sharing an item, you need the [Manage](https://bitwarden.com/help/shared-folder-permissions/) permission for the shared folder(s) an item is stored in and then:
 
 1. Clone the item by using the ⋮ options menu for the item and selecting **Clone**.
-2. On the **Add item** panel, use the **Owner**dropdown to select your account email. This will ensure the item is cloned into a non-shared context.
+2. On the **Add item** panel, use the **Vault**dropdown to select **My vault**. This will ensure the item is cloned into a non-shared context.
 3. **Save** the cloned item.
 4. Delete the original item by using the ⋮ options menu for the item and selecting **Delete**.
 
-Note that in some cases moving the item to a collection with higher access control restrictions, or to a collection that only you have access to, can be more effective than outright removing it from the organization.
+Note that in some cases moving the item to a shared folder with higher access control restrictions, or to a shared folder that only you have access to, can be more effective than outright removing it from the organization.
 
 ## Share via link
 
 Use **Share via link** to give someone temporary access to a copy of a vault item, while the original item remains in your vault. Share via link creates a [Send](https://bitwarden.com/help/about-send/) containing the item's contents, which you can share through any channel. Share via link is available for [premium users](https://bitwarden.com/help/password-manager-plans/) or members of a paid organization (Families, Teams, or Enterprise). Additionally, organization admins can configure access to this feature using the [Manage Send and share policy](https://bitwarden.com/help/policies/#manage-send-and-share/). 
 
 > [!NOTE] Items you can't share via link
-> **Share via link** is not available for SSH keys or for items in your archive or trash. To share an archived or deleted item, unarchive it or restore it from the trash first. Additionally, attachments and passkeys are not included in the shared item. To share an item in one or more collections, you need edit permission for at least one of them.
+> **Share via link** is not available for SSH keys or for items in your archive or trash. To share an archived or deleted item, unarchive it or restore it from the trash first. Additionally, attachments and passkeys are not included in the shared item. To share an item in one or more shared folder, you need edit permission for at least one of them.
 
-To share a vault item with one or more people who do not need ongoing access to an organization collection:
+To share a vault item with one or more people who do not need ongoing access to a shared folder:
 
-1. Select the ⋮ menu for the item you wish to share, and then choose **Share via link**:
+1. Select the ⋮ **Options menu** for the item you wish to share, and then select **Share via link**:
 
-![Share with link](https://bitwarden.com/assets/7LURUsVmunZxNFPjWwXAJn/fc31a656e4ec94b6fa6f7aa37648b1fa/web_share_link.png)
+![Share with link](https://bitwarden.com/assets/7LURUsVmunZxNFPjWwXAJn/046870955df6a4eb6bd33bd7dd647fda/Share_with_link.png)
 *Share with link*
 2. Enter the recipient's email address. Use commas to separate emails if sending to more than one recipient:
 
-![Share with link menu](https://bitwarden.com/assets/3vTrnas77a2ZHgWOBu65Xc/ecf1b5c7761351eb9adf207805c00f43/share_link_menu_web_app.png)
+![Share with link menu](https://bitwarden.com/assets/3vTrnas77a2ZHgWOBu65Xc/cdb80bea159f7075045fa37c44f58481/Share_with_link_menu.png)
 *Share with link menu*
 3. Configure the share rules:
 
@@ -232,10 +225,11 @@ To share a vault item with one or more people who do not need ongoing access to 
 
 After you create a link, you can edit it to change its settings or add options:
 
-1. Navigate to the **Send** page and select the shared vault item:
+1. Navigate to the **Send** page and select the shared vault item.
+2. Select **Edit:**
 
-[Embedded content]
-2. Select **Edit**.
+![Edit share item](https://bitwarden.com/assets/600zyY8mC5Y6lqFJzIadlR/af588e39dba699d5882a3b8935b59765/2026-10-09_15-31-53.png)
+*Edit share item*
 
 When editing a vault item share, you may configure additional settings for the share link:
 

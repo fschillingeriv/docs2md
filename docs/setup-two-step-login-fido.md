@@ -40,23 +40,23 @@ To enable two-step login using FIDO2 WebAuthn:
 > [Get your recovery code](https://bitwarden.com/help/two-step-recovery-code/) from the **Two-step login** screen immediately after enabling any method. Additionally, users may create a Bitwarden [export](https://bitwarden.com/help/export-your-data/) to backup vault data.
 
 1. Log in to the Bitwarden web app.
-2. Select **Settings** → **Security**→**Two-step login** from the navigation:
+2. Go to **Settings** → **Security**→**Two-step login** from the navigation:
 
-![Two-step login settings](https://bitwarden.com/assets/2IjxRoQwl1powHRhah6Bq/39067a5fe6c53732054f323e4afb431b/Screenshot_2025-12-31_at_1.52.00â__PM.png)
+![Two-step login settings](https://bitwarden.com/assets/2IjxRoQwl1powHRhah6Bq/d6fa71f708e99ea901a3042e1875c2be/2026-11-02_09-36-01.png)
 *Two-step login settings*
-3. Locate the **Passkey** option and select **Manage**. You will be prompted to enter your master password to continue.
-4. Give your security key a friendly **Name**.
-5. Plug the security key into your device's USB port and select **Read Key**. If your security key has a button, touch it.
+3. Locate the **Passkey** option and select **Manage**.
+4. Enter your master password and select **Continue**.
+5. Give your security key a **Name**.
+6. Plug the security key into your device's USB port and select **Read Key**. If your security key has a button, touch it. A green ✓ **Check icon** next to your key will appear, confirming the passkey was read.
 
 > [!NOTE] Windows Hello is FIDO2
 > Some devices, including those with Windows Hello or macOS devices that support passkeys, are native FIDO2 authenticators that will offer these options as defaults. If you want to register a security key or other authenticator, you may need to select a **Try another way**, **Other Options**, or **Cancel** button to open up your other options.
-6. Select **Save**. A green `Enabled` message will indicate that two-step login using FIDO2 WebAuthn has been successfully enabled and your key will appear with a green checkbox ( ✓ ).
-7. Select the **Close** button and confirm that the **FIDO2 WebAuthn** option is now enabled, as indicated by a green checkbox ( ✓ ).
+7. Select **Save**. A green ✓ **Check icon** will indicate that two-step login via passkey is turned on.
 
-Repeat this process to add up to 5 FIDO2 WebAuthn security keys to your account. Bitwarden Premium accounts may add up to 10 FIDO2 WebAuthn security keys to an account. Learn more about [password manager plans](https://bitwarden.com/help/password-manager-plans/).
+Repeat this process to add up to five FIDO2 WebAuthn security keys or passkeys to your account. Bitwarden Premium accounts may add up to ten FIDO2 WebAuthn security keys or passkeys to an account. Learn more about [password manager plans](https://bitwarden.com/help/password-manager-plans/).
 
 > [!NOTE] After activating 2FA, logout of sessions.
-> We recommend keeping your active web vault tab open before proceeding to test two-step login in case something was misconfigured. Once you have confirmed it's working, logout of all your Bitwarden apps to require two-step login for each. You will eventually be logged out automatically.
+> To avoid getting locked out if something was misconfigured, keep your active web vault browser tab open while testing your new two-step login method. After confirming it works, log out from all of your Bitwarden apps to require two-step login for each. If you don’t log out manually, the apps will eventually log you out automatically.
 
 ## Use FIDO2 WebAuthn
 

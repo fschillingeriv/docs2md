@@ -18,8 +18,8 @@ For individuals and end-users, some of the most popular features that Bitwarden 
 
 For businesses and administrators, some of the most popular features that Bitwarden Password Manager offers are:
 
-- **Easy import**: [Import](https://bitwarden.com/help/import-to-org/) your company's shared credentials from almost any password management solution.
-- **User management integrations**: Sync end-users to your Bitwarden organization using one of many [system for cross-domain identity management (SCIM)](https://bitwarden.com/help/about-scim/) or [direct-to-directory](https://bitwarden.com/help/directory-sync/) integrations.
+- **Easy import**: [Import](https://bitwarden.com/help/import-to-shared-vault/) your company's shared credentials from almost any password management solution.
+- **User management integrations**: Sync end-users with access to your shared vault using one of many [system for cross-domain identity management (SCIM)](https://bitwarden.com/help/about-scim/) or [direct-to-directory](https://bitwarden.com/help/directory-sync/) integrations.
 - **Login with SSO**: [Authenticate your end-users with your existing single sign-on (SSO)](https://bitwarden.com/help/about-sso/) setup through any SAML 2.0 or OIDC identity provider.
 - **Robust policies**: Enforce security practices for your end-users, like setting up the ability for admins to [recover lost accounts](https://bitwarden.com/help/account-recovery/), using [enterprise policies](https://bitwarden.com/help/policies/).
 
@@ -35,7 +35,7 @@ Bitwarden is committed to building security-first products. Password Manager is:
 
 Password Manager offers client applications for most devices and many use-cases:
 
-- **Web app**: The Password Manager web app is your home for vault administration and organization management. [Get started today](https://bitwarden.com/help/getting-started-webvault/).
+- **Web app**: The Password Manager web app is your home for vault administration and shared vault management. [Get started today](https://bitwarden.com/help/getting-started-webvault/).
 - **Browser extensions**: Password Manager browser extensions are perfectly suited for autofilling and seamlessly creating credentials to make surfing the web even easier. [Get started today](https://bitwarden.com/help/getting-started-browserext/).
 - **Mobile apps**: Password Manager mobile apps are built to help you securely take your credentials on the go. [Get started today](https://bitwarden.com/help/getting-started-mobile/).
 - **Desktop apps**: Password Manager desktop apps bring a full and elegant vault experience natively to your desktop. [Get started today](https://bitwarden.com/help/getting-started-desktop/).

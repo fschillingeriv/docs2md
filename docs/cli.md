@@ -6,7 +6,8 @@ URL: https://bitwarden.com/help/cli/
 
 The Bitwarden command-line interface (CLI) is a powerful, fully-featured tool for accessing and managing your vault. Most features that you find in other Bitwarden client applications (desktop, browser extension, etc.) are available from the CLI.
 
-![Bitwarden CLI](https://bitwarden.com/assets/269bjiuC0f18YVu0VYJO9V/e192e552baa3bfe2f2efba30161f4a70/cli.png)
+![Password Manager CLI](https://bitwarden.com/assets/269bjiuC0f18YVu0VYJO9V/95e524b594815ed843728f59c9d84c12/Password_Manager_CLI.png)
+*Password Manager CLI*
 
 The Bitwarden CLI is self-documented. From the command line, learn about the available commands using:
 
@@ -22,7 +23,7 @@ bw list --help
 bw move --help
 ```
 
-Most information you'll need can be accessed using `--help`, however this article replicates all that information and goes into greater depth on some topics.
+Most information you'll need can be accessed using `--help`, however this article replicates all that information and goes into greater depth on some topics. Recent updates to Bitwarden clients renamed **collections** to **shared folders**, however for the CLI will continue to use the term `collection` in commands and arguments.
 
 ## Download and install
 
@@ -135,9 +136,9 @@ Logging in with email and password is **recommended for interactive sessions**. 
 bw login
 ```
 
-This will initiate a prompt for your **Email Address**, **Master Password**, and ([if enabled](https://bitwarden.com/help/setup-two-step-login/)) at **Two-step Login code**. The CLI currently supports two-step login via [authenticator](https://bitwarden.com/help/setup-two-step-login-authenticator/), [email](https://bitwarden.com/help/setup-two-step-login-email/), or [Yubikey](https://bitwarden.com/help/setup-two-step-login-yubikey/).
+This will initiate a prompt for your **Email Address**, **Master Password**, and, [if enabled](https://bitwarden.com/help/setup-two-step-login/), a **Two-step Login code**. The CLI currently supports two-step login via [authenticator](https://bitwarden.com/help/setup-two-step-login-authenticator/), [email](https://bitwarden.com/help/setup-two-step-login-email/), or [Yubikey](https://bitwarden.com/help/setup-two-step-login-yubikey/).
 
-You *can* string these factors together into a single command as in the following example, however this isn't recommended for security reasons:
+You *can* string these factors together into a single command as in the following example. This isn't recommended, however, for security reasons:
 
 ```
 bw login [email] [password] --method <method> --code <code>
@@ -415,13 +416,13 @@ For example, to edit the password of a login item:
 bw get item 7ac9cae8-5067-4faf-b6ab-acfd00e2c328 | jq '.login.password="newp@ssw0rd"' | bw encode | bw edit item 7ac9cae8-5067-4faf-b6ab-acfd00e2c328
 ```
 
-Or, to edit the collection(s) an item is in:
+Or, to edit the shared folders(s) an item is in:
 
 ```
 echo '["5c926f4f-de9c-449b-8d5f-aec1011c48f6"]' | bw encode | bw edit item-collections 28399a57-73a0-45a3-80f8-aec1011c48f6 --organizationid 4016326f-98b6-42ff-b9fc-ac63014988f5
 ```
 
-Or, to edit a collection:
+Or, to edit a shared folder:
 
 ```
 bw get org-collection ee9f9dc2-ec29-4b7f-9afb-aac8010631a1 --organizationid 4016326f-98b6-42ff-b9fc-ac63014988f5 | jq '.name="My Collection"' | bw encode | bw edit org-collection ee9f9dc2-ec29-4b7f-9afb-aac8010631a1 --organizationid 4016326f-98b6-42ff-b9fc-ac63014988f5
@@ -451,7 +452,7 @@ Any filter will accept `null` or `notnull`. Combining multiple filters in one
 bw list items --folderid null --collectionid null
 ```
 
-This command will return items that aren't in a folder or collection.
+This command will return items that aren't in a folder or shared folder.
 
 Additionally, you can **search** for specific objects using `--search <search-term>`. Combining filter and search in one command will perform an AND operation, like:
 
@@ -559,7 +560,7 @@ bw receive --password passwordforaccess https://vault.bitwarden.com/#/send/yawoi
 
 ### Organization IDs
 
-Accessing an organization from the CLI requires knowledge of an ID for your organization, as well as IDs for individual [members](https://bitwarden.com/help/managing-users/) and [collections](https://bitwarden.com/help/about-shared-folders/).
+Accessing an organization from the CLI requires knowledge of an ID for your organization, as well as IDs for individual [members](https://bitwarden.com/help/managing-users/) and [shared folders](https://bitwarden.com/help/about-shared-folders/).
 
 Retrieve this information directly from the CLI using `bw list`, for example:
 
@@ -570,7 +571,7 @@ bw list org-collections --organizationid 4016326f-98b6-42ff-b9fc-ac63014988f5
 ```
 
 > [!NOTE] bw list
-> You can `bw list` both `collections` and `org-collections`. The `bw list collections` command will list all collections, agnostic of which organization they belong to. `bw list org-collections` will list only collections that belong to the organization specified using `--organizationid`.
+> You can `bw list` both `collections` and `org-collections`. The `bw list collections` command will list all shared folders, agnostic of which organization they belong to. `bw list org-collections` will list only shared folders that belong to the organization specified using `--organizationid`.
 
 ### move
 
@@ -601,7 +602,7 @@ The `confirm` command confirms [invited members](https://bitwarden.com/help/m
 > - From the Admin Console, you can view a user's associated fingerprint phrase [during the confirm step](https://bitwarden.com/help/managing-users/#confirm/).
 > - From the CLI, you can view a user's associated fingerprint phrase with the command `bw get fingerprint <id>`, where `<id>` is that member's user identifier. User identifiers can be retrieved [with the Public API](https://bitwarden.com/help/api/).
 > 
-> Once a user is confirmed, they have the ability to decrypt organization data, so ensuring users' self-reported fingerprint phrases match expected values is an important step prior to confirming.
+> Once a user is confirmed, they have the ability to decrypt shared vault data, so ensuring users' self-reported fingerprint phrases match expected values is an important step prior to confirming.
 
 ```
 bw confirm org-member <id> --organizationid <orgid>
@@ -621,7 +622,7 @@ Allows admins and owners to manage device approval requests where a user has req
 > At this time, bulk device approval is only available for the Bitwarden CLI client downloaded from [Bitwarden.com](https://bitwarden.com/download/#command-line-interface/).
 
 > [!NOTE] Bulk device approval warning
-> In most scenarios, users are able to approve their own login requests, and admin device approval is not necessary. See [Add a trusted device](https://bitwarden.com/help/add-a-trusted-device/). Automatic or bulk approval of admin device approval requests neglect verification steps that administrators can perform in order to ensure a request is legitimate, such as checking the user's reported Fingerprint Phrase.
+> In most scenarios, users are able to approve their own login requests, and admin device approval is not necessary. See [Add a trusted device](https://bitwarden.com/help/add-a-trusted-device/). Automatic or bulk approval of admin device approval requests neglect verification steps that administrators can perform in order to ensure a request is legitimate, such as checking the user's reported fingerprint phrase.
 > 
 > Bitwarden recommends that significant security controls such as IdP credential standards, IdP MFA, and IdP device registration and trust be reviewed before enabling and using bulk device approval.
 
@@ -742,7 +743,7 @@ bw import lastpasscsv /Users/myaccount/Documents/mydata.csv
 
 #### import to an organization vault
 
-Using the import command with the --organizationid option, you can import data to an organization vault:
+Using the import command with the `--organizationid` option, you can import data to an organization vault:
 
 ```plain text
 bw import --organizationid cf14adc3-aca5-4573-890a-f6fa231436d9 bitwardencsv ./from/source.csv
@@ -902,7 +903,7 @@ The following options are available globally:
 
 ### ZSH shell completion
 
-The Bitwarden CLI includes support for ZSH shell completion. To setup shell completion, use one of the following methods:
+The Bitwarden CLI includes support for ZSH shell completion. To set up shell completion, use one of the following methods:
 
 1. **Vanilla ZSH:**Add the following line to your `.zshrc` file:
 

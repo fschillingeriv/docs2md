@@ -26,14 +26,14 @@ URL: https://bitwarden.com/help/providers-faqs/
 
 **A:** Yes! We recommend this [MSP deployment workflow](https://bitwarden.com/help/bitwarden-for-msps/#phase-1-pre-onboarding/).
 
-### Q: How does an MSP access client organizations?
+### Q: How does an MSP access clients?
 
-**A:** MSPs can access all client organizations under management from the Provider Portal. Learn more [here](https://bitwarden.com/help/manage-client-orgs/).
+**A:** MSPs can access all clients under management from the Provider Portal. Learn more [here](https://bitwarden.com/help/manage-client-orgs/).
 
 ### Q: Can an MSP administrator see or manage credentials for all clients?
 
-**A:** No. As of 2024.7.0, Provider admins and service users may not view, manage, or create credentials within their client organizations. They may, however, manage collections, users, groups, and other functions within the organization as well as import data directly to their client organizations.
+**A:** No. As of 2024.7.0, Provider admins and service users may not view, manage, or create credentials within their clients. They may, however, manage shared folders, users, groups, and other functions within the client as well as import data directly to their clients.
 
 ### Q: Can we set default enterprise policies that apply to all clients?
 
-**A:** Each client organization operates independently with individually configured policies. [Learn more about configuring enterprise policies](https://bitwarden.com/help/policies/).
+**A:** Each client operates independently with individually configured policies. [Learn more about configuring enterprise policies](https://bitwarden.com/help/policies/).

@@ -68,8 +68,8 @@ The following sections list the settings available to Bitwarden Password Manager
 ### Vault options
 
 - **Folders**: Add or edit [folders](https://bitwarden.com/help/folders/).
-- **Import items**: Import data [to your vault](https://bitwarden.com/help/import-data/) or [to an organization](https://bitwarden.com/help/import-to-org/).
-- **Export vault**: Export data [from your vault](https://bitwarden.com/help/export-your-data/) or [from your organization](https://bitwarden.com/help/export-organization-items/).
+- **Import items**: Import data [to your vault](https://bitwarden.com/help/import-data/) or [to a shared vault](https://bitwarden.com/help/import-to-shared-vault/).
+- **Export vault**: Export data [from your vault](https://bitwarden.com/help/export-your-data/) or [from a shared vault](https://bitwarden.com/help/export-shared-vaults/).
 - **Trash**: View items that were [recently deleted](https://bitwarden.com/help/managing-items/#delete/).
 - **Sync vault now**: Manually trigger a [vault sync](https://bitwarden.com/help/vault-sync/).
 
@@ -139,8 +139,8 @@ The following sections list the settings available to Bitwarden Password Manager
 ### Vault
 
 - **Folders**: Add or edit [folders](https://bitwarden.com/help/folders/).
-- **Export vault**: Export data [from your vault](https://bitwarden.com/help/export-your-data/) or [from your organization](https://bitwarden.com/help/export-organization-items/).
-- **Import items**: Open the web app to import data [to your vault](https://bitwarden.com/help/import-data/) or [to an organization](https://bitwarden.com/help/import-to-org/).
+- **Export vault**: Export data [from your vault](https://bitwarden.com/help/export-your-data/) or [from a shared vault](https://bitwarden.com/help/export-shared-vaults/).
+- **Import items**: Open the web app to import data [to your vault](https://bitwarden.com/help/import-data/) or [to a shared vault](https://bitwarden.com/help/import-to-shared-vault/).
 
 ### Appearance
 

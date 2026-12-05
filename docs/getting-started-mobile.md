@@ -14,10 +14,10 @@ Let's start your Bitwarden mobile journey by adding a new login item to your vau
 
 ### Create a folder
 
-Folders are a great way to make sure you can always find vault items when you need to use them. To create a folder:
+My folders are a great way to make sure you can always find vault items when you need to use them. To create a folder:
 
 1. Select the ⚙️ **Settings**tab.
-2. Select **Vault**and, in the settings list, tap **Folders**:
+2. Select **Vault**and, in the settings list, tap **My folders**:
 
 ![Folders on mobile](https://bitwarden.com/assets/6IwzXSJHGmSeU7oIy4z8kZ/95620b58758e50fa0e8e22a65f2bfa15/2025-01-21_15-26-07.png)
 3. Select the + **Add** icon.
@@ -27,7 +27,7 @@ Folders are a great way to make sure you can always find vault items when you ne
 
 Now, let's add a login to your new folder. To create a new login item:
 
-1. Navigate to the 🔒 **My Vault** tab and select the + **Add** icon.
+1. Navigate to the 🔒 **My vault** tab and select the + **Add** icon.
 2. Choose which type of item to create (in this case, select **Login**):
 
 ![Add a login on mobile](https://bitwarden.com/assets/4QMufMJAsQn5qN9XY3syyL/decdef6cfc89e8af57c30e17ddeae864/2025-01-21_15-27-28.png)
@@ -37,7 +37,7 @@ Now, let's add a login to your new folder. To create a new login item:
  2. Your **Username**.
  3. Your current **Password**(we'll replace this with a strong one soon).
 4. Select the + **New URI**button and enter the URL where you log in to the account (for example, `https://www.instagram.com/accounts/login/`)
-5. Select a folder from the **Folder** dropdown. If you are following our example, choose the Social Media folder you just created.
+5. Select a folder from the **My folders** dropdown. If you are following our example, choose the Social Media folder you just created.
 6. Nice work! Select **Save**to continue.
 
 ### Generate a strong password

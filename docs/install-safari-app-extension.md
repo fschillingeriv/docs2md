@@ -2,7 +2,7 @@
 URL: https://bitwarden.com/help/install-safari-app-extension/
 ---
 
-# Safari Web Extension
+# Bitwarden Safari Web Extension
 
 Bitwarden's Safari web extension is a port of the prior app extension designed for use with [Safari 14](https://developer.apple.com/documentation/safariservices/safari_web_extensions/converting_a_safari_app_extension_to_a_safari_web_extension?language=objc) and newer. The Safari web extension is packaged with the Bitwarden desktop app available on the app store, so you don't need to download it separately.
 

@@ -23,7 +23,8 @@ After you create an account on your self-hosted server, retrieve your license fr
 1. Log in and select **Settings** → **Subscription** from the navigation.
 2. Select the **Download license**button:
 
-![Download personal license](https://bitwarden.com/assets/bXoVGOMEI1d8iCVoy5fmI/af545e3c083aeebaf12c751fc38a59ea/2024-12-04_10-02-56.png)
+![Download personal license](https://bitwarden.com/assets/bXoVGOMEI1d8iCVoy5fmI/d5dac79ebaef58dbb89406002836cbed/Download_personal_license.png)
+*Download personal license*
 
 ### Apply individual license
 
@@ -43,34 +44,28 @@ If for any reason you need to update your individual license file, for example w
 
 ## Organization license
 
-Follow these procedures when working with an organization license for a Families or Enterprise organization. You must be an [organization owner](https://bitwarden.com/help/user-types-access-control/) to retrieve, apply, and update a license. Per the Bitwarden terms of service, one organization deployment is permitted per subscription.
+Follow these procedures when working with a license for a Families or Enterprise plan. You must be an [organization owner](https://bitwarden.com/help/user-types-access-control/) to retrieve, apply, and update a license. Per the Bitwarden terms of service, one organization deployment is permitted per subscription.
 
 ### Retrieve organization license
 
-Before starting an organization on your self-hosted server, retrieve your organization license from the cloud web app:
+Before starting an organization vault on your self-hosted server, retrieve your organization license from the cloud web app:
 
 1. In the Bitwarden web app, open the Admin Console and go to **Billing** → **Subscription**.
 2. Scroll down and select **Download license**:
 
-![Download license file](https://bitwarden.com/assets/Z05L50lttybQXsvvJeRUM/ec32e7a9764236ac2bbc905ace3b06e0/2026-08-12_09-50-56.png)
+![Download license file](https://bitwarden.com/assets/Z05L50lttybQXsvvJeRUM/ea17541f5ea837d83885cf9a4e1f2419/Download_organization_license.png)
 *Download license file*
-3. When prompted, enter the installation ID that was used to install your self-hosted server and select **Submit**. If you don't know the installation ID off-hand, you can retrieve it from `./bwdata/env/global.override.env`:
-
-![Enter installation id](https://bitwarden.com/assets/4gdn7JP4azfjxu6SfLnuz/eb5339148e682322a30fb7a2e3f6be41/2026-08-12_10-32-09.png)
-*Enter installation id*
+3. When prompted, enter the installation ID that was used to install your self-hosted server and select **Submit**. If you don't know the installation ID off-hand, you can retrieve it from `./bwdata/env/global.override.env.`
 
 > [!NOTE] Installation ID & Region
 > Make sure that the installation ID you retrieved from [bitwarden.com/host](https://bitwarden.com/host/) uses the same [data region](https://bitwarden.com/help/server-geographies/) as where your organization exists.
 
 ### Apply organization license
 
-Applying your license in a self-hosted server is the means by which you'll create a self-hosted organization. From your self-hosted web vault:
+Applying your license in a self-hosted server is the means by which you'll create a self-hosted organization vault. From your self-hosted web vault:
 
-1. Start a new organization by selecting the + **Add organization** button.
+1. Start a new organization. On a server running the redesigned web app, select **Settings** → **Add plan**. On a server that hasn't received the redesign yet, select the + **Add organization** button.
 2. Select the **Browse...** or **Choose file** button, add the downloaded license file, and select **Submit**:
-
-![Upload license file](https://bitwarden.com/assets/71secpyKlXjFtxFy9eT7fh/53945aec665a7ab734c62aad5bcd2949/2026-08-12_10-14-31.png)
-*Upload license file*
 
 > [!NOTE] organization license error
 > If you receive a `version not supported` error message, update your server and try uploading your license file again. To update your server, make a backup of the `bwdata` directory and follow [these instructions](https://bitwarden.com/help/updating-on-premise/).
@@ -79,7 +74,7 @@ Applying your license in a self-hosted server is the means by which you'll creat
 
 There are a few scenarios when organizations need to update the license file used by their self-hosted server:
 
-- **A****dd user seats**: Self-hosted organization seat counts are set by the license. To add user seats, first add them to your associated cloud organization, and then update the license used by your self-hosted organization.
+- **Add user seats**: Self-hosted organization seat counts are set by the license. To add user seats, first add them to your associated cloud organization, and then update the license used by your self-hosted organization.
 - **When your organization's billing renews**: A self-hosted organization's license must be updated within 60 days of renewal. If the license is not updated after 60 days, the [organization will be disabled](https://bitwarden.com/help/organization-renewal/).
 
 > [!NOTE] Why do my license expiration dates on cloud and self-hosted not match?

@@ -23,7 +23,7 @@ To manually sync your vault from a Bitwarden app:
 
 ### Browser extensions
 
-In the ⚙️ **Settings** tab, select **Vault options** and use the **Sync vault now** button.
+In the ⚙️ **Settings** tab, select **Vault options** and use the **Sync now** button.
 
 ### Mobile
 
@@ -33,7 +33,7 @@ Toggle the **Allow sync on refresh** option to allow your vault to be synced usi
 
 ### Desktop
 
-Select **File** → **Sync vault** from the menu bar.
+Select **File** → **Sync now** from the menu bar.
 
 > [!TIP] Sync Account Switching
 > Only the [currently active account](https://bitwarden.com/help/account-switching/) will be synced, however the account can be synced even when your vault is locked.

@@ -8,7 +8,7 @@ This document will walk you through adding [SSO with trusted devices](https://bi
 
 1. Log in to the Bitwarden web app and open the Admin Console using the product switcher:
 
-![Product switcher](https://bitwarden.com/assets/2uxBDdQa6lu0IgIEfcwMPP/e3de3361749b6496155e25edcfdcf08b/2024-12-02_11-19-56.png)
+![Switch between products](https://bitwarden.com/assets/2uxBDdQa6lu0IgIEfcwMPP/44c91811c096d159ede1222f550f4076/2026-10-05_10-53-05.png)
 2. Select **Settings**→ **Policies** from the navigation.
 3. On the Policies page, activate the following policies which are required for using trusted devices:
 

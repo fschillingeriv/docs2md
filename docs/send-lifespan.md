@@ -4,25 +4,25 @@ URL: https://bitwarden.com/help/send-lifespan/
 
 # Send Lifespan
 
-Unlike regular vault items and file attachments, Sends are ephemeral and have a **default lifespan of seven days**and can be set to last for up to 30 days using the [deletion date](https://bitwarden.com/help/send-lifespan/#deletion-date/) option. When a Send reaches its deletion date, it's purged from Bitwarden systems and inaccessible to the sender and recipients.
+Unlike regular vault items and file attachments, Sends are ephemeral. They have a **default lifespan of seven days**and can be set to last for up to 30 days using the [deletion date](https://bitwarden.com/help/send-lifespan/#deletion-date/) option. When a Send reaches its deletion date, it's purged from Bitwarden systems and inaccessible to the sender and recipients.
 
-Different client apps allow you to set additional limitations on access, like an [expiration date](https://bitwarden.com/help/send-lifespan/#expiration-date/) and/or [maximum access count](https://bitwarden.com/help/send-lifespan/#maximum-access-count/) options. You can also manually [deactivate or delete](https://bitwarden.com/help/send-lifespan/#manually-deactivate-or-delete/) a Send at any time.
+Different client apps allow you to set additional limitations on access, like an [expiration date](https://bitwarden.com/help/send-lifespan/#expiration-date/) or [maximum access count](https://bitwarden.com/help/send-lifespan/#maximum-access-count/). You can also manually [deactivate or delete](https://bitwarden.com/help/send-lifespan/#manually-deactivate-or-delete/) a Send at any time.
 
 ## Deletion date
 
 By default, Sends will automatically be deleted seven days after they are created. Using the **deletion date** option, you can change this to a range of pre-specified options (for example, 1 hour, 1 day, 14 days, 31 days).
 
-Deletion date has a **maximum allowed value of 31 days from creation**.
+The deletion date can be set a **maximum of 31 days from creation**.
 
 ### Deletion behavior
 
 When a Send reaches its deletion date:
 
-- For recipients (anyone with the generated link), navigating to the Send link will show a screen reporting that the Send does not exist or is no longer available.
-- For the sender, a 🗑️ **Pending Deletion** icon will appear next to the Send. The Send will pend deletion for a few minutes, after which it will be permanently deleted from Bitwarden systems and from the sender's view.
+- For recipients (anyone with the generated link), going to the Send link displays a message stating that the Send does not exist or is no longer available.
+- For the sender, a 🗑️ **Pending Deletion** icon appears next to the Send for a few minutes until it's permanently deleted from Bitwarden systems and the sender's **Send** page.
 
 > [!NOTE] Sends have no soft delete.
-> Deleted Sends are not sent to or stored in the trash. Once the deletion has been confirmed, you will not be able to access the contents of a Send.
+> Deleted Sends are not sent to or stored in the trash. Once the deletion is confirmed, you will not be able to access the contents of a Send.
 
 ## Expiration date
 
@@ -38,28 +38,26 @@ When a Send reaches its expiration date:
 - For recipients (anyone with the generated link), navigating to the Send link will show a screen reporting that the Send does not exist or is no longer available.
 - For the sender, an 🕐 **Expired** icon will appear next to the Send. The Send will remain accessible to the sender until the specified deletion date is reached.
 
-## Limit views (or, Maximum access count)
+## Maximum access count
 
-For all Sends, a **current view count** ticker will track the number of times the Send link has been accessed:
+By default, a Send can be accessed an unlimited number of times. If you want to limit views, enter a number into the **Maximum access count** field. You can then monitor the number of **views left** below:
 
-![Current Access Count ticker ](https://bitwarden.com/assets/0OzPRjLVfEDJ3EIZC90Cp/5f096d609bcd79b29d44c12f6073a2fa/send_limit.png)
-*Current Access Count ticker *
-
-You may specify a view limit using the **Limit views** field.
-
-### Maximum access count behavior
-
-When a Send reaches its specified maximum access (or **View**) count:
-
-- For recipients (anyone with the generated link), navigating to the Send link will show a screen reporting that the Send does not exist or is no longer available.
-- For the sender, a ✗ **Max access count reached** icon will appear next to the send. The Send will remain accessible to its sender until the specified deletion date is reached.
+![Maximum access count](https://bitwarden.com/assets/0OzPRjLVfEDJ3EIZC90Cp/c309e761f8b8c616808d3321450034a8/Maximum_access_count.png)
+*Maximum access count*
 
 > [!TIP] Max Access Count
-> The **Current Access Count** (or **View**) ticker counts:
+> The **views left** for maximum access count tallies:
 > 
 > - For text Sends, the number of times the link has been accessed.
 > - For file Sends, the number of times the contents are downloaded.
 > - For [shared item Sends](https://bitwarden.com/help/sharing/#share-via-link/), the number of times the link has been accessed.
+
+### Maximum access count behavior
+
+When a Send reaches its specified maximum access count:
+
+- For recipients (anyone with the generated link), navigating to the Send link will show a screen reporting that the Send does not exist or is no longer available.
+- For the sender, a ✗ **Max access count reached** icon will appear next to the send. The Send will remain accessible to its sender until the specified deletion date is reached.
 
 ## Manually deactivate or delete
 
@@ -71,8 +69,8 @@ To manually deactivate or delete a Send from any Bitwarden app:
 
 To delete a Send from the web app, use the ⋮ options menu to select the 🗑️ **Delete** button:
 
-![Send options](https://bitwarden.com/assets/1PiQrX748LtTFXChfAIbFP/0ff74124a0d215254c532fe79cff9012/2026-02-25_11-08-25.png)
-*Send options*
+![Delete Send in web app](https://bitwarden.com/assets/1PiQrX748LtTFXChfAIbFP/84f401203cd34a91e2bde950799f64a5/Delete_Send_in_web_app.png)
+*Delete Send in web app*
 
 ### Browser extension
 
@@ -80,8 +78,8 @@ To delete a Send from the web app, use the ⋮ options menu to select the 🗑�
 
 To delete a Send from a browser extension, select the 🗑️ **Trash** icon next to the Send you want to delete:
 
-![Delete Send from a browser extension ](https://bitwarden.com/assets/74CotzsfAWKjUQkXfuu7zq/12d90886dbb9e6bd3a26b47efedeef4c/delete_browser.png)
-*Delete Send from a browser extension *
+![Delete Send in browser extension ](https://bitwarden.com/assets/74CotzsfAWKjUQkXfuu7zq/3f9283fe779fbf4ff76def59264449de/Delete_Send_in_browser_extension2.png)
+*Delete Send in browser extension *
 
 ### Desktop
 
@@ -89,8 +87,8 @@ To delete a Send from a browser extension, select the 🗑️ **Trash** icon nex
 
 To delete a Send from the desktop app, use the ⋮ options menu to select the 🗑️ **Delete** button:
 
-![Send options on desktop](https://bitwarden.com/assets/4IgMnKAEjk16bJdbuUkVeH/fb20d049505d8a69dce6f39e4e4a9c4c/2026-04-23_11-49-34.png)
-*Send options on desktop*
+![Delete Send in desktop](https://bitwarden.com/assets/4IgMnKAEjk16bJdbuUkVeH/795f98163fca72996158f98d984a389a/Delete_Send_in_desktop.png)
+*Delete Send in desktop*
 
 ### Mobile
 

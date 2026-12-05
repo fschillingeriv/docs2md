@@ -20,11 +20,11 @@ Bitwarden provides multiple methods for accessing data that may be relevant to y
 
 ### Public API access
 
-(**Recommended**) The Bitwarden Public API provides programmatic access to event logs through the `/events` endpoint. The API returns JSON-formatted event data that can be consumed by most modern SIEM platforms, and can be used to access more organization data than just events, including member information through the `/members` endpoint, group data through the `/groups` endpoint, and collection data through the `/collections` endpoint. [Learn more about the API](https://bitwarden.com/help/public-api/).
+(**Recommended**) The Bitwarden Public API provides programmatic access to event logs through the `/events` endpoint. The API returns JSON-formatted event data that can be consumed by most modern SIEM platforms, and can be used to access more organization data than just events, including member information through the `/members` endpoint, group data through the `/groups` endpoint, and shared folder data through the `/collections` endpoint. [Learn more about the API](https://bitwarden.com/help/public-api/).
 
 ### CLI data extraction
 
-The Password Manager CLI can be used to extract additional data that may provide useful context to API-provided event analysis, for example using the `list` command to retrieve item data correlated to a member, group, or collection ID accessed from the API. [Learn more about the Password Manager CLI](https://bitwarden.com/help/cli/).
+The Password Manager CLI can be used to extract additional data that may provide useful context to API-provided event analysis, for example using the `list` command to retrieve item data correlated to a member, group, or shared folder ID accessed from the API. [Learn more about the Password Manager CLI](https://bitwarden.com/help/cli/).
 
 ### Event exports
 

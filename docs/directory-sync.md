@@ -7,16 +7,16 @@ URL: https://bitwarden.com/help/directory-sync/
 > [!NOTE] Different user provisioning methods
 > This article discusses only one of the available methods to invite users and manage your subscription’s seat count:
 > 
-> - All organizations can [manually invite users](https://bitwarden.com/help/managing-users/) and update the [seat count](https://bitwarden.com/help/manage-subscription-seats-in-your-organization/).
-> - Teams and Enterprise organizations can use [SCIM](https://bitwarden.com/help/about-scim/).
-> - Teams and Enterprise organizations can use [Directory Connector](https://bitwarden.com/help/directory-sync/).
-> - Enterprise organizations can invite members using a shareable [invite link](https://bitwarden.com/help/managing-users/#tab-invite-by-link-1FpWqHUBGbhM3aGLCHtK6P/).
-> - Enterprise organizations can use [just-in-time (JIT)](https://bitwarden.com/help/jit-provisioning/).
+> - All organization plans can [manually invite users](https://bitwarden.com/help/managing-users/) and update the [seat count](https://bitwarden.com/help/manage-subscription-seats-in-your-organization/).
+> - Teams and Enterprise plans can use [SCIM](https://bitwarden.com/help/about-scim/).
+> - Teams and Enterprise plans can use [Directory Connector](https://bitwarden.com/help/directory-sync/).
+> - Enterprise plans can invite members using a shareable [invite link](https://bitwarden.com/help/managing-users/#tab-invite-by-link-1FpWqHUBGbhM3aGLCHtK6P/).
+> - Enterprise plans can use [just-in-time (JIT)](https://bitwarden.com/help/jit-provisioning/).
 
 The Bitwarden Directory Connector app:
 
-- **Automatically provisions users, groups, and group associations** in your Bitwarden organization by pulling from a selection of source directory services. Provisioned users can either be [staged](https://bitwarden.com/help/managing-users/#member-statuses/) or [automatically issued invitations ](https://bitwarden.com/help/user-group-filters/#automatically-send-email-invitations/)to join the organization, and can subsequently complete the acceptance and confirmation steps of the normal [onboarding procedure](https://bitwarden.com/help/managing-users/#add-new-members/).
-- **Can be configured to remove users** from your Bitwarden organization when they are disabled from the source directory. This won't delete their Bitwarden accounts, but they will lose all access to your organization.
+- **Automatically provisions users, groups, and group associations** in your Bitwarden organization by pulling from a selection of source directory services. Provisioned users can either be [staged](https://bitwarden.com/help/managing-users/#member-statuses/) or [automatically issued invitations ](https://bitwarden.com/help/user-group-filters/#automatically-send-email-invitations/)to join, and can subsequently complete the acceptance and confirmation steps of the normal [onboarding procedure](https://bitwarden.com/help/managing-users/#add-new-members/).
+- **Can be configured to remove users** from your Bitwarden organization when they are disabled from the source directory. This won't delete their Bitwarden accounts, but they will lose all access to your shared vault.
 - **Can be run on-demand or automatically** on a configured interval.
 
 ## Applications
@@ -28,7 +28,7 @@ The recommended path is to complete configuration and testing using the [desktop
 Directory Connector can be **installed on any desktop device that can access the source directory**, including as an agent on the server that hosts your directory or on an administrator's workstation. 
 
 > [!NOTE] Directory connector teams and enterprises
-> To use Directory Connector, you must have access to your [organization API key](https://bitwarden.com/help/public-api/#authentication/) which can only be retrieved by an [organization owner](https://bitwarden.com/help/user-types-access-control/) and securely shared using [Bitwarden Send](https://bitwarden.com/help/about-send/).
+> To use Directory Connector, you must have access to your [organization API key](https://bitwarden.com/help/public-api/#authentication/) which can only be retrieved by an [owner](https://bitwarden.com/help/user-types-access-control/) and securely shared using [Bitwarden Send](https://bitwarden.com/help/about-send/).
 
 ### Download
 

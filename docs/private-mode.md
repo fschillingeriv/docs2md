@@ -2,7 +2,7 @@
 URL: https://bitwarden.com/help/private-mode/
 ---
 
-# Use Bitwarden in Firefox Private Windows
+# Bitwarden in Firefox Private Windows
 
 ## Allow private windows
 

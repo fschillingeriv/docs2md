@@ -10,11 +10,11 @@ For help selecting the right Bitwarden plan for you, refer to [what plan is righ
 
 ## Account management
 
-### Q: How do I upgrade from an individual subscription to an organization?
+### Q: How do I upgrade from an individual subscription to another plan?
 
-**A:** Use [Upgrade from Individual to Organization](https://bitwarden.com/help/upgrade-from-individual-to-org/) to guide you through this process.
+**A:** Use [Upgrade a Subscription](https://bitwarden.com/help/upgrade-from-individual-to-org/) to guide you through this process.
 
-### Q: If I have a families organization, do I need premium?
+### Q: If I have a families plan, do I need premium?
 
 **A:** The current families plan (introduced Sep. 2020) automatically provides premium features for all six members of the organization, so no!
 

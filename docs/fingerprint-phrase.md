@@ -19,11 +19,25 @@ Some Bitwarden procedures, like adding a new user to an organization or confirmi
 
 You can find your account's fingerprint phrase from any Bitwarden client application:
 
-- **Web app**: Settings → My account
-- **Desktop apps**: Account → Fingerprint Phrase
-- **Browser extensions**: Settings → Account Security → Fingerprint Phrase
-- **Mobile apps**: Settings → Account security → Account fingerprint Phrase
-- **CLI**: Using the command `bw get fingerprint me`
+### Web app
+
+Go to **Settings** → **My account**. Your fingerprint phrase will be located near your account name.
+
+### Desktop apps
+
+Go to **Account** → **Fingerprint phrase**.
+
+### Browser extensions
+
+Go to **Settings** → **Account Security** → **Fingerprint phrase**.
+
+### Mobile apps
+
+Go to **Settings** → **Account security** → **Account fingerprint phrase**. 
+
+### CLI
+
+Use the [get command](https://bitwarden.com/help/cli/#get/): `bw get fingerprint me`.
 
 ## Do I need to write down my fingerprint phrase?
 
@@ -37,9 +51,9 @@ Not knowing your fingerprint phrase will never result in you being locked out of
 You cannot change your current account's fingerprint phrase. If you wish to create a new fingerprint phrase, you can [delete the account](https://bitwarden.com/help/delete-your-account/) and start a new one to generate a new phrase. 
 
 > [!WARNING] Danger Zone
-> Deleting an account or organization is **permanent, cannot be undone or restored, and will delete all associated vault data**. You may want to export data before proceeding with account or organization delete:
+> Deleting an account or vault is **permanent, cannot be undone or restored, and will delete all associated vault data**. You may want to export data before proceeding with account or vault deletion:
 > 
 > - [Export individual vault data](https://bitwarden.com/help/export-your-data/).
-> - [Export organization vault data](https://bitwarden.com/help/export-organization-items/).
+> - [Export shared vault data](https://bitwarden.com/help/export-shared-vaults/).
 
 Our fingerprint phrases are generated from the [Electronic Frontier Foundation's long word list](https://www.eff.org/deeplinks/2016/07/new-wordlists-random-passphrases), which has been "manually checked and [the EFF has] attempted to remove as many profane, insulting, sensitive, or emotionally-charged words as possible."

@@ -2,14 +2,14 @@
 URL: https://bitwarden.com/help/folders/
 ---
 
-# Folders
+# My Folders
 
-Folders are structures used to organize your individual vault by gathering together logins, cards, identities, and secure notes. Using folders is a great way to make your vault items easy to find and are listed in alphabetical order in Bitwarden apps. 
+Using **My folders** is a great way to make your vault items easy to find by organizing them into related groupings. Any vault item can be added to a folder, including [items shared with you from an organization's shared vault](https://bitwarden.com/help/sharing/). 
 
-Any vault item can be added to a folder, including [items shared with you from an organization](https://bitwarden.com/help/sharing/). If you're sharing items through an organization, it's important note that folders only organize vault items for you personally; other organization members can setup different folder layouts. Learn more about [how folders differ from collections](https://bitwarden.com/help/about-shared-folders/).
+If you have access to a shared vault, it's important to know that **My folders** only organizes vault items **for you** personally; other members can set up different folder layouts. In addition, [shared folders](https://bitwarden.com/help/about-shared-folders/) act differently than **My folders**.
 
 > [!NOTE] Folders deleted items 
-> Items added to a folder will still appear in your vault when **All vaults** is selected from the filter menu, and deleting a folder **will not** delete the items in that folder. Deleting a folder is permanent, and the folder cannot be recovered once deleted.
+> Items added to a folder still appear in your vault when you view **All items**, and deleting a folder **will not** delete the items in that folder. Deleting a folder is permanent, and the folder cannot be recovered once deleted.
 
 ## Create a folder
 
@@ -17,40 +17,37 @@ Folders can be created, renamed, and deleted from any Bitwarden client applicati
 
 ### Web vault
 
-To create a folder, select the **New** [angle-down] button and choose **Folder**from the dropdown:
+To create a folder, navigate to **My folders**and select + **Add**, then enter a name for the folder in the dialog that opens:
 
-![New folder](https://bitwarden.com/assets/3BvTWidqL4xWQvFqBSiJIR/d68bc851d44df1b571eed16366159e0c/2024-12-02_13-50-55.png)
+![New folder](https://bitwarden.com/assets/4Da1qxe1QppsFid6Ul1bQO/5cb88849a188cfa33053716727e8f726/2026-11-11_15-56-43.png)
 *New folder*
 
-Once created, you can rename or delete a folder at any time by selecting the folder and clicking the [pencil] **Pencil** icon:
+Once created, you can rename a folder at any time using its [pencil-square] **Edit** icon, which opens an edit dialog. You can edit one folder at a time. To delete a folder, select **Delete** from the edit dialog, the folder's options menu, or the table, and confirm when prompted. To delete several folders at once, select them and use the batch bar:
 
-![Edit or delete a folder](https://bitwarden.com/assets/1aG4313JkmkBvot45gZvEr/a7dc45d314407131948216acc2b2444d/2024-12-02_16-15-07.png)
+![Edit or delete a folder](https://bitwarden.com/assets/1aG4313JkmkBvot45gZvEr/fe8f14b2a431d64316dfcb8777bbccc9/2026-11-11_15-56-431.png)
 *Edit or delete a folder*
 
 ### Browser extension
 
-To create a folder, select the **New** [angle-down] button and choose **Folder**from the dropdown:
+To create a folder, select + **Add** **item** and choose **New folder**from the menu:
 
-![Browser extension new folder](https://bitwarden.com/assets/1aPQBd9bT7uUf20Y1fZwSB/506e7010284c1e0d83b75204bac22eaa/2024-12-02_16-13-10.png)
+![Browser extension new folder](https://bitwarden.com/assets/1aPQBd9bT7uUf20Y1fZwSB/060a1b517f2064039c881d3af3b3aff2/Browser_extension_new_folder.png)
 *Browser extension new folder*
 
-Once created, you can rename or delete a folder at any time from the **Settings** → **Vault** → **Folders** menu.
+Once created, you can rename or delete a folder at any time from the ⚙️ **Settings** → **Vault** **Options** → **My folders** menu.
 
 ### Desktop
 
-To create a folder, select **New** → **Folder**:
+To create a folder, navigate to **My folders** and select + **Add folder**:
 
-![Add an item](https://bitwarden.com/assets/7xia34eJyx1K8Gy8IXajQ7/af2b2ef342350a68b000c405ee698ab4/2026-04-23_09-58-10.png)
-*Add an item*
+![Add a folder on desktop](https://bitwarden.com/assets/7nyGNVTPr4q0NTflZmuMrg/d6a1072be0039046f0f3a546259e4d39/Add_a_folder_desktop.png)
+*Add a folder on desktop*
 
-Once created, you can rename or delete a folder at any time using the [pencil] **Pencil** icon:
-
-![Edit a folder on desktop](https://bitwarden.com/assets/6t2aoywIMdBPMuJktnhEqA/53742fbe25b11095406c40ff6178d6c4/2026-04-23_10-46-29.png)
-*Edit a folder on desktop*
+Once created, you can rename or delete a folder at any time.
 
 ### Mobile
 
-To create a folder, tap the ⚙️ **Settings** menu, tap the **Vault**option, and tap the **Folders** option. Tap the + **Add** icon to add a folder. Once created, you can rename a folder from the same menu by tapping the folder, or delete the folder using the ⋮ menu:
+To create a folder, tap the ⚙️ **Settings** menu, tap the **Vault**option, and tap the **My folders** option. Tap the + **Add** icon to add a folder. Once created, you can rename a folder from the same menu by tapping the folder, or delete the folder using the ⋮ menu:
 
 ![Folders on mobile](https://bitwarden.com/assets/6IwzXSJHGmSeU7oIy4z8kZ/95620b58758e50fa0e8e22a65f2bfa15/2025-01-21_15-26-07.png)
 *Folders on mobile*
@@ -65,12 +62,12 @@ bw create folder <foldername>
 
 You can edit an existing folder using `bw edit <folderId>` and delete one using `bw delete folder <folderId>`. For more information, please refer the the Bitwarden [CLI documentation](https://bitwarden.com/help/cli/).
 
-Deleting a folder will not delete any vault items included in it and will not delete other folders that are nested into it or their contents. The folder itself, however, will be permanently deleted.
+Deleting a folder will not delete any vault items included in it and will not delete other folders that are nested into it or their contents. The folder itself, however, will be permanently deleted. Folders that were nested under it will no longer nest; see Nested folders below.
 
-> [!NOTE] Collections and folders difference
-> If you are a member of an organization, collections will be shown below your folders in the **Filters** menu.
+> [!NOTE] My folders and shared folders
+> If you're a member of a shared vault, you can filter your items by **Shared folders** as well as by My folders.
 > 
-> There are similarities between folders and collections. **Folders organize your individual vault** (but can include [shared items](https://bitwarden.com/help/sharing/)) and are unique to you, where collections are shared between members of organizations.
+> There are similarities between My folders and shared folders. **My folders organize your personal vault** (but can include [shared items](https://bitwarden.com/help/sharing/)) and are unique to you, while shared folders are shared with other members of a shared vault.
 
 ### Nested folders
 
@@ -79,49 +76,57 @@ Folders can be "nested" in order to logically organize them within your vault. T
 > [!NOTE] Searching inside folders 
 > Searching inside a "parent" folder will not include items in folders nested inside it as potential search results. For more information, see [search your vault](https://bitwarden.com/help/searching-vault/).
 
-![Nested folders ](https://bitwarden.com/assets/5blNMg0hJ9XW3Ts2qPRzF5/7a2bdfb7672c04a1a1fbae1068b8b422/2024-12-02_16-18-48.png)
-*Nested folders *
+To create a nested folder, select + **Add** a new folder. In the dialogue, use the **Nest folder under** option to create the nested folder. 
 
-To create a nested folder, give a new folder a name that includes the "parent" folder following by a forward slash (`/`) delimiter, for example `Socials/Forums`. You can also rename existing folders in the same way to nest them under other existing folders.
+![Nested folder](https://bitwarden.com/assets/1wL6Ic2z7gVUvYVK2WKZZN/bd20576263b5c9ae8f73d0478d50e7cd/Nested_folder.png)
+*Nested folder*
 
-If there is no folder with the corresponding "parent" name, the folder won't nest and its title will be displayed in-full.
+Renaming or deleting a parent folder doesn't change the folders nested under it. Because a nested folder is matched to its parent by name, a folder named `Finance/Analysis` stops nesting if you rename or delete Finance, and its full name is displayed instead. To nest it again, rename it to match the parent folder's new name, or create a folder with the original parent name.
+
+## Browse My folders
+
+In the web app, the **My folders** page lists your top-level folders. If a folder has other folders nested inside it, its subtitle shows how many folders are nested underneath it.
+
+Select a folder to see the folders nested inside it, shown as cards at the top of the page. You can keep selecting folders to move further down, and use the breadcrumbs at the top of the page to move back up.
+
+Each vault item can be in only one folder.
 
 ## Move items to a folder
 
-Once you have created a folder in your vault, there are a few ways to move items to it:
+Once you have created a folder, there are a few ways to move items to it:
 
 ### Web vault
 
 From the web vault, you can either:
 
-- Navigate to the **Add**item or **Edit**item screen, select your new folder from the **Folder** dropdown and **Save** your item:
+- Navigate to the **Edit**item screen, select your new folder from the **My folders** dropdown and **Save** your item:
 
-![Move item to a Folder](https://bitwarden.com/assets/4VfciDIbEZZFAG1AXbRf3S/275100f866612da15b4714adea8f1944/2024-12-02_16-20-15.png)
-*Move item to a Folder*
-- Navigate to the **Vaults** view, select the items you want to move, and use the action bar to select the📁 **Add to folder** button. On the move selected dialog box, choose the folder you want to move the item(s) to:
+![Move item to a folder](https://bitwarden.com/assets/4VfciDIbEZZFAG1AXbRf3S/ff80713d3dac82617f15f2cd16a1fd0c/Move_item_to_a_Folder.png)
+*Move item to a folder*
+- Navigate to the **All items** view, select the items you want to move, and use the action bar to select the📁 **Add to folder** button. On the move selected dialog box, choose the folder you want to move the item(s) to:
 
  
 
-![Move items to a folder ](https://bitwarden.com/assets/7zQPzdrcVIbPeX5E8LqTq/e1554b6cc22a5d50029ab8c5e61940f5/add_to_folder_bar.png)
-*Move items to a folder *
+![Move items to a folder](https://bitwarden.com/assets/6y6DNEI3xUKBh7BnKyNNur/d9804a9a64ee0381eca54c08607d1a26/Move_items_to_a_Folder.png)
+*Move items to a folder*
 
 ### Browser extension
 
-Open the vault item you want to move, select the **Edit** button, use the **Folder** dropdown to choose a folder, and select **Save**when you're done:
+Open the vault item you want to move, select the **Edit** button, use the **My folders** dropdown to choose a folder, and select **Save**when you're done:
 
-![Move item to a folder ](https://bitwarden.com/assets/6b8EOCtuuHmulnNQNJmWWk/f24c97777972b15ee5000e575f2b242c/2024-10-29_11-48-18.png)
-*Move item to a folder *
+![Move item to a folder browser extension](https://bitwarden.com/assets/6b8EOCtuuHmulnNQNJmWWk/cfb1b82bf0433e818391fb6e6fccccbf/move_item_to_a_folder_browser.png)
+*Move item to a folder browser extension*
 
 ### Desktop
 
-Select the items you want to move, and use the action bar to select the📁 **Add to folder** button. On the move selected dialog box, choose the folder you want to move the item(s) to:
+Select ⋮ **Edit** for the item you want to move. Select your new folder from the **My folders** dropdown and **Save** your item:
 
-![Add an item to a folder](https://bitwarden.com/assets/63jzyM75IRzhAbw5nNzMHx/cf70c299326b410b9345a7a047560fae/desktop_folder.png)
-*Add an item to a folder*
+![Add an item to a folder desktop](https://bitwarden.com/assets/63jzyM75IRzhAbw5nNzMHx/1a23717fe5e34c34e05d3674b600466f/Add_an_item_to_a_folder_desktop.png)
+*Add an item to a folder desktop*
 
 ### Mobile
 
-Open the vault item you want to move, tap the **Folders** dropdown, and choose the folder to move the item to:
+Open the vault item you want to move, tap the **My folders** dropdown, and choose the folder to move the item to:
 
 ![Move item to a folder on mobile](https://bitwarden.com/assets/169hAtd0PhW3BcYlSPy6vn/2618596e36941b06dabcb766327b664b/2025-01-22_09-44-03.png)
 *Move item to a folder on mobile*
@@ -146,4 +151,4 @@ bw get item 7ac9cae8-5067-4faf-b6ab-acfd00e2c328 <Markdown id="7j5zoKrVKfAeuwXSr
 > If you are unfamiliar with using any of these parts, please refer to the Bitwarden [CLI documentation](https://bitwarden.com/help/cli/).
 
 > [!NOTE] Organization sharing and folders 
-> Items [shared with you from an organization](https://bitwarden.com/help/sharing/) can be added to your folders, and doing so will only impact how the item appears in your individual vault (for example adding an item to a folder won't give anyone access to that folder, or change whether it's in a folder in their individual vaults).
+> Items [shared with you from an organization](https://bitwarden.com/help/sharing/) can be added to your folders, and doing so will only impact how the item appears in your personal vault (for example adding an item to a folder won't give anyone access to that folder, or change whether it's in a folder in their personal vaults).

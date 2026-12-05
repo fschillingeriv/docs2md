@@ -64,11 +64,17 @@ If you are using Let's Encrypt certificate, you will need to [manually update yo
 
 ### Q: How do I change the name of my self-hosted organization?
 
-**A:** First, change the name of the organization in the cloud using the web app. Once the cloud organization has been changed, you can re-download the license file and upload the new license file to your self-hosted organization as seen [here](https://bitwarden.com/help/licensing-on-premise/#organization-license/).
+**A:** First, change the name of the organization vault in the cloud using the web app. Once the cloud organization has been changed, you can re-download the license file and upload the new license file to your self-hosted organization as seen [here](https://bitwarden.com/help/licensing-on-premise/#organization-license/).
 
 ### Q: Why does the System Administrator Portal show an update available when update commands show I'm on the latest version?
 
 **A:** The System Administrator Portal will show an available update as soon as we release our cloud server, however as mentioned in the [release notes](https://bitwarden.com/help/releasenotes/), self-hosted server updates typically are made available a few days following cloud. Please wait a few days and try [updating your instance](https://bitwarden.com/help/updating-on-premise/) again. 
+
+### Q: Why doesn't my self-hosted server look like the screenshots in the Help Center?
+
+**A:** Bitwarden is rolling out a redesigned interface across its apps. Help Center screenshots and instructions show the redesign as it appears when connected to Bitwarden-hosted (cloud) servers. Self-hosted servers receive the redesign in a later server release than cloud, so your web vault, and the Bitwarden apps connected to your server, may look different from what's shown in the Help Center until your server is updated to a version that includes it.
+
+Until then, some buttons, menus, and labels may look different or appear in different places than described. For example, your server may still show **Organizations**, **Collections**, and **Folders** where the Help Center refers to vaults, **Shared folders**, and **My folders**. To get the redesigned interface, keep your server current by [updating your instance](https://bitwarden.com/help/updating-on-premise/) when new releases are available.
 
 ### Q: Can I run Bitwarden under a domain subfolder?
 

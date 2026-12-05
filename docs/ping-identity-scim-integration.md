@@ -7,9 +7,9 @@ URL: https://bitwarden.com/help/ping-identity-scim-integration/
 System for cross-domain identity management (SCIM) can be used to automatically provision and de-provision members and groups in your Bitwarden organization.
 
 > [!NOTE] SCIM vs. BWDC
-> SCIM integrations are available for **Teams and Enterprise organizations**. Customers not using a SCIM-compatible identity provider may consider using [Directory Connector](https://bitwarden.com/help/directory-sync/) as an alternative means of provisioning.
+> SCIM integrations are available for **Teams and Enterprise**. Customers not using a SCIM-compatible identity provider may consider using [Directory Connector](https://bitwarden.com/help/directory-sync/) as an alternative means of provisioning.
 
-This article will help you configure a SCIM integration with Ping Identity. Configuration involves working simultaneously with the Bitwarden web vault and Ping Identity Administrator dashboard. As you proceed, we recommend having both readily available and completing steps in the order they are documented.
+This article will help you configure a SCIM integration with Ping Identity. Configuration involves working simultaneously with the Bitwarden Admin Console and Ping Identity Administrator dashboard. As you proceed, we recommend having both readily available and completing steps in the order they are documented.
 
 ## Enable SCIM
 
@@ -18,7 +18,8 @@ This article will help you configure a SCIM integration with Ping Identity. Con
 
 To start your SCIM integration, open the Admin Console and navigate to **Settings**→ **SCIM provisioning**: 
 
-![SCIM provisioning](https://bitwarden.com/assets/6sw1kuK7GuZ3dfQkkbs6rV/3bdd579c1be5b1ada990036bd9a3a9d8/2026-09-11_09-13-53.png)
+![SCIM in the Admin Console](https://bitwarden.com/assets/6sw1kuK7GuZ3dfQkkbs6rV/590ea807938599b21a5c4dd6e34e6200/2026-10-06_09-04-47.png)
+*SCIM in the Admin Console*
 
 Select the **Enable SCIM**checkbox and take note of your **SCIM URL**and **SCIM API Key**. You will need to use both values in a later step.
 
@@ -80,7 +81,7 @@ Before syncing user groups and directories, a Rule is required to sync the user 
 ![Edit group provisioning](https://bitwarden.com/assets/10ztwQpTzsxZoi0vh83no6/f976a4f57d1fbe60b1f616f6114ce635/2024-10-09_15-11-57.png)
 2. Choose the group or groups to provision and select **Save**. Once saved, the directory will trigger a sync.
 
-## Finish User Onboarding
+## Finish user onboarding
 
 By default, when your users are provisioned by SCIM they'll be placed into a [Staged status](https://bitwarden.com/help/managing-users/#member-statuses/) from which you can [issue them invitations](https://bitwarden.com/help/managing-users/#invite-staged-members/). This behavior is controllable by the [**Automatically send email invitations**](https://bitwarden.com/help/about-scim/#invite-users-after-provisioning/) setting on the SCIM setup page. However and when you do issue invitations, instruct your users to [accept the invitation](https://bitwarden.com/help/managing-users/#accept/) and, once they have, [confirm them to the organization](https://bitwarden.com/help/managing-users/#confirm/).
 

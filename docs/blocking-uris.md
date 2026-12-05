@@ -18,6 +18,9 @@ To specify domains to block for browser extensions:
 3. Select **Add domain** and specify the domain you want to block on.
 4. Select **Save**.
 
+> [!NOTE] Block domains with GPO
+> If your organization vault uses log in with SSO, don't save identity provder (IdP) credentials to your vault, because you need them in order to access Bitwarden. To stop Bitwarden from offering to save them, administrators can [block the extension on the IdP's domain](https://bitwarden.com/help/browserext-deploy/#block-the-extension-on-your-identity-provider/) for all managed users.
+
 ### Android
 
 > [!NOTE] Support for URI blacklisting
@@ -50,4 +53,4 @@ For websites accessed via a web browser, a proper URI will be the `https://..` a
 > 
 > For iOS users, an app URI can be obtained by using autofill to open Bitwarden. Once Bitwarden is open, select the + icon on the top right corner of the screen. From here, copy the URI that has been included in the new vault item. Paste the URI into your existing login item for this app.
 
-``
+Domain exclusion does not register "full" URLs, only the domain component. For example, `https://github.com/bitwarden/browser` would resolve to `gitHub.com` when saved, meaning that the browser extension would explicitly not offer to save credentials for GitHub.

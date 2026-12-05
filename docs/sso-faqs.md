@@ -14,7 +14,7 @@ This article contains frequently asked questions (FAQs) regarding **SSO**. For m
 
 ### Q: Can I still authenticate with my master password if my organization uses SSO?
 
-**A:** Unless the organization has activated the [Require single sign-on authentication](https://bitwarden.com/help/policies/#require-single-sign-on-authentication/) policy, members with the [user role](https://bitwarden.com/help/user-types-access-control/) can still authenticate with a master password if they have one, however some [decryption options](https://bitwarden.com/help/sso-decryption-options/) might remove or prevent them from having a master password.
+**A:** Unless an administrator has activated the [Require single sign-on authentication](https://bitwarden.com/help/policies/#require-single-sign-on-authentication/) policy, members with the [user role](https://bitwarden.com/help/user-types-access-control/) can still authenticate with a master password if they have one, however some [decryption options](https://bitwarden.com/help/sso-decryption-options/) might remove or prevent them from having a master password.
 
 ### Q: Do I need to enter my SSO identifier every time I login?
 
@@ -24,7 +24,7 @@ This article contains frequently asked questions (FAQs) regarding **SSO**. For m
 
 ### Q: Is SSO compatible with SCIM or Directory Connector?
 
-**A:** Yes. Organizations may choose to leverage either of these to sync groups and group memberships.
+**A:** Yes. You can choose to leverage either of these to sync groups and group memberships.
 
 ### Q: How do I change pre-generated SSO configuration values?
 

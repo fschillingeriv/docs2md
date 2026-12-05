@@ -10,12 +10,11 @@ The results available for any search are dependent on what is currently opened t
 
 - If **All Items** is selected, searches will check all vault items for results.
 - If **Login** is selected, searches will check all login items for results.
-- If **My Folder** is selected, searches will check items in that folder for results (not including items in a [nested folder](https://bitwarden.com/help/folders/)).
-- If a **Collection** is selected, searches will check for results within the selected collection.
+- If **My folders** is selected, searches will check items in My folders for results (not including items in a [nested folder](https://bitwarden.com/help/folders/)).
+- If a **Shared folder** is selected, searches will check for results within the selected shared folder.
 
-The placeholder text in the search box will change to indicate the current search location:
-
-![Search a folder](https://bitwarden.com/assets/2Mdb392zQHEfC44zhwLmGl/9d208498c67672f81c47b66a3084853e/2024-12-02_16-28-17.png)
+![Search All items](https://bitwarden.com/assets/2Mdb392zQHEfC44zhwLmGl/043910fd86c646547273502274e5bce0/2026-11-09_14-44-26.png)
+*Search All items*
 
 ## Basic search
 

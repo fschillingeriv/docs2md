@@ -9,7 +9,8 @@ You typically only need to link to SSO if you're joining an organization with a 
 1. Open the web app, and select the ⋮ **Options**menu next to your organization.
 2. From the dropdown menu, select 🔗 **Link SSO**.
 
-![Link SSO](https://bitwarden.com/assets/cv0DGhcgyEbQEn4MvdJp5/fefb4158c09be8cf9804ed5579c2d7dc/Screenshot_2024-02-26_at_2.07.03_PM.png)
+![Link SSO](https://bitwarden.com/assets/cv0DGhcgyEbQEn4MvdJp5/515a3a2d895d7f6b34b624f2f9333a78/2026-11-02_09-25-58.png)
+*Link SSO*
 
 Once linked, you'll be able to [log in to the account with SSO](https://bitwarden.com/help/using-sso/).
 

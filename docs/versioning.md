@@ -18,6 +18,7 @@ This hasn't always been the case, though. Prior to May 2022, clients and server 
 To find your self-hosted server's version, log in to the [System Administrator Portal](https://bitwarden.com/help/system-administrator-portal/). **Server**and **Web**versions will be listed on the dashboard. If the **Installed**versions don't match the **Latest** versions, [update your server](https://bitwarden.com/help/updating-on-premise/):
 
 ![Self-hosted server version](https://bitwarden.com/assets/2CakVlacGDcaICXzgQEBH6/c474a0bcc99fc4f739cd3766387263a7/Screen_Shot_2022-09-30_at_9.25.41_AM.png)
+*Self-hosted server version*
 
 You can also check the `bitwarden.sh`/`bitwarden.ps1` file to see which versions are installed. Running `updateself` will update these if newer versions are available, and running` update` will update Bitwarden containers based on what's listed in the `.sh`/`.ps1` file.
 
@@ -29,7 +30,8 @@ To get a client application's version:
 
 Navigate to the ⚙️ **Settings**tab and select **About** → **About Bitwarden**:
 
-![Browser extension version](https://bitwarden.com/assets/4EkEPm8QGo6KCPTCnn4Pg5/090ff5cd26b2fddeedcbddf9edf49e7a/2024-12-04_10-10-53.png)
+![Browser extension version](https://bitwarden.com/assets/4EkEPm8QGo6KCPTCnn4Pg5/32bc6f36fcb1735fecb879ffedcdef8a/browser_extension_version.png)
+*Browser extension version*
 
 ### Desktop app
 
@@ -42,6 +44,7 @@ On Windows or Linux, select **Help**[arrow-circle-right]**About Bitwarden**. On 
 Navigate to the ⚙️ **Settings**tab and select the **About** option to view the version you're on: 
 
 ![Mobile app version](https://bitwarden.com/assets/3zYXLGYrfsJZuGwlT7Vq3v/9db9b271b977e94468cdf04b8cab70f2/2025-01-22_10-19-54.png)
+*Mobile app version*
 
 ## Bitwarden Authenticator
 

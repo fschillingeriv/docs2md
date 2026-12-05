@@ -16,9 +16,9 @@ Learn more about [Bitwarden Secrets Manager pricing and compare plans](https://b
 
 ### Q: Can I self-host Secrets Manager?
 
-**A**: Enterprise organizations can self-host Bitwarden Secrets Manager alongside their existing self-hosted installations. If you haven't self-hosted Bitwarden before, use [this guide](https://bitwarden.com/help/self-host-an-organization/) to set yourself on the right track.
+**A**: Enterprise plans can self-host Bitwarden Secrets Manager alongside their existing self-hosted installations. If you haven't self-hosted Bitwarden before, use [this guide](https://bitwarden.com/help/self-host-an-organization/) to set yourself on the right track.
 
-If you are already self-hosting an Enterprise Bitwarden organization and want to get access to Secrets Manager on that server:
+If you are already self-hosting an Enterprise shared vault and want to get access to Secrets Manager on that server:
 
 1. Sign up for a Secrets Manager subscription in your cloud-hosted Bitwarden organization.
 2. Update your self-hosted server to, at a minimum, 2023.10.0
@@ -26,7 +26,7 @@ If you are already self-hosting an Enterprise Bitwarden organization and want to
 
 ### Q: Do Families plans support Secrets Manager?
 
-**A**: Bitwarden offers Secrets Manager subscriptions for Free, Teams, and Enterprise organizations. If you have a Families plan and would like to use Bitwarden Secrets Manager, simply create a new Free organization and sign up for Secrets Manager following [these steps](https://bitwarden.com/help/secrets-manager-quick-start/).
+**A**: Bitwarden offers Secrets Manager subscriptions for Free, Teams, and Enterprise plans. If you have a Families plan and would like to use Bitwarden Secrets Manager, simply create a new Free shared vault and sign up for Secrets Manager following [these steps](https://bitwarden.com/help/secrets-manager-quick-start/).
 
 ### Q: How do I contact Bitwarden if I have support questions?
 

@@ -4,15 +4,7 @@ URL: https://bitwarden.com/help/provider-events/
 
 # Provider Event Logs
 
-## What are event logs?
-
-Event logs are timestamped records of events that occur within your Provider. Event logs for the Provider are accessible only to [Provider admins](https://bitwarden.com/help/provider-users/) from the **Manage** → **Event logs** view of the Provider Portal:
-
-![Provider event logs ](https://bitwarden.com/assets/78qTc5NI4nFDbpxWMDjwJz/e17201d717128c15e9fb55e55be6b57c/2024-12-05_09-44-47.png)
-
-Selecting the **Export** button will create a `.csv` of all events within the specified date range:
-
-![Export Provider event logs ](https://bitwarden.com/assets/1BYgVWThvhR5CWpNKBTuOT/862268581c453d9f3a0aa25df477f9ef/2024-12-05_09-44-47.png)
+Event logs are timestamped records of events that occur within your Provider. Event logs for the Provider are accessible only to [Provider admins](https://bitwarden.com/help/provider-users/) from the **Manage** → **Event logs** view of the Provider Portal. You can also select the **Export** button to create a `.csv` of all events within the specified date range.
 
 ### Events
 
@@ -28,4 +20,4 @@ Event logs record several different types of events for Providers. The event log
 - Removed organization *organization-identifier*
 
 > [!NOTE] Provider events not in event log
-> Provider events do not currently roll up the events logged for each [client organization](https://bitwarden.com/help/providers/#client-organizations/). Provider users can access organization event logs from the client organization's vault. [Learn more](https://bitwarden.com/help/event-logs/).
+> Provider events do not currently roll up the events logged for each [client](https://bitwarden.com/help/providers/#client-organizations/). Provider users can access event logs from the client's Admin Console. [Learn more](https://bitwarden.com/help/event-logs/).

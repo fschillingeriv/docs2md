@@ -23,11 +23,13 @@ Cloudflare Zero Trust is a cloud-based proxy identity and access management plat
 
 Log in to the Bitwarden web app and open the Admin Console using the product switcher:
 
-![Product switcher](https://bitwarden.com/assets/2uxBDdQa6lu0IgIEfcwMPP/e3de3361749b6496155e25edcfdcf08b/2024-12-02_11-19-56.png)
+![Switch between products](https://bitwarden.com/assets/2uxBDdQa6lu0IgIEfcwMPP/44c91811c096d159ede1222f550f4076/2026-10-05_10-53-05.png)
+*Switch between products*
 
-Open your organization's **Settings** → **Single sign-on** screen:
+Open the Admin Console's **Settings** → **Single sign-on** screen:
 
-![SAML 2.0 configuration ](https://bitwarden.com/assets/20720mRAluo6crSdTiYJrn/1175889d7f6ab42fe7614f34cdd1dcdd/2024-12-04_09-41-15.png)
+![Single sign-on setup](https://bitwarden.com/assets/20720mRAluo6crSdTiYJrn/bb401dd7f7f22823e78de95ef35169f1/2026-10-06_09-29-24.png)
+*Single sign-on setup*
 
 If you haven't already, create a unique **SSO identifier**for your organization and select **SAML**from the the **Type**dropdown. Keep this screen open for easy reference.
 
@@ -38,7 +40,7 @@ You can turn off the **Set a unique SP entity ID**option at this stage if you wi
 
 ## Create a Cloudflare Zero Trust login method
 
-Create a Cloufdlare Zero Trust login method:
+Create a Cloudflare Zero Trust login method:
 
 1. Navigate to [Cloudflare Zero Trust](https://dash.cloudflare.com/login) and log in or create an account.
 2. Configure a domain, which will act as the URL used by your users to access your applications or **App Launcher**, for example `https://my-business.cloudflareaccess.com/`. From the Cloudflare Zero Trust menu , select **Settings**→**Custom Pages**:
@@ -68,13 +70,13 @@ After an IdP has been configured, you'll have to create a Cloudflare Zero Trust 
 
 ![Add an application Cloufflare Zero Trust](https://bitwarden.com/assets/1zm03fKF8Nqu30YbH7duoo/58e66188a1437c3339daee414d7f9bb3/2024-07-08_10-43-34.png)
 
-3. In the Bitwarden web vault, open your organization and navigate to the **Settings**→ **Single Sign-On** screen. Use information from the web vault to fill-in information on the **Configure app**screen:
+3. In the Bitwarden web app, open the Admin Console and navigate to the **Settings**→ **Single Sign-On** screen. Use information from the Admin Console to fill-in information on the **Configure app**screen:
 
 | **Key** | **Description** |
 |------|------|
 | **Application** | Enter `Bitwarden`. |
-| **Entity ID** | Copy the **SP entity ID**from the Bitwarden Single Sign-On page into this field. |
-| **Assertion Consumer Service URL** | Copy the **Assertion consumer service (ACS) URL**from the Bitwarden Single Sign-On page into this field. |
+| **Entity ID** | Copy the **SP entity ID**from the Single Sign-On page into this field. |
+| **Assertion Consumer Service URL** | Copy the **Assertion consumer service (ACS) URL**from the Single Sign-On page into this field. |
 | **Name ID Format** | Select **Email**from the dropdown menu. |
 
 > [!NOTE] CFZT OIDC
@@ -93,25 +95,26 @@ After an IdP has been configured, you'll have to create a Cloudflare Zero Trust 
 
 7. Once access policies have been configured, scroll to the top and select **Next**.
 
-8. While on the **Setup** screen, copy the following values and input them into their respective fields on the Bitwarden **Single Sign-On**page:
+8. While on the **Setup** screen, copy the following values and input them into their respective fields on the Admin Console **Single Sign-On**page:
 
 | **Key** | **Description** |
 |------|------|
 | **SSO endpoint** | The SSO endpoint directs where your SaaS application will send login requests. This value will be entered into the **Single Sign On Service URL** field in Bitwarden. |
-| **Access Entity ID or Issuer** | The Access Entity ID or Issuer is the unique identifier of your SaaS application. This will value will be entered into the **Entity ID** field on Bitwarden. |
-| **Public key** | The Public key is the access public certificate that will be used to verify your identity. This value will be entered into the **X509 Public Certificate** field on Bitwarden. |
+| **Access Entity ID or Issuer** | The Access Entity ID or Issuer is the unique identifier of your SaaS application. This will value will be entered into the **Entity ID** field in Bitwarden. |
+| **Public key** | The Public key is the access public certificate that will be used to verify your identity. This value will be entered into the **X509 Public Certificate** field in Bitwarden. |
 
-9. After the values have been entered into Bitwarden, select **Save**on the Bitwarden Single Sign-On screen and select **Done**on the Cloudflare page to save the application. 
+9. After the values have been entered into Bitwarden, select **Save**on the Admin Console Single Sign-On screen and select **Done**on the Cloudflare page to save the application. 
 
 10. To create a bookmark to the Bitwarden login with SSO screen, select **Add an application**→ **Bookmark**. Check that the Bookmark is visible in the **App launcher**.
 
 ## Test the configuration
 
-Once your configuration is complete, test it by navigating to [https://vault.bitwarden.com](http://www.vault.bitwarden.com/) or [https://vault.bitwarden.eu](https://vault.bitwarden.eu/), entering your email address and selecting the **Use single sign-on** button:
+Once your configuration is complete, test it by navigating to the Bitwarden login screen, entering your email address and selecting the **Use single sign-on** button:
 
-![Log in options screen](https://bitwarden.com/assets/3BdlHeogd42LEoG06qROyQ/c68021df4bf45d72e9d37b1fbf5a6040/login.png)
+![Log in to Bitwarden](https://bitwarden.com/assets/3BdlHeogd42LEoG06qROyQ/a9f5c45f187d73e9977289b848882ea3/2026-10-06_09-48-07.png)
+*Log in to Bitwarden*
 
-Enter the configured organization identifier and select **Log In**. If your implementation is successfully configured, you will be redirected to a Cloudflare Access screen, where you can select the IdP to login with:
+Enter the [configured SSO identifier](https://bitwarden.com/help/configure-sso-saml/#step-1-set-an-organization-identifier/) and select **Log In**. If your implementation is successfully configured, you will be redirected to a Cloudflare Access screen, where you can select the IdP to login with:
 
 ![Cloudflare IdP selection](https://bitwarden.com/assets/5SyHu8lc0ZJqjpL4hF53ie/b0d661e6772b58f681c47b7b01ebbaa0/Screen_Shot_2022-10-12_at_5.15.39_PM__2_.png)
 

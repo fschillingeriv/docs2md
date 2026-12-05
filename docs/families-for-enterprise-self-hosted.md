@@ -4,7 +4,7 @@ URL: https://bitwarden.com/help/families-for-enterprise-self-hosted/
 
 # Self-hosting Families Sponsorships
 
-Members of [enterprise organizations](https://bitwarden.com/help/about-organizations/#types-of-organizations/) are offered a **free Families organization** sponsorship that can be applied to a new or pre-existing Families organization and redeemed directly from the web vault.
+Members of [Enterprise plans](https://bitwarden.com/help/about-organizations/#types-of-organizations/) are offered a **free Families plan** **sponsorship** that can be applied to a new or pre-existing Families plans and redeemed directly from the web vault.
 
 > [!NOTE] Families License
 > If you're looking for information on updating a license for a non-sponsored self-hosted Families organization, see [here](https://bitwarden.com/help/licensing-on-premise/#update-organization-license/).
@@ -50,7 +50,7 @@ Once cloud communication is enabled at the server-level, a sync token needs to b
 
 1. Open the cloud web app and open the Admin Console using the product switcher:
 
-![Product switcher](https://bitwarden.com/assets/2uxBDdQa6lu0IgIEfcwMPP/e3de3361749b6496155e25edcfdcf08b/2024-12-02_11-19-56.png)
+![Switch between products](https://bitwarden.com/assets/2uxBDdQa6lu0IgIEfcwMPP/44c91811c096d159ede1222f550f4076/2026-10-05_10-53-05.png)
 2. Navigate to **Billing** → **Subscription**.
 3. Scroll down to the Self-hosting section and select the **Set up billing sync **button.
 4. Enter your master password and select **Generate token**.

@@ -37,9 +37,9 @@ To create a new SSH key:
 
 1. Select the **New** button and choose **SSH key** as the item type:
 
-![Create new SSH key on desktop](https://bitwarden.com/assets/1XYC3HwXOTMAPvyW1GS3Mk/82a46735327f9085d9380fbb8053b161/new_ssh_key-curent_ui.png)
+![Create new SSH key on desktop](https://bitwarden.com/assets/1XYC3HwXOTMAPvyW1GS3Mk/63fe85dd180c24ee7b032ed4dd6470c2/Create_new_SSH_key_desktop.png)
 *Create new SSH key on desktop*
-2. Fill in remaining details such as **Name**and select the [save-changes] Save icon once you are finished.
+2. Fill in remaining details such as **Name**and select **Save** once you are finished.
 
 > [!NOTE] Create SSH key only ED25519
 > At this time, Bitwarden can only generate `ED25519` type SSH keys.
@@ -50,16 +50,16 @@ To edit an existing SSH key, locate it in your vault and select **Edit**. Editab
 
 ### Organization SSH keys
 
-SSH keys can be created and stored in an organization collection. Organization members with appropriate permissions may create, manage, and access SSH keys owned by an organization. Learn more about [collection permissions](https://bitwarden.com/help/collection-permissions/).
+SSH keys can be created and stored in an organization's vault. Organization members with appropriate permissions may create, manage, and access SSH keys owned by an organization. Learn more about [permissions](https://bitwarden.com/help/shared-folder-permissions/).
 
-To add a new shared SSH key to the organization vault:
+To add a new shared SSH key to the organization's shared folder:
 
 1. On the Vault view of the desktop or web app, select the + **New button** and select **SSH key**.
 
 > [!TIP] Can also be done from Admin Console
 > Organization [owners, admins, and some custom users](https://bitwarden.com/help/user-types-access-control/) can also take this step directly from the **Admin Console** to skip some of the steps in this process.
-2. Using the **Owner** dropdown, choose the organization you want this item to be owned by.
-3. Using the **Collections** dropdown, choose the collection(s) to share this item with.
+2. Using the **Vault** dropdown, choose the organization you want this item to be owned by.
+3. Using the **Shared folders** dropdown, choose the folder(s) to share this item with.
 
 > [!NOTE] SSH key sharing best practices
 > In general, resources that use SSH keys can support per-user keys. We recommend reviewing SSH key best practices before sharing SSH keys to an organization.
@@ -76,7 +76,7 @@ The import function for SSH keys is available on the Bitwarden desktop app. Usin
 
  - At this time, imported keys must be in **OpenSSH** or **PKCS#8** format.
 
-![Import an SSH key](https://bitwarden.com/assets/5QTvyu39h3o0azkjU26P3t/c4987845f91b73efadaa8165f25b4524/Import.png)
+![Import an SSH key](https://bitwarden.com/assets/5QTvyu39h3o0azkjU26P3t/491155ea41f7bd3c317e820fd4c7c9ec/Import_an_SSH_key.png)
 *Import an SSH key*
 
 > [!NOTE] import SSH must be in OpenSSH format

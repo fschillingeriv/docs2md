@@ -15,7 +15,8 @@ To get your personal API key:
 
 1. In the Bitwarden web app, navigate to **Settings** → **Security** → **Keys**:
 
-![Keys settings](https://bitwarden.com/assets/3IHpaOpEB5a13TF3B3RqqB/fab175095404a90d9d372542745bb9bb/Keys_settings.png)
+![Keys settings](https://bitwarden.com/assets/3IHpaOpEB5a13TF3B3RqqB/443341c0685c931cfc7d29601f55deec/2026-10-15_11-50-11.png)
+*Keys settings*
 2. Select the **View API key** button and enter your master password to validate access.
 3. From the **API key** dialog box, copy the **client_secret:** value, which is a random string like `efrbgT9C6BogEfXi5pZc48XyJjfpR`.
 

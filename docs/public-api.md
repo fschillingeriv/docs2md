@@ -4,7 +4,7 @@ URL: https://bitwarden.com/help/public-api/
 
 # Bitwarden Public API
 
-The Bitwarden Public API provides organizations a suite of tools for managing members, collections, groups, event logs, and policies.
+The Bitwarden Public API provides organizations a suite of tools for managing members, shared folders (collections), groups, event logs, and policies.
 
 > [!NOTE] Management of vault items in CLI
 > This API does not allow for management of individual vault items. If this is what you need to accomplish, use the [Vault Management API](https://bitwarden.com/help/bitwarden-apis/#vault-management-api/) instead.
@@ -40,7 +40,10 @@ The API uses bearer access tokens to authenticate with protected API endpoints. 
 > [!NOTE] API key authentication
 > The API key used to authenticate with the Public API is **not the same** as the [personal API Key](https://bitwarden.com/help/personal-api-key/). Organization API keys will have a `client_id` with format `"organization.ClientId"`, whereas personal API keys will have a `client_id` with format `"user.clientId"`.
 
-The API Key `client_id` and `client_secret` can be obtained by an owner from the Admin Console vault by navigating to **Settings** → **Organization info** screen and scrolling down to the **API key** section:
+The API Key `client_id` and `client_secret` can be obtained by an owner from the Admin Console vault by navigating to **Settings** → **Organization info** screen and scrolling down to the **API Key** section:
+
+![Organization API key](https://bitwarden.com/assets/37WVy8bz6pQA6th0FjuZLB/d5b250d55d47235e7999d1b4e8a9ddf4/Organization_API_key_.png)
+*Organization API key*
 
 ![Get organization API key ](https://bitwarden.com/assets/1Mq824Xunm2wmzd8f905AJ/792cca9c6edddee71abfc350479ec813/Screenshot_2024-02-28_at_2.43.34_PM.png)
 

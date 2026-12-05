@@ -31,11 +31,10 @@ If you already have a Bitwarden account, complete the following steps to start y
 7. In the **Summary** section, select whether you'd like to be billed **Annually** or **Monthly**.
 
 > [!TIP] Activate SM during org creation
-> If you want to use [Secrets Manager](https://bitwarden.com/help/secrets-manager-overview/), complete the following steps to add it to your plan:
+> If you want your organization to have access to [Secrets Manager](https://bitwarden.com/help/secrets-manager-overview/), select the **Subscribe to Secrets Manager** box and set the number of users seats and additional machine accounts you want to have before checking out.
 > 
-> 1. In the More from Bitwarden section, select the **Add Secrets Manager**checkbox.
-> 2. In the **User seats** field, specify the number of seats to purchase for Secrets Manager. This must be lower than or equal to the number of seats specified for your Password Manager subscription.
-> 3. In the **Additional service accounts**field, specify the number of service accounts to add to Secrets Manager. Teams and Enterprise plans come pre-packaged with 50 and 200 service accounts, respectively.
+> - **User seats**: This must be lower than or equal to the number of seats specified for your Password Manager subscription.
+> - **Additional machine accounts**: Teams and Enterprise plans come pre-packaged with 50 and 200 service accounts, respectively.
 8. Enter your **Payment information** and select **Submit**.
 
 ### Next steps

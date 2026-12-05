@@ -19,11 +19,13 @@ To choose which server you're logging into or creating an account on, use the **
 
 ### Web app
 
-![Region selector on web app](https://bitwarden.com/assets/30W3B0aJy0dzO0pKTaBr7h/ed4fa669856dc3b13dbd80a1e0b237b5/2024-12-04_10-09-00.png)
+![Region selector on web app](https://bitwarden.com/assets/30W3B0aJy0dzO0pKTaBr7h/c69941715cb8b65d9d63b055e4e158fb/Region_selector_on_web.png)
+*Region selector on web app*
 
 ### Browser extension
 
-![Region selector on browser extensions](https://bitwarden.com/assets/4Kas8J6TjKZWMdaTo7pZMX/7d33be1c411bcf7eaf0816842beb824b/2025-02-18_14-09-00.png)
+![Region selector on browser extensions](https://bitwarden.com/assets/4Kas8J6TjKZWMdaTo7pZMX/a1facc917b55255fdb2720199a4a3f3e/Region_selector_on_browser_extensions.png)
+*Region selector on browser extensions*
 
 ### Mobile app
 
@@ -31,5 +33,5 @@ To choose which server you're logging into or creating an account on, use the **
 
 ### Desktop app
 
-![Region selector on desktop](https://bitwarden.com/assets/3FlU02971dqGGkp86WJJc5/e5c40a136a11ee48c5e74a068bda2405/2026-04-23_09-17-05.png)
+![Region selector on desktop](https://bitwarden.com/assets/3FlU02971dqGGkp86WJJc5/ebb0f04d87ae562aacbbac32e8652288/Region_selector_desktop.png)
 *Region selector on desktop*

@@ -7,9 +7,9 @@ URL: https://bitwarden.com/help/okta-scim-integration/
 System for cross-domain identity management (SCIM) can be used to automatically provision and de-provision members and groups in your Bitwarden organization. 
 
 > [!NOTE] SCIM vs. BWDC
-> SCIM integrations are available for **Teams and Enterprise organizations**. Customers not using a SCIM-compatible identity provider may consider using [Directory Connector](https://bitwarden.com/help/directory-sync/) as an alternative means of provisioning.
+> SCIM integrations are available for **Teams and Enterprise**. Customers not using a SCIM-compatible identity provider may consider using [Directory Connector](https://bitwarden.com/help/directory-sync/) as an alternative means of provisioning.
 
-This article will help you configure a SCIM integration with Okta. Configuration involves working simultaneously with the Bitwarden web vault and Okta Admin Portal. As you proceed, we recommend having both readily available and completing steps in the order they are documented.
+This article will help you configure a SCIM integration with Okta. Configuration involves working simultaneously with the Bitwarden Admin Console and Okta Admin Portal. As you proceed, we recommend having both readily available and completing steps in the order they are documented.
 
 ## Supported features
 
@@ -38,8 +38,8 @@ To start your SCIM integration:
 3. Select **Save**.
 4. Your **SCIM URL**and **SCIM API key** will appear, which you will later [enter in Okta](https://bitwarden.com/help/okta-scim-integration/#connect-your-bitwarden-organization/):
 
-![SCIM provisioning](https://bitwarden.com/assets/6sw1kuK7GuZ3dfQkkbs6rV/3bdd579c1be5b1ada990036bd9a3a9d8/2026-09-11_09-13-53.png)
-*SCIM provisioning*
+![SCIM in the Admin Console](https://bitwarden.com/assets/6sw1kuK7GuZ3dfQkkbs6rV/590ea807938599b21a5c4dd6e34e6200/2026-10-06_09-04-47.png)
+*SCIM in the Admin Console*
 
 By default, a user provisioned through SCIM is placed into a [Staged status](https://bitwarden.com/help/managing-users/#member-statuses/) from which they can be [issued an invitation to join the organization](https://bitwarden.com/help/managing-users/#invite-staged-members/). You can change this behavior with the **Automatically send email invitations** setting, found on the same **Settings** → **SCIM provisioning** screen referenced above:
 

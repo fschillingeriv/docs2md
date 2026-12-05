@@ -4,7 +4,7 @@ URL: https://bitwarden.com/help/encrypted-export/
 
 # Encrypted Exports
 
-Vault data can be exported in an encrypted `.json` file [for individuals](https://bitwarden.com/help/export-your-data/) and [for organizations](https://bitwarden.com/help/export-organization-items/). Two encrypted export types are available: 
+Vault data can be exported in an encrypted `.json` file [from an individual vault](https://bitwarden.com/help/export-your-data/) and [from a shared vault](https://bitwarden.com/help/export-shared-vaults/). Two encrypted export types are available: 
 
 - **Account restricted:** Export an encrypted file that can only be re-imported to the Bitwarden account or organization that generated the encrypted export file. This process utilizes the relative [account](https://bitwarden.com/help/account-encryption-key/) or organization encryption key specific to the restricted export.
 - **Password protected:** Export an encrypted file protected with a password of your choosing. This file can be decrypted with the password and can be imported to any Bitwarden account. The specified password is salted, used to derive an encryption key using [your configured KDF settings](https://bitwarden.com/help/kdf-algorithms/#changing-kdf-algorithms/), and finally stretched with HDKF into a new encryption key, which encrypts your data, and message authentication code (MAC).
@@ -48,6 +48,6 @@ Will look something like:
 ## Next steps
 
 - Create an encrypted export [as an individual user](https://bitwarden.com/help/export-your-data/).
-- Create an encrypted export [of your organization data](https://bitwarden.com/help/export-organization-items/).
+- Create an encrypted export [of your shared vault data](https://bitwarden.com/help/export-shared-vaults/).
 - Re-import an encrypted export [as an individual user](https://bitwarden.com/help/import-data/).
-- Re-import an encrypted export [as an organization](https://bitwarden.com/help/import-to-org/).
+- Re-import an encrypted export [as a member of a shared vault](https://bitwarden.com/help/import-to-shared-vault/).

@@ -13,8 +13,8 @@ This article addresses frequently asked questions after an organization owner ha
 
 If you have access to the owner's account credentials:
 
-1. **Access the Admin console to invite a new owner or transfer ownership**: If you have the credentials of the owner account, you may directly access the organization's [admin console](https://bitwarden.com/help/getting-started-organizations/). This will allow you to perform several tasks including inviting a new owner, transferring ownership, and making necessary changes.
-2. **Backup the organization data**: Ensure that all important organizational data is backed up to prevent data loss in the future. Learn more [here](https://bitwarden.com/help/export-organization-items/).
+1. **Access the Admin console to invite a new owner or transfer ownership**: If you have the credentials of the owner account, you may directly access the [Admin Console](https://bitwarden.com/help/getting-started-organizations/). This will allow you to perform several tasks including inviting a new owner, transferring ownership, and making necessary changes.
+2. **Backup the shared vault data**: Ensure that all shared vault data is backed up to prevent data loss in the future. Learn more [here](https://bitwarden.com/help/export-shared-vaults/).
 3. **Set up admins or backup owners for access redundancy**: Ensure that multiple admins or backup owners are in place for future access continuity and management of the account.
 
 ## The organization owner has left and I do not have access to their account credentials 
@@ -30,13 +30,13 @@ Are there any current admins in the organization?
 
 ### No
 
-- **Attempt to recover the account**: If no admins exist, you will need to manually back up your organization data and start over as soon as possible. To backup the organization information:
+- **Attempt to recover the account**: If no admins exist, you will need to manually back up your shared vault data to start over as soon as possible. To backup your shared vault data:
 
- - Export organizational vault data using the Bitwarden [export](https://bitwarden.com/help/export-your-data/#export-an-organization-vault/). This requires a user to have a [custom role](https://bitwarden.com/help/user-types-access-control/#custom-role/) with access to import/export.
+ - Export shared vault data using the Bitwarden [export](https://bitwarden.com/help/export-your-data/#export-an-organization-vault/). This requires a user to have a [custom role](https://bitwarden.com/help/user-types-access-control/#custom-role/) with access to import/export.
  - If no users have custom role with access to Bitwarden export, users may manually copy & paste data for an export of organization vault data.
 
 > [!NOTE] Subscription lapse before backup
-> If the organization's subscription lapses before you can perform a backup, please contact support to request a temporary service activation in order to export organizational data.
+> If the organization's subscription lapses before you can perform a backup, please contact support to request a temporary service activation in order to export shared vault data.
 
 ## I have to cancel an active subscription
 

@@ -16,11 +16,13 @@ To generate a strong password:
 
 Select **Tools** → **Generator**from the navigation:
 
-![Web app password generator](https://bitwarden.com/assets/70bx0hWvxAvkz5RJdIj04n/63febc4043e13292461c768d910cd450/2025-02-14_11-00-10.png)
+![Web app password generator](https://bitwarden.com/assets/70bx0hWvxAvkz5RJdIj04n/ea6c802521c0c7ad73e1afe936b85c5e/Webb_app_password_generator.png)
+*Web app password generator*
 
 The [options you specify](https://bitwarden.com/help/generator/#password-types/) on this page will be saved until you log out of the web app. You can also quickly generate a strong password using those same options directly from the Add or Edit Item screens using the [generate] **Generate**button:
 
-![In-item password generator](https://bitwarden.com/assets/5ZVBOSK13MaXJ2S8iJTOMX/1324db87fd867667cbb6e8c1c1f4539a/2024-12-02_14-44-30.png)
+![In-item password generator](https://bitwarden.com/assets/5ZVBOSK13MaXJ2S8iJTOMX/32ced67b4da0911c8fa9c16cffdd1eeb/In-item_password_generator.png)
+*In-item password generator*
 
 > [!NOTE] Generator history
 > Select [**Generator history**](https://bitwarden.com/help/password-and-generator-history/#generator-history/) to access passwords and usernames created in either location with that specific client—even if you don't save them to an item. This history is cleared when you log out.
@@ -29,15 +31,18 @@ The [options you specify](https://bitwarden.com/help/generator/#password-types/)
 
 Select the [generate] **Generator** tab:
 
-![Browser extension password generator](https://bitwarden.com/assets/6eOmI3kZOdnfw9i5JinfUD/f1a7129244f49c7d904664632e329076/2024-10-29_10-34-01.png)
+![Browser extension password generator](https://bitwarden.com/assets/6eOmI3kZOdnfw9i5JinfUD/557ae8904e6f935549fd8f4311894cf1/Browser_extension_password_generator.png)
+*Browser extension password generator*
 
 You can also generate a strong password from the Edit screen using the [generate] **Generate**button:
 
-![Browser extension password generator](https://bitwarden.com/assets/2Cbja6OBxW2S6GVxLOqlYh/b71de03b37f5a4f4960e344a5b17cc01/2024-10-29_10-35-25.png)
+![Browser extension password generator](https://bitwarden.com/assets/2Cbja6OBxW2S6GVxLOqlYh/af4cbccd63f04499e8ae6c28a1730d95/Browser_extension_edit_item_password_generator.png)
+*Browser extension password generator*
 
 If you're creating an account that isn't stored in Bitwarden, you can also use the inline autofill menu to generate and autofill a password using the **Fill generated password** prompt:
 
-![Fill generated password](https://bitwarden.com/assets/2JcceqWgFbk4ViLCMe6qm5/52dcfb7c47aba3220af566bbf74b2c09/2025-04-25_10-22-53.png)
+![Fill generated password](https://bitwarden.com/assets/2JcceqWgFbk4ViLCMe6qm5/e2069870f1da5413ab7a91705d3f8bf0/fill_generated_password.png)
+*Fill generated password*
 
 When using inline, use the [generate] generate button to generate a new password until you're satisfied with it. Inline password generation uses the settings from the browser extension's **Generator** tab. Make sure you select **New login** when prompted to save the login to Bitwarden. [Learn more](https://bitwarden.com/help/auto-fill-browser/#use-the-inline-autofill-menu/).
 
@@ -48,12 +53,12 @@ When using inline, use the [generate] generate button to generate a new password
 
 Select **Generator** from the navigation menu:
 
-![Desktop app password generator](https://bitwarden.com/assets/6cFQ3iojZXLy1ZIdIXp6Zr/bf4dfb3537ea709542432997aa4f6986/2026-04-23_10-54-46.png)
+![Desktop app password generator](https://bitwarden.com/assets/6cFQ3iojZXLy1ZIdIXp6Zr/0c76d216e37fa5daf5aa481bc653ef4d/Desktop_app_password_generator.png)
 *Desktop app password generator*
 
 You can also generate a strong password from the Add/Edit Item screen using the [generate] **Generate**button:
 
-![Desktop app password generator](https://bitwarden.com/assets/6VInVRr9tZBOndfe4VrpXf/789852c09b48e1ac121347d224816d09/2026-04-23_10-48-31-4.png)
+![Desktop app password generator](https://bitwarden.com/assets/6VInVRr9tZBOndfe4VrpXf/b97484cf85445c999d9948bcae69d0d1/Desktop_app_edit_item_password_generator.png)
 *Desktop app password generator*
 
 > [!NOTE] Generator history
@@ -125,10 +130,12 @@ You can create a username from the dedicated generator tool or when editing a ne
 
 - Go to **Tools** → **Generator**from the navigation. Then, select **Username**:
 
-![Web app username generator](https://bitwarden.com/assets/2862v5xPV5qQM7XfdUvNlI/0f8fe47b6d9efb0a6d77b245a1f63cdf/2025-02-14_11-02-02.png)
+![Web app username generator](https://bitwarden.com/assets/2862v5xPV5qQM7XfdUvNlI/46478eb06a77fba15cda1113aa0e4857/Web_app_username_generator.png)
+*Web app username generator*
 - On an item's **Edit login** screen, select the [generate] **Generate** icon within the **Username** field:
 
-![Web app username generator](https://bitwarden.com/assets/1zpNFR8fu9DBo2krqln5hr/e893f1f3e8d85d58d20c8e316f247666/2024-12-02_14-44-30.png)
+![Web app edit username generator](https://bitwarden.com/assets/1zpNFR8fu9DBo2krqln5hr/b38fab954701553b4aa64f03ea3b1dd0/Web_app_edit_username_generator.png)
+*Web app edit username generator*
 
 With either method, choose your generated username's format from the **Type** dropdown menu:
 
@@ -148,10 +155,12 @@ You can create a username from the dedicated generator tool or when editing a ne
 
 - Select the[generate] **Generator** tab and choose **Username**:
 
-![Browser extension username generator](https://bitwarden.com/assets/3WEaJYUplgEdjgoSxlQ842/40d3eed8347cb6b0a600d06f42cc1941/2024-10-29_10-39-00.png)
+![Browser extension username generator](https://bitwarden.com/assets/3WEaJYUplgEdjgoSxlQ842/692e0c5b9d557da6e45025d91ffee0cb/Browser_extension_username_generator.png)
+*Browser extension username generator*
 - On an item's **Edit login** screen, select the [generate] **Generate** icon within the **Username** field:
 
-![Browser extension username generator](https://bitwarden.com/assets/23CDvd3ErFQIZNYwgh000F/c19c373ecb6ca2d6aad2587a1b16dd12/2024-10-29_10-39-56.png)
+![Browser extension username generator](https://bitwarden.com/assets/23CDvd3ErFQIZNYwgh000F/7712dd3f506ec14f7850f384f370f532/Browser_extension_edit_username_generator.png)
+*Browser extension username generator*
 
 With either method, choose your generated username's format from the **Type** dropdown menu:
 
@@ -171,11 +180,11 @@ You can create a username from the dedicated generator tool or when editing a ne
 
 - Select **Generator** from the navigation menu:
 
-![Desktop app username generator](https://bitwarden.com/assets/2VGPd4WOwydbovDJdyVT51/f2f447821533afc4dad139bc0059a05f/2026-04-23_10-55-35.png)
+![Desktop app username generator](https://bitwarden.com/assets/2VGPd4WOwydbovDJdyVT51/d82610461e529774f7c6a36c3d7c5f2a/Desktop_app_username_generator.png)
 *Desktop app username generator*
 - You can also generate a username from the Add/Edit Item screen using the [generate] **Generate**button:
 
-![Desktop app username generator](https://bitwarden.com/assets/7xTg7VVE7CgTZhBl5LlYui/6f187f63e0cf89dcd4fa9b4fb2866ad5/2026-04-23_10-48-31-5.png)
+![Desktop app username generator](https://bitwarden.com/assets/7xTg7VVE7CgTZhBl5LlYui/7dfbbb4a5cab10313467872109de3188/Desktop_app_edit_username_generator.png)
 *Desktop app username generator*
 
 With either method, choose your generated username's format from the **Type** dropdown menu:

@@ -17,9 +17,9 @@ Before rotating, you should take the following actions to protect against potent
 
 #### Re-create any account restricted exports
 
-If you are using Account restricted [encrypted exports](https://bitwarden.com/help/encrypted-export/) to store long-term secure backups, you should preemptively re-create the encrypted export of your vault data using the Password protected option
+If you are using account restricted [encrypted exports](https://bitwarden.com/help/encrypted-export/) to store long-term secure backups, you should preemptively re-create the encrypted export of your vault data using the password protected option.
 
-Account restricted encrypted exports use your encryption key to encrypt **and decrypt** your vault data, meaning that a rotated encryption key will not be able to decrypt an export created with the "stale" (prior-to-rotation) key. Replacing your Account restricted export with a Password protected export ensures you'll be able, if you need to, to re-import your data after rotating your account encryption key.
+Account restricted encrypted exports use your encryption key to encrypt **and decrypt** your vault data, meaning that a rotated encryption key will not be able to decrypt an export created with the "stale" (prior-to-rotation) key. Replacing your account restricted export with a password protected export ensures you'll be able to, if needed, re-import your data after rotating your account encryption key.
 
 #### Log out of client applications
 
@@ -34,10 +34,10 @@ Before you rotate an encryption key, we recommend you log out of any logged-in s
 
 To rotate your account encryption key:
 
-1. In the web app, navigate to**Settings** → **Security** → **Master password**:
+1. In the web app, go to**Settings** → **Security** → **Master password**:
 
-![Master password settings](https://bitwarden.com/assets/2Svv0PwlH9i7SSK73dlv9A/e451afb190346e492110a7bf1bd3a518/Master_password_settings.png)
+![Master password settings](https://bitwarden.com/assets/2Svv0PwlH9i7SSK73dlv9A/75702ba4cc9902baa61c0914167c28de/2026-11-11_16-04-24.png)
 *Master password settings*
 2. Enter your **Current master password** and create/confirm a **New master password**.
-3. Check the **Also rotate my account's encryption key** checkbox and accept the dialog.
+3. Check **Also rotate my account's encryption key**. A popup with more information will appear. Select **Yes** to confirm.
 4. Select **Change master password**.
