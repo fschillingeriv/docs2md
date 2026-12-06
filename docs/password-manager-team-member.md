@@ -67,7 +67,7 @@ From the web app, you can fill your vault with information to keep secure, organ
 *[Watch on Vimeo](https://vimeo.com/828094070)*
 
 **Video Chapters:**
-Your organization may offer a [free Bitwarden Families plan](https://bitwarden.com/help/families-for-enterprise/) (separate from work) to secure personal passwords and share with up to 5 people, providing around-the-clock security.
+Your company may offer a [free Bitwarden Families plan](https://bitwarden.com/help/families-for-enterprise/) (separate from work) to secure personal passwords and share with up to 5 additional people, providing around-the-clock security.
 
 Courses are also available for [individuals](https://bitwarden.com/help/courses/password-manager-personal/), [family admins](https://bitwarden.com/help/courses/password-manager-family-admin/) and [family members](https://bitwarden.com/help/courses/password-manager-family-member/).
 

@@ -59,19 +59,19 @@ During sign-up, you'll create a master password for logging in to Bitwarden. It'
 
 The [Provider Portal](https://bitwarden.com/help/providers/) is an all-in-one management experience that enabled providers to manage customers' Bitwarden organizations at scale. It streamlines administration tasks by centralizing access and support for each client, as well as allowing you to create new ones as your business grows:
 
-![Provider Portal](https://bitwarden.com/assets/7AoSHeZgJJTBXQmpZ13UBr/56ca464fe6987c8c5fc8e7099235d640/2025-02-25_15-17-46.png)
+![Provider Portal](https://bitwarden.com/assets/7AoSHeZgJJTBXQmpZ13UBr/9971530beac44f2bce4115dde3713f8b/2026-10-09_11-47-39.png)
 
 ### Invite your provider team (2 min)
 
 Every all-star Provider needs an all-star team. Start inviting your employees from the **Manage** → **Members** view to [<u>round out your client management team</u>](https://bitwarden.com/help/provider-users/#onboard-provider-users/):
 
-![Add a provider user](https://bitwarden.com/assets/6E5GA111xdiHHkA0gb5LtG/5e5b5fddb5911e1b2ed468c1d49134ad/2024-12-05_09-27-45.png)
+![Add a provider user](https://bitwarden.com/assets/6E5GA111xdiHHkA0gb5LtG/26466120b01e283d6152bdc02a42c93c/2026-10-12_10-25-03.png)
 
 **Services users** can fully manage any client organizations, while**Provider admins** can do the same and additionally manage your Provider setup and billing. For protective redundancy, we recommend including at least one other Provider admin on your team.
 
 ### Onboard clients (5 min)
 
-As a Provider admin, you'll have the ability to fully manage all aspects of a client organization on behalf of your customers, including setting up their [collection](https://bitwarden.com/help/about-shared-folders/) and [group](https://bitwarden.com/help/about-groups/) structure, [importing data](https://bitwarden.com/help/import-to-org/), and setting up [policies](https://bitwarden.com/help/policies/) and [SSO](https://bitwarden.com/help/about-sso/).
+As a Provider admin, you'll have the ability to fully manage all aspects of a client organization on behalf of your customers, including setting up their [collection](https://bitwarden.com/help/about-shared-folders/) and [group](https://bitwarden.com/help/about-groups/) structure, [importing data](https://bitwarden.com/help/import-to-shared-vault/), and setting up [policies](https://bitwarden.com/help/policies/) and [SSO](https://bitwarden.com/help/about-sso/).
 
 Learn how to [create new Client Organizations](https://bitwarden.com/help/client-org-setup/) and take a look at the [first steps toward configuring a successful Client Organization](https://bitwarden.com/help/client-org-setup/#initial-setup-procedure/).
 

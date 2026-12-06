@@ -23,11 +23,11 @@ During sign-up, you'll create a master password for logging in to Bitwarden. It'
 
 The Provider Portal is an all-in-one management experience that enabled providers to manage customers' Bitwarden organizations at scale. It streamlines administration tasks by centralizing access and support for each client, as well as allowing you to create new ones as your business grows:
 
-![Provider Portal](https://bitwarden.com/assets/7AoSHeZgJJTBXQmpZ13UBr/56ca464fe6987c8c5fc8e7099235d640/2025-02-25_15-17-46.png)
+![Provider Portal](https://bitwarden.com/assets/7AoSHeZgJJTBXQmpZ13UBr/9971530beac44f2bce4115dde3713f8b/2026-10-09_11-47-39.png)
 
 ### Onboard clients (5 min)
 
-As a service user, you'll have the ability to set up your customer’s [collection](https://bitwarden.com/help/about-shared-folders/) and [group](https://bitwarden.com/help/about-groups/) structure, [import data](https://bitwarden.com/help/import-to-org/), and set up [policies](https://bitwarden.com/help/policies/) and SSO. Learn how to take the first steps toward configuring a [successful Client Organization](https://bitwarden.com/help/client-org-setup/#initial-setup-procedure/).
+As a service user, you'll have the ability to set up your customer’s [collection](https://bitwarden.com/help/about-shared-folders/) and [group](https://bitwarden.com/help/about-groups/) structure, [import data](https://bitwarden.com/help/import-to-shared-vault/), and set up [policies](https://bitwarden.com/help/policies/) and SSO. Learn how to take the first steps toward configuring a [successful Client Organization](https://bitwarden.com/help/client-org-setup/#initial-setup-procedure/).
 
 ### Learn about client administration (5 min)
 

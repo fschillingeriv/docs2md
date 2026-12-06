@@ -18,7 +18,7 @@ As a reseller, most of your customers will pursue either Teams or Enterprise Org
 
 Trusted by millions, Bitwarden can help your customers drive collaboration, boost productivity, and share data securely, whether within the same organization or externally. For your clients, some of the most popular features that Bitwarden Password Manager offers are:
 
-- **Easy import**: [Import](https://bitwarden.com/help/import-to-org/) your company's shared credentials from almost any password management solution.
+- **Easy import**: [Import](https://bitwarden.com/help/import-to-shared-vault/) your company's shared credentials from almost any password management solution.
 - **User management integrations**: Sync end-users to your Bitwarden organization using one of many [system for cross-domain identity management (SCIM)](https://bitwarden.com/help/about-scim/) or [direct-to-directory](https://bitwarden.com/help/directory-sync/) integrations.
 - **Login with SSO**: [Authenticate your end-users with your existing single sign-on (SSO)](https://bitwarden.com/help/about-sso/) setup through any SAML 2.0 or OIDC identity provider.
 - **Robust policies**: Enforce security practices for your end-users, like setting up the ability for admins to [recover lost accounts](https://bitwarden.com/help/account-recovery/), using [enterprise policies](https://bitwarden.com/help/policies/).
