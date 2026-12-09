@@ -6,11 +6,11 @@ URL: https://bitwarden.com/help/about-shared-folders/
 
 Shared folders group together **multiple vault items** for secure and scalable sharing. By [assigning access](https://bitwarden.com/help/assign-users-to-shared-folders/) to a shared folder, and therefore the vault items it contains, you can safely provide access to a credential to multiple users. You might, for example, add Hubspot, Salesforce, and other similar credentials into a **Sales Tools** shared folder and assign access to your Sales team members individually or as a [group](https://bitwarden.com/help/about-groups/).
 
-Each shared folder has specific permissions set for it that determine who can do what with the shared folder and its contents. These permissions are distinct from member role, and the two work in tandem to protect your data. You might, for example, give most of your Sales team members the **Can view** permission and give only your team lead the **Can manage**permission.
+Each shared folder has specific permissions set for it that determine who can do what with the shared folder and its contents. These permissions are distinct from member role, and the two work in tandem to protect your data. You might, for example, give most of your Sales team members the **Can view** permission and give only your team lead the **Can manage**permission. You can also apply a [Privileged Controls access rule](https://bitwarden.com/help/access-rules/) to a shared folder, so members must request access before they can use its items.
 
 A few more important notes on shared folders:
 
-- A member or group assigned access to a shared folder can, depending on their permissions, view, edit, or manage every item in that shared folder.
+- A member or group assigned access to a shared folder can, depending on their permissions, view, edit, or manage every item in that shared folder. If the shared folder has an [access rule](https://bitwarden.com/help/access-rules/), members must request and start access to each item before they can use its credentials.
 - Items in shared folders belong to the entity that created the shared folder, whether that's a Families shared vault or an Enterprise organization.
 - Unlike a user's individual folders, a shared folder will look the same and contain the same credentials for all users who have access to it.
 - Shared folders also have several [settings that can be globally applied](https://bitwarden.com/help/shared-folder-settings/) to further customize access to shared credentials.

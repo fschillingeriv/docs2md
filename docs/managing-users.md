@@ -36,13 +36,15 @@ Choose a method to invite a user to your organization:
 
 ![Invite a member](https://bitwarden.com/assets/7AJjR4oqEnCH3A89YYoWpH/d65070b547df1c2338723f2a3290e809/2026-10-13_16-48-57.png)
 *Invite a member*
-3. Select the By email tab:
+3. Near the top of the window, select **By email** and then:
 
  - Enter the **Email** address where new users should receive invites. You can add multiple users at a time by comma-separating email addresses.
  - Select the **Member role** to be applied to new users. [Member role](https://bitwarden.com/help/user-types-access-control/) will determine what permissions these users will have at an organizational level.
- - In the **Groups**tab, select which [groups](https://bitwarden.com/help/about-groups/) to add this user to.
- - In the **Collections**tab, select collections to give this user access to and what [permissions](https://bitwarden.com/help/user-types-access-control/#permissions/) they should have to each collection.
-4. Click **Save** to invite the designated users to your organization.
+4. (Optional) Select **More settings** and customize:
+
+ - From the **Groups**dropdown, select which [groups](https://bitwarden.com/help/about-groups/) to add this user to.
+ - Use the **Shared folders** dropdown to select which shared folder(s) the user can access, and the **Permission** dropdown to choose what they can do with those shared folders. Once added, the assigned shared folders will appear in a list below, where you can set a different [permission](https://bitwarden.com/help/user-types-access-control/#permissions/) for each shared folder.
+5. Select **Invite** to send invitations to the user(s) you added.
 
 ### Invite by link
 
@@ -78,7 +80,11 @@ To generate an invite link:
 
 > [!NOTE] Restrict link domain
 > **Allowed** domains provide more control over who is able to attempt to join your organization. Additionally, please note that allowed domains are a different mechanism than **Claimed domains**. If your organization has a claimed domain, it will be automatically populated in the allowed domains for the first link generated.
-5. Select **Copy link** and share through your preferred channel.
+5. Use the **Require admin confirmation** toggle to choose what happens after someone joins with an invite link:
+
+ - **Off**: Members are confirmed automatically and they can access shared items right away. With the toggle off, the link includes an encrypted copy of the organization encryption key, so the member's Bitwarden client can complete confirmation on its own.
+ - **On**: Members join with the Accepted status and an admin must confirm them before they can access shared items.
+6. Select **Copy link** and share through your preferred channel.
 
 > [!NOTE] To accept invite link
 > In order to accept an invite link, a member's email address must be verified. Cloud accounts will typically be verified during [sign-up](https://bitwarden.com/help/create-bitwarden-account/). If an email is not verified, unverified users may log in to the web app and select **Verify Email**.
@@ -91,7 +97,9 @@ The invite link does not expire on its own. To invalidate it, select **Refresh**
 > Invite links are available for Enterprise organizations. If your organization was downgraded from Enterprise, existing links will no longer work and the **By link** tab will be unavailable.
 
 > [!NOTE] Invitations expire
-> **Email invitations expire after five days**, at which point the member will need to be re-invited. Re-invite members in bulk by selecting each member and using the ⋮ **Options icons**to select **Resend invitations**:
+> **Email invitations expire after seven days.**If a member hasn't accepted, they're automatically sent reminder emails, 5, 10, and 15 days after the original invitation. A reminder that falls on a weekend is sent the following Monday. Each reminder includes a new invitation link that's valid for seven days, and reminders stop as soon as the member accepts.
+> 
+> If a member's invitation expires after the last reminder, you'll need to re-invite them. Re-invite members in bulk by selecting each member and using the ⋮ **Options icon**to select **Resend invitations**:
 > 
 > 
 > ![Resend invitations in bulk](https://bitwarden.com/assets/1yj3MLJDTr7zOn5TwP0FGJ/67a16c6ee6ee14a92aa350986244e164/Resend_invitations.png)
@@ -167,9 +175,9 @@ Each fingerprint phrase is unique to its account, and ensures a final layer of o
 
 ## Manage existing members
 
-From the **Members** page, you can also review and update individual members' accounts, like adding them to groups, collections, or the Secrets Manager. Select the ⋮ **Menu icon** for available options per user:
+From the **Members** page, you can also review and update individual members' accounts, like adding them to groups, shared folders,[ Secrets Manager](https://bitwarden.com/help/secrets-manager-overview/), or [Privileged Controls](https://bitwarden.com/help/about-privileged-controls/#assign-members-a-privileged-controls-license/). Select the ⋮ **Menu icon** for available options per user:
 
-![Update member](https://bitwarden.com/assets/5tspjHKPHunTlRhylIJo5O/c707a3e1780364f8820832c216b5ca64/Update_member.png)
+![Update member](https://bitwarden.com/assets/5tspjHKPHunTlRhylIJo5O/9c99a3dd1312635f89fc1dcaaee023bd/Update_member.png)
 *Update member*
 
 ### Member statuses
@@ -181,7 +189,7 @@ Members can have one of the following statuses relative to your organization:
 | Staged | User was provisioned with the [**Automatically send email invitations**](https://bitwarden.com/help/about-scim/#invite-users-after-provisioning/) option **Off** (default) using SCIM or Directory Connector. These users **are not automatically issued an invitation**, do not occupy a license seat, and are not subject to organization policies. Until you [invite a staged user](https://bitwarden.com/help/managing-users/#invite-staged-members/), they can only be revoked or removed. |
 | Invited | User was invited to join the organization, either by email or invite link, and has the opportunity to accept the invitation to join. |
 | Accepted | User has accepted the invitation to join the organization and is awaiting confirmation by an administrator. |
-| Confirmed | User has been confirmed by an administrator and has access to the data their account has been provisioning with access to (i.e. through assignment to collections). |
+| Confirmed | User has been confirmed by an administrator and has access to the data their account has been provisioning with access to (i.e. through assignment to shared folders). |
 | Revoked | User has has their access to organization data [suspended by an administrator](https://bitwarden.com/help/revoke-users/). These users do not occupy a license seat, and are not be subject to organization policies. |
 
 ### Invite staged members
@@ -199,7 +207,7 @@ There are three ways to invite a `staged` user to join your organization:
 
 The **Members** page also notes which users have set up certain features in the **Policies** column. The 🔑 **Key icon** means the member is enrolled in [account recovery](https://bitwarden.com/help/account-recovery/). The 🔒 **Lock icon** is present when [two-step login](https://bitwarden.com/help/setup-two-step-login/) is used: 
 
-![2FA status](https://bitwarden.com/assets/HNlJNX9VJVURxGqrrBdRb/1592f5c29694cf36e973ddac553e95e1/2FA_status.png)
+![2FA status](https://bitwarden.com/assets/HNlJNX9VJVURxGqrrBdRb/9359395fcb3e301b411a6a65f712a074/Member-s_2FA_status.png)
 *2FA status*
 
 ### Download list of members
@@ -208,7 +216,7 @@ If you want to view or share a list of all organization members outside of the A
 
 To export your member list, go to **Members** and select the ⬇️ **Download icon**:
 
-![Export member list](https://bitwarden.com/assets/6FCI1z0EtjbNAgeK5DZVx6/0e9b448678e95f10249a009d5d7f5aba/Export_member_list.png)
+![Export member list](https://bitwarden.com/assets/6FCI1z0EtjbNAgeK5DZVx6/4ad5bb61c3b23004c543c4beacbf8779/Export_member_list.png)
 *Export member list*
 
 > [!NOTE] Custom role, account recovery, member export

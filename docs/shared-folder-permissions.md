@@ -37,10 +37,9 @@ To review or update shared folder permissions:
 
 ## Permissions
 
-The following table lists what each permission allows and when shared folders settings or member roles may affect them. By default, users and groups receive **View items** permission.
+You can set permissions for an individual member or an entire [group](https://bitwarden.com/help/about-groups/), unlike [member roles](https://bitwarden.com/help/user-types-access-control/), which are set for each member individually. Members and groups receive the **View items** permission by default, and if a member has one permission individually and another through a group, the **member-level permission overrides the group-level one**.
 
-> [!TIP] Breadth of assigning permissions vs. roles
-> While [member roles](https://bitwarden.com/help/user-types-access-control/#member-role/) are set at an individual-member level, [permissions](https://bitwarden.com/help/shared-folder-permissions/) can be set for an individual member or an entire group. **Permissions assigned at the member level will override permissions set at a group level.**
+If a shared folder has a [Privileged Controls access rule](https://bitwarden.com/help/access-rules/), these permissions still apply, but members, including owners and admins, must request and start access to an item before they can view its credentials, autofill, edit, or delete it. The following table lists what each permission allows, and when shared folder settings or member roles affect it:
 
 | **Action** | **View items** | **View items, hidden passwords** | **Edit items** | **Edit items, hidden passwords** | **Manage** |
 |------|------|------|------|------|------|
@@ -55,6 +54,7 @@ The following table lists what each permission allows and when shared folders se
 | Delete items from an assigned shared folder | [close] | [close] | ✓ if the **Restrict item deletion to members with the Manage permission**[setting](https://bitwarden.com/help/collection-management/#restrict-item-deletion-to-members-with-the-manage-collection-permissions/) is turned off | ✓ if the **Restrict item deletion to members with the Manage permission**[ setting](https://bitwarden.com/help/collection-management/#restrict-item-deletion-to-members-with-the-manage-collection-permissions/) is turned off | ✓ |
 | Delete an assigned shared folder | [close] | [close] | [close] | [close] | ✓ *The **user** [member role](https://bitwarden.com/help/user-types-access-control/#default-roles/) cannot delete an assigned shared folder when the **Restrict shared folder deletion to owners and admins**[setting](https://bitwarden.com/help/collection-management/#restrict-collection-deletion-to-owners-and-admins/) is turned on. |
 | Manage member and group access to an assigned shared folder | [close] | [close] | [close] | [close] | ✓ |
+| Approve, deny, or revoke access requests for items in an assigned shared folder with an [access rule](https://bitwarden.com/help/access-rules/) | [close] | [close] | [close] | [close] | ✓ |
 | Nest a shared folder under another shared folder | [close] | [close] | [close] | [close] | ✓ Owners and admins automatically inherit this permission if the **Allow owners and admins to manage all shared folders and items from the Admin Console** [setting](https://bitwarden.com/help/collection-management/#allow-owners-and-admins-to-manage-all-collections-and-items-from-the-admin-console/) is turned on, as do [custom users](https://bitwarden.com/help/user-types-access-control/#custom-roles/) with the **Manage any shared folder** permission. |
 | Export data from an assigned shared folder | [close] | [close] | [close] | [close] | ✓ |
 

@@ -28,7 +28,10 @@ To import 1Password data directly to Bitwarden, without needing to download an e
  - **1Password email**: Enter the email you use to sign in to 1Password.
  - **Sign-in address**: Enter the subdomain you use to sign in to 1Password. For many personal users, for example, this will be the `my` in `my.1password.com`.
  - **Domain**: Select domain you use to sign in to 1Password, for example `1password.com` or `1password.eu`.
-6. Select **Import** and, when prompted, complete your required authentication steps for 1Password. Currently, only authentication with your 1Password account password is supported.
+6. Select **Import** and, when prompted, complete your required authentication steps for 1Password:
+
+ - **With your account password**: Enter your 1Password account password.
+ - **With SSO**: Sign in to your identity provider in the window that opens. Then approve this import from another device where you're signed in to 1Password, and enter the verification code that device shows. You'll need to approve each import this way. This option is currently supported on Bitwarden desktop apps and browser extensions.
 
 ## Use an exported file for import to Bitwarden
 

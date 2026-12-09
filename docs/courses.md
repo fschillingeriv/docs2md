@@ -16,4 +16,5 @@ Choose a role or product below to get started. Need more detail? Browse the [ful
 
 ### Beyond password management
 
+- [Privileged Controls](https://bitwarden.com/help/courses/privileged-controls-overview/)
 - [Secrets Manager](https://bitwarden.com/help/courses/secrets-manager/)

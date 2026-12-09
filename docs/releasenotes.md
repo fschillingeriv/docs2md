@@ -43,6 +43,34 @@ Bitwarden believes source code transparency is an absolute requirement for secur
 
 ## Release Announcements
 
+## 2026.11.2
+
+(The listed release number is for the Bitwarden Server. Other version numbers released in this cycle include Web 2026.11.1, Browser Extension 2026.11.1, Desktop 2026.11.1, Mobile 2026.11.1, and CLI 2026.11.2)
+
+#### Password Manager
+
+- ⭐ **Synchronize unlock between apps**: Bitwarden web apps, browser extensions, and desktop apps can now [synchronize their lock and unlock state](https://bitwarden.com/help/synchronized-unlock/) when running on the same device.
+- ⭐ **Support for basic auth autofill**: Browser extensions now support autofill for basic auth prompts. This feature must be [turned on on a per-item basis](https://bitwarden.com/help/basic-auth-autofill/).
+- **DuckDuckGo browser extension**: The Bitwarden browser extension is now available in DuckDuckGo for Windows and macOS. It replaces the desktop app integration on macOS, so the **Allow DuckDuckGo browser integration** setting has been removed. Learn more from [DuckDuckGo](https://duckduckgo.com/duckduckgo-help-pages/passwords-autofill/adding-third-party-extensions), or get started with the [browser extension](https://bitwarden.com/help/getting-started-browserext/).
+- **SSO support for 1Password direct import**: The [Direct Importer option for 1Password](https://bitwarden.com/help/import-from-1password/#import-directly-from-1password/) now support authentication with SSO on desktop apps and browser extensions.
+
+#### Admin Console
+
+- ⭐ **Privileged Controls**: [Privileged Controls](https://bitwarden.com/help/about-privileged-controls/), a new add-on for Enterprise organizations, adds stricter access and automatic password rotation for your most sensitive shared credentials. [Access rules](https://bitwarden.com/help/access-rules/) control when and for how long members can use a shared folder's items, and [password rotation](https://bitwarden.com/help/password-rotation/) changes passwords in Microsoft Entra ID, Active Directory, and other systems after access ends.
+- ⭐ **Automatic confirmation using invite links**: When inviting members [with a link](https://bitwarden.com/help/managing-users/#tab-invite-by-link-1FpWqHUBGbhM3aGLCHtK6P/), you now have the option to require or not require [confirmation](https://bitwarden.com/help/managing-users/#confirm/) by an admin. This feature is **independent** from [automatic confirmation for email invitations](https://bitwarden.com/help/automatic-confirmation/) and not subject to the same pre-requisites.
+- ⭐ **Automatic re-invitation**: When a member doesn't accept their email invitation, they'll be automatically reminded with a fresh invitation 5, 10, and 15 days after the initial invitation went out.
+
+#### Secrets Manager
+
+- ⭐ **Secret versioning**: Secrets Manager now keeps a history of each secret's previous values. Users can view earlier versions of a secret and restore one. Learn more about managing [secrets](https://bitwarden.com/help/secrets/).
+
+#### Self host
+
+> [!WARNING] MS365 OAuth for SMTP
+> At the end of December 2026, Microsoft will **automatically disable SMTP basic auth for existing tenants**. Migrating your configuration to OAuth prior to this event is recommended, however until the second half of 2027 existing tenants will be able to [temporarily re-activate basic auth](https://learn.microsoft.com/en-us/exchange/clients-and-mobile-in-exchange-online/authenticated-client-smtp-submission) to ensure continuity. New tenants created after December 2026 **must** use OAuth.
+
+- **OAuth for SMTP configurations**: Starting with this version, self-hosted servers can setup OAuth authentication to SMTP servers. Set this up [using environment variables](https://bitwarden.com/help/environment-variables/#smtp-variables/) and learn more about [SMTP configuration](https://bitwarden.com/help/smtp-configurations/).
+
 ## 2026.11.0
 
 (The listed release number is for the Bitwarden Server. Other version numbers released in this cycle include Web 2026.11.0, Browser Extension 2026.11.10 Desktop 2026.11.0, Mobile 2026.11.0, and CLI 2026.11.0) 

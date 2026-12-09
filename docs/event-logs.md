@@ -19,7 +19,7 @@ To review event logs in the Bitwarden web app:
 
 Some events include a pink resource identifier in the **Event** column:
 
-![Event identifier](https://bitwarden.com/assets/011fNmRs4fFzD5RjtL7bVT/bda04d6785c1749e0e85d9ee3d60872e/Event_identifier.png)
+![Event identifier](https://bitwarden.com/assets/011fNmRs4fFzD5RjtL7bVT/4d99ea832798a1ae2ca8e888778da86e/Event_identifier.png)
 *Event identifier*
 
 Select the event identifier to:
@@ -201,6 +201,30 @@ Secrets Manager events are available both from the **Reporting** tab of your org
 - Deleted item Send `send-id (2516)`
 - Accessed item Send `send-id` created by `user-id (2517)`
 
+### Privileged Controls events
+
+If your organization uses [Privileged Controls](https://bitwarden.com/help/about-privileged-controls/), event logs record access requests, access sessions, access rule changes, and password rotations, so you can keep a long-term record or [send it to a SIEM](https://bitwarden.com/help/event-logs/#siem-and-external-systems-integrations/). For the full record, including which access rule changed and any target system, Access Connector, or managed credential changes, use the [Privileged Controls audit log](https://bitwarden.com/help/privileged-controls-audit-log/).
+
+> [!NOTE] request v. access identifiers in event logs
+> A `request-identifier` represents a member’s [request for access](https://bitwarden.com/help/request-privileged-access/#1-request-access/) to a privileged item. An `access-identifier` represents a single [access session](https://bitwarden.com/help/request-privileged-access/#manage-an-active-access-session/), from when the member starts access until it ends or is revoked.
+
+The following Privileged Controls events are captured:
+
+- Requested privileged access to item `item-identifier` (request `request-identifier`). (`2600`)
+- Approved privileged access to item `item-identifier` (request `request-identifier`). (`2601`)
+- Denied privileged access to item `item-identifier` (request `request-identifier`). (`2602`)
+- Activated privileged access to item `item-identifier` (access `access-identifier`). (`2603`)
+- Revoked privileged access to item `item-identifier` (access `access-identifier`). (`2604`)
+- Cancelled the privileged access request for item `item-identifier` (access `access-identifier`). (`2605`)
+- Extended privileged access to item `item-identifier` (access `access-identifier`). (`2606`)
+- Privileged access to item `item-identifier` expired (access `access-identifier`). (`2607`)
+- Could not activate privileged access to item `item-identifier` (request `request-identifier`). (`2608`)
+- Created a privileged access rule. (`2609`)
+- Edited a privileged access rule. (`2610`)
+- Deleted a privileged access rule. (`2611`)
+- Rotated the credential for item `item-identifier` (`2612`)
+- Could not rotate the credential for item `item-identifier` (`2613`)
+
 ### Provider events
 
 When any of the above events is executed by a member of an [administering provider](https://bitwarden.com/help/providers/), the **User** column will record the name of the provider. Additionally, a provider-specific event will record whenever a member of an administering provider accesses your organization vault:
@@ -212,7 +236,7 @@ When any of the above events is executed by a member of an [administering provid
 
 To export a `.csv` of all events within the specified date range, select **Export**:
 
-![Export Event Logs ](https://bitwarden.com/assets/QL3nTOsAOsCPQtQTONOEw/53652d49e4bf8eaa67c972c1b55c12fc/2024-12-04_09-48-02.png)
+![Export Event Logs ](https://bitwarden.com/assets/QL3nTOsAOsCPQtQTONOEw/fe1ad198b4fda82f19d8ffac11dd4898/Export_event_logs.png)
 *Export Event Logs *
 
 For example:

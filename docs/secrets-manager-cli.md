@@ -255,6 +255,9 @@ Output:
 }
 ```
 
+> [!NOTE] Secret version history
+> Editing a secret with `bws secret edit` saves the previous secret value to the secret's [version history](https://bitwarden.com/help/secrets/#version-history/) on the Secrets Manager web app. The version history includes the secret value, version date, and who edited the secret.
+
 ### secret get
 
 Use `bws secret get` to retrieve a specific secret:

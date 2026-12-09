@@ -8,7 +8,7 @@ Bitwarden maintains two distinct histories: one for saved login passwords and an
 
 ## Password history
 
-Bitwarden stores the last five saved passwords for each [login item](https://bitwarden.com/help/managing-items/), including [deleted items](https://bitwarden.com/help/managing-items/#delete/) before they're permanently removed. When you edit a [hidden custom field](https://bitwarden.com/help/custom-fields/), its previous value is also saved in the password history and counts as one of the five saved entries. Logging out or switching Bitwarden clients doesn't impact or clear the password history.
+Bitwarden stores the last five saved passwords for each [login item](https://bitwarden.com/help/managing-items/), including [deleted items](https://bitwarden.com/help/managing-items/#delete/) before they're permanently removed. The password history includes those that were [rotated automatically with Privileged Controls](https://bitwarden.com/help/password-rotation/). When you edit a [hidden custom field](https://bitwarden.com/help/custom-fields/), its previous value is also saved in the password history and counts as one of the five saved entries. Logging out or switching Bitwarden clients doesn't impact or clear the password history.
 
 > [!WARNING] Password history plain text
 > Accessing password history immediately reveals the older passwords in plain text.

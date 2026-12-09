@@ -105,12 +105,14 @@ Enterprise teams can build custom roles tailored to their needs, ideal for least
 By default, custom roles include the same permissions as the **user** member role. When assigning a custom role to a new or existing member, check the additional permissions you want to grant:
 
 - Access event logs
+
+ - This permission gives the member access to [events logs](https://bitwarden.com/help/event-logs/) and [Privileged Controls audit logs](https://bitwarden.com/help/privileged-controls-audit-log/).
 - Access import/export
 
  - This permission implicitly provides the custom role member read access to all vault items in order to facilitate exporting, however the member will not automatically be able to view all vault items from within Bitwarden.
 - Access reports
 
- - This permission implicitly provides the custom role member read access to all vault items in order to facilitate report generation, however the member will not automatically be able to view all vault items from within Bitwarden.
+ - This permission implicitly provides the custom role member read access to all vault items in order to facilitate [report](https://bitwarden.com/help/reports/) generation, however the member will not automatically be able to view all vault items from within Bitwarden. This also lets the member use [Access Intelligence](https://bitwarden.com/help/access-intelligence/).
 - Manage all shared folders
 
  - This includes the ability to create, edit, and delete any shared folder.
@@ -124,7 +126,13 @@ By default, custom roles include the same permissions as the **user** member rol
 
  - This permission allows the member to change [permissions](https://bitwarden.com/help/shared-folder-permissions/) for any shared folder, which could be used to provide provide full access to vault items to a member who is not intended to have that level of access.
  - This permission allows the member to [assign access to an un-managed shared folder](https://bitwarden.com/help/assign-users-to-collections/#assign-access-to-un-managed-collections/), for example when a managing member leaves the organization.
+- Manage access rules
+
+ - This permission allows the member to create, edit, and delete [access rules](https://bitwarden.com/help/access-rules/) for the organization's shared folders. It's only available if your organization has [Privileged Controls](https://bitwarden.com/help/about-privileged-controls/).
 - Manage groups
+- Manage rotation
+
+ - This permission allows the member to set up and manage [password rotation](https://bitwarden.com/help/password-rotation/), including access connectors, target systems, and managed credentials. It's only available if your organization has [Privileged Controls](https://bitwarden.com/help/about-privileged-controls/).
 - Manage SSO
 - Manage [policies](https://bitwarden.com/help/policies/)
 - Manage users

@@ -257,6 +257,108 @@ Shared folders also have several [settings that can be globally applied](https:/
 
 Groups are your tool for relating **multiple members** for secure and scaleable sharing. Your might, for example, add your Account Executives and SDRs into a **Sales Team** group and provision that group access to your **Sales Tools**shared folder. Once you configure that group's [permissions](https://bitwarden.com/help/shared-folder-permissions/) for that shared folder, anyone who joins the group will automatically inherit those permissions.
 ---
+URL: https://bitwarden.com/help/about-privileged-controls/
+---
+# About Privileged Controls
+
+Privileged Controls protects your most sensitive shared credentials, like database passwords and admin accounts. Access rules control when and for how long members can use each credential, releasing it only after a member meets the rule's requirements and starts access. For an extra layer of security, some passwords can also be rotated automatically so they stop working once they're no longer needed. Privileged Controls has three main components:
+
+- [Access rules](https://bitwarden.com/help/access-rules/): Apply privileged access to a [shared folder](https://bitwarden.com/help/about-shared-folders/), so members must request access to its items before they can view the credentials. You can also require approval, restrict requests to specific IP addresses, or limit access to one member at a time.
+- [Password rotation](https://bitwarden.com/help/password-rotation/): Rotate a credential’s password automatically in its target system and in your vault, such as after a member’s access ends, on a set schedule, or on demand.
+- [Audit log](https://bitwarden.com/help/privileged-controls-audit-log/): See when and who requested, approved, and used a credential, and when its password was rotated.
+
+> [!NOTE] Privileged Controls and shared folder permissions
+> Privileged Controls complement [shared folder permissions](https://bitwarden.com/help/shared-folder-permissions/). Shared folder permissions decide *who* can see an item, while Privileged Controls decides *when and for how long* they can access it.
+> 
+> Privileged Controls is also distinct from [hidden custom fields](https://bitwarden.com/help/custom-fields/), which keep values out of view but still let members autofill those values.
+
+## Who can use Privileged Controls
+
+Privileged Controls is available with the Enterprise plan and is billed per user. To add Privileged Controls to your organization, [contact the Bitwarden Sales team](https://bitwarden.com/contact-sales/).
+
+Organization [owners and admins](https://bitwarden.com/help/user-types-access-control/#default-roles/) manage Privileged Controls settings: [granting members access to Privileged Controls](https://bitwarden.com/help/about-privileged-controls/#assign-members-a-privileged-controls-license/), configuring access rules, and setting up password rotation. Members with a [custom role](https://bitwarden.com/help/user-types-access-control/#custom-roles/) can also configure access rules if they have the **Manage access rules** permission, or set up password rotation if they have the **Manage rotation** permission.
+
+Once access rules are in place, anyone with a Privileged Controls license, including owners and admins, works with them in one or both of these ways:
+
+- **Members** with access to a privileged shared folder can see which items are in it and request access to their credentials.
+- **Approvers**, members with [Manage permission](https://bitwarden.com/help/shared-folder-permissions/) on the shared folder, can approve or deny access requests.
+
+> [!NOTE] Approving access request distinct from building access rules
+> Being able to [approve an access request](https://bitwarden.com/help/grant-privileged-access/) is separate from [creating access rules](https://bitwarden.com/help/access-rules/#create-an-access-rule/). Owners, admins, and [custom role members](https://bitwarden.com/help/user-types-access-control/#custom-roles/) granted **Manage access rules** permission also need **Manage** permission on a shared folder to approve its requests. No one can approve their own request, including owners and admins.
+
+### Assign members a Privileged Controls license
+
+After Privileged Controls is added to your Enterprise organization, you need to grant members access to it. Follow these steps for any member that should be able to request or approve an access request:
+
+1. Log in to the Bitwarden web app and open the Admin Console using the product switcher:
+
+![Switch between products](https://bitwarden.com/assets/2uxBDdQa6lu0IgIEfcwMPP/44c91811c096d159ede1222f550f4076/2026-10-05_10-53-05.png)
+*Switch between products*
+2. Select **Members**.
+3. Use the ⋮ **Options icon** to select a user’s **Member role**.
+4. Check **This user can access Privileged Controls**:
+
+![Add member to Privileged Controls](https://bitwarden.com/assets/3BdZNxIz8vZe6TMfOJJRsG/a3fce494d6415b1a798a6540d85f08b3/Add_member_to_Privileged_Controls_.png)
+*Add member to Privileged Controls*
+5. Select **Save**.
+
+If you need to remove a Privileged Controls license from a member, follow the previous steps and uncheck **This user can access Privileged Controls**.
+
+## Set up access rules
+
+> [!WARNING] Privileged credentials hidden without a license
+> Once an access rule is active, members cannot fully access any items in that shared folder until they meet the rule’s requirements. If a member without a Privileged Controls license tries to open an item, they’ll see an error directing them to ask an admin for a [Privileged Controls license](https://bitwarden.com/help/about-privileged-controls/#assign-members-a-privileged-controls-license/). To avoid interruptions, make sure members of the shared folder have licenses before you create an access rule.
+
+An access rule sets the conditions a member must meet before they can use the items in a shared folder. Depending on the rule, access can be granted automatically for a limited time, sent to an approver, or accepted only from approved IP addresses, and a custom rule can combine these settings. You can apply one access rule to multiple shared folders, so related credentials share the same requirements.
+
+To protect a credential with an access rule and give a member limited access to it:
+
+1. An owner, admin, or custom role member with **Manage access rules** permission [creates an access rule](https://bitwarden.com/help/access-rules/#create-an-access-rule/) and applies it to one or more shared folders. Every item in those shared folders becomes a privileged item.
+2. When needed, a member [requests access to a privileged item](https://bitwarden.com/help/request-privileged-access/) from the shared folder.
+3. The [request is approved](https://bitwarden.com/help/grant-privileged-access/) automatically or by an approver, depending on the access rule’s settings.
+4. After approval, the member [starts access](https://bitwarden.com/help/request-privileged-access/#3-start-access/) to reveal the credential and uses it for the permitted time.
+5. The member’s [access ends](https://bitwarden.com/help/request-privileged-access/#end-access/) depending on how the access rule is configured. This could be at a specific time, when the member chooses to stop their access, or when an approver revokes it.
+
+## Set up password rotation
+
+Password rotation changes a credential's password and saves the new password to its vault item, so the old password stops working. Rotations can run on a schedule, when a member's access ends, or on demand. With automatic rotation, the Access Connector changes the password on the system where the account lives. With [manual rotation](https://bitwarden.com/help/password-rotation/#automatic-versus-manual-rotation/), Bitwarden notifies a member when a password needs to be changed.
+
+Owners, admins, and custom role members with the **Manage rotation** permission can set up password rotation. The details depend on your target system, but setting up automatic password rotation follows the same general process:
+
+1. Set up the Bitwarden [Access Connector](https://bitwarden.com/help/access-connector-setup/).
+2. Prepare your target system, such as registering an app in [Microsoft Entra ID](https://bitwarden.com/help/rotate-entra-id-passwords/) or writing a [custom script](https://bitwarden.com/help/rotate-passwords-with-a-custom-script/).
+3. Create a [target system](https://bitwarden.com/help/password-rotation/#create-a-target-system/) in the Admin Console.
+4. [Give the Access Connector access](https://bitwarden.com/help/password-rotation/#give-access-connector-access/) to the target system.
+5. [Add managed credentials](https://bitwarden.com/help/password-rotation/#add-managed-credentials/) for the accounts you want to rotate.
+
+## How it works
+
+> [!NOTE] WP: See encryption section
+> The following information references encryption key names and processes that are discussed in [hashing, key derivation, and encryption](https://bitwarden.com/help/bitwarden-security-white-paper/#user-account-architecture/). Consider reading those details first.
+
+Access rules and password rotation both preserve Bitwarden's zero-knowledge encryption. Bitwarden servers decide when to release encrypted credentials, but members' devices decrypt them locally, and rotation happens on your own Access Connector host.
+
+### Access rules
+
+Members of a shared folder already hold the **Organization Symmetric Key** needed to decrypt its items. Privileged Controls doesn't add another layer of encryption. Instead, Bitwarden servers withhold a privileged item's encrypted credential fields until the member has an active access session:
+
+1. An organization owner or admin creates an access rule for a shared folder, making its items privileged.
+2. When a member's vault syncs, Bitwarden servers send only a partial version of each privileged item, containing the encrypted name and, for login items, the encrypted website URIs. The member's client decrypts these fields locally using the item's **item key**, or the **Organization Symmetric Key** if the item doesn't have one, as it would for any shared item. The encrypted password, verification code, and other credential fields are withheld.
+3. The member submits an access request. Depending on the access rule, the request is approved automatically or sent to an approver, and it may only be accepted from specific IP addresses.
+4. An approver with Manage permission on the shared folder approves or denies the request.
+5. When the member starts access, Bitwarden servers begin an access session and release the full encrypted item to the member's client, which decrypts it locally the same way. Without an active session, the item can't be edited.
+6. When the access session expires, ends, or is revoked, Bitwarden servers withhold the credential fields again. If the managed credential is set to rotate when access ends, the Access Connector then rotates its password.
+
+### Password rotation
+
+Password rotation uses an Access Connector, which decrypts and updates vault items on your own host so that new passwords are never visible to Bitwarden. The Access Connector can only reach the single item it's rotating, and only while the rotation runs:
+
+1. An organization owner or admin registers an Access Connector. Its access token consists of an **API key** for authenticating with Bitwarden servers and a unique encryption key.
+2. When an owner or admin creates a target system or managed credential, their client encrypts its settings, such as the integration type, password policy, and account ID, with a content key. The content key is encrypted using the **Organization Symmetric Key**, and both are stored on Bitwarden servers.
+3. The Access Connector authenticates with its**API key**, and Bitwarden servers respond with an encrypted payload containing the **Organization Symmetric Key**. The Access Connector decrypts the payload locally using its token's unique encryption key. Each access token expires after 15 minutes, so a disabled or deleted Access Connector can't keep working.
+4. When a rotation is due, the Access Connector decrypts the target system and managed credential settings and verifies them. It then generates a new password from the password policy, resets the password on the target system using credentials stored only on the Access Connector's host, and confirms the new password works.
+5. Once the Access Connector claims a rotation job, Bitwarden servers release the encrypted vault item for that job, and only while the job is running. The Access Connector can't fetch any other item, including items on other target systems, items that aren't due for rotation, and items that aren't privileged. It decrypts the item using its **item key**, or the **Organization Symmetric Key** if the item doesn't have one, sets the new password, and records the old one in the item's password history. It then re-encrypts the item with the same key and sends it back to Bitwarden servers, which confirm the item key hasn't changed.
+---
 URL: https://bitwarden.com/help/about-scim/
 ---
 # About SCIM
@@ -486,11 +588,11 @@ URL: https://bitwarden.com/help/about-shared-folders/
 
 Shared folders group together **multiple vault items** for secure and scalable sharing. By [assigning access](https://bitwarden.com/help/assign-users-to-shared-folders/) to a shared folder, and therefore the vault items it contains, you can safely provide access to a credential to multiple users. You might, for example, add Hubspot, Salesforce, and other similar credentials into a **Sales Tools** shared folder and assign access to your Sales team members individually or as a [group](https://bitwarden.com/help/about-groups/).
 
-Each shared folder has specific permissions set for it that determine who can do what with the shared folder and its contents. These permissions are distinct from member role, and the two work in tandem to protect your data. You might, for example, give most of your Sales team members the **Can view** permission and give only your team lead the **Can manage**permission.
+Each shared folder has specific permissions set for it that determine who can do what with the shared folder and its contents. These permissions are distinct from member role, and the two work in tandem to protect your data. You might, for example, give most of your Sales team members the **Can view** permission and give only your team lead the **Can manage**permission. You can also apply a [Privileged Controls access rule](https://bitwarden.com/help/access-rules/) to a shared folder, so members must request access before they can use its items.
 
 A few more important notes on shared folders:
 
-- A member or group assigned access to a shared folder can, depending on their permissions, view, edit, or manage every item in that shared folder.
+- A member or group assigned access to a shared folder can, depending on their permissions, view, edit, or manage every item in that shared folder. If the shared folder has an [access rule](https://bitwarden.com/help/access-rules/), members must request and start access to each item before they can use its credentials.
 - Items in shared folders belong to the entity that created the shared folder, whether that's a Families shared vault or an Enterprise organization.
 - Unlike a user's individual folders, a shared folder will look the same and contain the same credentials for all users who have access to it.
 - Shared folders also have several [settings that can be globally applied](https://bitwarden.com/help/shared-folder-settings/) to further customize access to shared credentials.
@@ -819,6 +921,539 @@ Depending on whether a master password hash is available in memory for your clie
 | Changing email address | Users who [do not have master passwords](https://bitwarden.com/help/about-trusted-devices/#impact-on-master-passwords/) **will not** be able to change their email address. If they do not have a master password and have a [claimed account](https://bitwarden.com/help/claimed-accounts/), however, an organization administrator can [change their email address](https://bitwarden.com/help/change-members-account-email-and-name/). |
 | CLI | Users who [do not have master passwords](https://bitwarden.com/help/about-trusted-devices/#impact-on-master-passwords/) **will not** be able to access Password Manager CLI. |
 ---
+URL: https://bitwarden.com/help/access-connector-setup/
+---
+# Access Connector Setup
+
+The Bitwarden Access Connector, `bwac`, is a standalone program that rotates passwords for [Privileged Controls](https://bitwarden.com/help/about-privileged-controls/) by resetting passwords on [systems you target](https://bitwarden.com/help/password-rotation/) and saving a new password over-top of the existing item in your shared vault. Access connector:
+
+- Runs locally as a background service on your network.
+- Only makes outbound connections.
+- Doesn't listen on any port.
+- Never sees a plaintext password.
+- Only accesses the single item at the time of rotation.
+- Doesn't itself need root or administrator rights.
+
+This article covers installing the Bitwarden Access Connector on Linux, macOS, or Windows. Once Access Connector is set up, learn how to [configure password rotation](https://bitwarden.com/help/password-rotation/#set-up-password-rotation/).
+
+> [!TIP] Manual rotation doesn't require access connector.
+> You only need the Access Connector for automatic rotation, like [Microsoft Entra ID passwords](https://bitwarden.com/help/rotate-entra-id-passwords/) and [custom scripts](https://bitwarden.com/help/rotate-passwords-with-a-custom-script/). Credentials on **Manual** target systems don't use one.
+
+## Requirements
+
+To install the Access Connector, you'll need:
+
+| Requirement | Details |
+|------|------|
+| Enterprise plan | An organization with an Enterprise plan that includes Privileged Controls. |
+| Member role permission | Owner, admin, or custom role member with **Manage rotation** permission with [access to Privileged Controls](https://bitwarden.com/help/about-privileged-controls/#who-can-use-privileged-controls/) |
+| Operating system | A host running Linux (x86-64 or ARM64), macOS (Apple silicon), or Windows (x86-64). |
+| Privileges | Administrator or root access on the host **to install** the service. The Access Connector itself runs as an unprivileged service account. |
+| Outbound network | Outbound HTTPS access from the host to the following destinations: Your Bitwarden server. For Bitwarden cloud, this will be `https://bitwarden.com` (US) or `https://bitwarden.eu` (EU). Your [target systems](https://bitwarden.com/help/password-rotation/). For example, if you want to use the included Entra ID target system, will include: `login.microsoftonline.com and graph.microsoft.com` |
+
+> [!NOTE] Access connector self-host
+> Access Connector is not available for self-host at this time, and will be included in a future release.
+
+## Download the Access Connector
+
+[Download the Access Connector archive](https://bwac.bitwarden.com/install) for your operating system and unpack it on the host. The archive contains:
+
+- `bwac` (`bwac.exe` on Windows), the Access Connector.
+- A `templates/` folder with the service and configuration files you'll copy and fill in during installation.
+- An `examples/` folder with sample rotation scripts.
+
+## Register an Access Connector
+
+To register an Access Connector in the Admin Console:
+
+1. Log in to the Bitwarden web app and open the Admin Console using the product switcher:
+
+![Switch between products](https://bitwarden.com/assets/2uxBDdQa6lu0IgIEfcwMPP/44c91811c096d159ede1222f550f4076/2026-10-05_10-53-05.png)
+*Switch between products*
+2. In the Admin Console, navigate to **Privileged Controls** → **Rotation**.
+3. Select + **Add** → **Access connector**.
+4. Enter a descriptive **Name**. This cannot be updated later.
+5. Select **Register access connector**.
+6. When an access token is displayed, use the [clone]**Copy** button to copy the **entire** token value. The token will be in the following format: `0.access-connector.<id>.<secret>:<key>`:
+
+![Access connector token](https://bitwarden.com/assets/6vgQsODOSQsrhQ82nzD63E/a39f81b620a5ec320995a9c57ca03803/2026-11-12_13-14-24.png)
+*Access connector token*
+
+> [!WARNING] Access connector token only shown once.
+> The token is **only shown once**. Store it somewhere safe, for example in a vault item, until you've finished installing the Access Connector.
+
+Each running Access Connector needs its own token. If you start a second Access Connector with a token that's already in use, it stops with exit code `5`. To [run more than one Access Connector](https://bitwarden.com/help/access-connector-setup/#run-more-than-one-access-connector/), register one for each.
+
+## Install Access Connector
+
+Use the following steps to install the Access Connector as a service that starts automatically. The paths they use are a suggested layout that you can change to suit your host:
+
+> [!WARNING] Keep the token out of the configuration file.
+> Access Connector reads its token only from the `BWAC_TOKEN` environment variable. Keep the token out of command lines, shell history, and the configuration file. The steps below store the token in a file that only administrators and the Access Connector can read. The Access Connector won't start if its configuration file contains a token, a client secret, or any key it doesn't recognize.
+
+### 🐧 Linux
+
+These steps use `systemd`. Run commands from the unpacked archive.
+
+1. Create a service account for the Access Connector:
+
+```bash
+sudo groupadd --system bwac
+sudo useradd --system --gid bwac --home-dir /var/lib/bwac --no-create-home \
+ --shell /usr/sbin/nologin bwac
+```
+2. Install the binary, add required permissions, and create its directories:
+
+```bash
+sudo install -m 0755 -o root -g root bwac /usr/local/bin/bwac
+sudo install -d -m 0755 -o root -g root /etc/bwac /opt/bwac/scripts
+sudo install -d -m 0700 -o bwac -g bwac /var/lib/bwac
+/usr/local/bin/bwac --version
+```
+
+Your rotation scripts go in `/opt/bwac/scripts`. The directory is owned by root, so the Access Connector can run your scripts but can't change them.
+3. Create the configuration file, `/etc/bwac/config.toml`. Set `base` to your Bitwarden server's URL. :
+
+```bash
+script_root = "/opt/bwac/scripts"
+
+[environment]
+base = "https://bitwarden.com"
+```
+
+> [!NOTE] Do not add secrets to config file
+> The service account can read this file, so don't put any secrets in it. The connector will not start if the file contains a token, a client secret, or any key it does not recognize.
+4. Create the environment file, which holds the token:
+
+```bash
+sudo install -m 0400 -o root -g root templates/bwac.env.in /etc/bwac/env
+sudoedit /etc/bwac/env
+```
+
+Replace `@TOKEN@` with your Access Connector token. You'll add your target systems' credentials to this file later. Systemd reads this file directly, so you don't source it from a shell.
+5. Install the systemd unit:
+
+```bash
+sed -e 's|@SERVICE_USER@|bwac|g' \
+ -e 's|@ENV_FILE@|/etc/bwac/env|g' \
+ -e 's|@BINARY_PATH@|/usr/local/bin/bwac|g' \
+ -e 's|@CONFIG_FILE@|/etc/bwac/config.toml|g' \
+ -e 's|@STATE_DIR@|/var/lib/bwac|g' \
+ templates/bwac.service.in | sudo tee /etc/systemd/system/bwac.service >/dev/null
+```
+6. Start the Access Connector and monitor the log:
+
+```bash
+sudo systemctl daemon-reload
+sudo systemctl enable --now bwac
+sudo journalctl -u bwac -f
+```
+
+> [!NOTE] systemd hardening and the environment file
+> The systemd unit makes the file system read-only for the Access Connector and your scripts, except for `/var/lib/bwac` and a private `/tmp`, and hides home directories. If your scripts need to write elsewhere, or use `sudo`, check the hardening settings in `/etc/systemd/system/bwac.service` against what they need.
+> 
+> systemd reads `/etc/bwac/env` directly. Don't `source` it from a shell.
+
+On a host without systemd, run `bwac run --config /etc/bwac/config.toml` under the process supervisor you already use, with `BWAC_TOKEN` and your target credentials in its environment.
+
+### 🍎 macOS
+
+These steps use `launchd`. Run commands from the unpacked archive.
+
+1. Create a hidden service account. Choose an ID between 300 and 400 that no user or group already has, this example uses `310`:
+
+```bash
+sudo dscl . -create /Groups/_bwac PrimaryGroupID 310
+sudo dscl . -create /Users/_bwac UniqueID 310
+sudo dscl . -create /Users/_bwac PrimaryGroupID 310
+sudo dscl . -create /Users/_bwac UserShell /usr/bin/false
+sudo dscl . -create /Users/_bwac NFSHomeDirectory /var/empty
+sudo dscl . -create /Users/_bwac IsHidden 1
+sudo dscl . -create /Users/_bwac Password <strong_password>
+```
+
+> [!TIP] Check for users/groups for access connector.
+> To see the IDs already in use, run `dscl . -list /Users UniqueID` and `dscl . -list /Groups PrimaryGroupID`.
+2. Install the binary, add required permissions, and create its directories:
+
+```bash
+sudo mkdir -p /usr/local/bin
+sudo install -m 0755 -o root -g wheel bwac /usr/local/bin/bwac
+sudo install -d -m 0755 -o root -g wheel /etc/bwac /opt/bwac/scripts
+sudo install -d -m 0700 -o _bwac -g _bwac /var/lib/bwac
+sudo install -d -m 0750 -o _bwac -g wheel /var/log/bwac
+/usr/local/bin/bwac --version
+```
+3. Create the configuration file, `/etc/bwac/config.toml`:
+
+```bash
+script_root = "/opt/bwac/scripts"
+
+[environment]
+base = "https://bitwarden.com"
+```
+
+Set `base` to your Bitwarden server's URL. Don't put any secrets in this file.
+4. Install the launchd job. launchd doesn't use an environment file, so on macOS the token and your target credentials go in the job file itself:
+
+```bash
+sudo install -m 0600 -o root -g wheel templates/launchd.plist.in \
+ /Library/LaunchDaemons/com.bitwarden.bwac.plist
+sudo vi /Library/LaunchDaemons/com.bitwarden.bwac.plist
+```
+
+Replace each placeholder in the file:
+
+```bash
+@LAUNCHD_LABEL@: com.bitwarden.bwac
+@BINARY_PATH@: /usr/local/bin/bwac
+@BINARY_NAME@: bwac
+@CONFIG_FILE@: /etc/bwac/config.toml
+@SERVICE_USER@: _bwac
+@STATE_DIR@: /var/lib/bwac
+@LOG_DIR@: /var/log/bwac
+@PLIST_FILE@: /Library/LaunchDaemons/com.bitwarden.bwac.plist
+@TOKEN@: your access connector token
+```
+
+The file is XML, so write any `&`, `<`, or `>` in a token or credential as `&amp;`, `&lt;`, or `&gt;`. To check the file for errors, run:
+
+```bash
+sudo plutil -lint /Library/LaunchDaemons/com.bitwarden.bwac.plist
+```
+5. Start the Access Connector and watch its log:
+
+```bash
+sudo launchctl bootstrap system /Library/LaunchDaemons/com.bitwarden.bwac.plist
+sudo tail -f /var/log/bwac/bwac.log
+```
+
+The Access Connector writes its log to stderr, and the launchd job sends it to this file.
+
+> [!NOTE] Reload the launchd job after editing it
+> After you edit the plist, for example to add target credentials, reload it:
+> 
+> 
+> ```bash
+> sudo launchctl bootout system/com.bitwarden.bwac
+> sudo launchctl bootstrap system /Library/LaunchDaemons/com.bitwarden.bwac.plist
+> ```
+
+### 🪟 Windows
+
+On Windows, the Access Connector runs as a scheduled task under the **NETWORK SERVICE** account rather than as a Windows service. The task starts a launcher script, `Start-AccessConnector.ps1`, which loads the environment file into the Access Connector's process and writes its output to a log file.
+
+Run the following commands in an elevated PowerShell window from the unpacked archive. Use the same window for all three steps, because later steps reuse the `$install` and `$data` variables.
+
+Before starting, open PowerShell as an administrator and go to the folder where you unpacked the archive. For example, if you unpacked it in your Downloads folder:
+
+```bash
+Set-Location "$env:USERPROFILE\Downloads\<archive-folder>"
+Get-ChildItem
+```
+
+1. Copy the files and set permissions:
+
+```plain text
+$install = 'C:\Program Files\Bitwarden\bwac'
+$data = 'C:\ProgramData\Bitwarden\bwac'
+New-Item -ItemType Directory -Force -Path $install, $data, "$data\scripts", "$data\logs" | Out-Null
+Copy-Item .\bwac.exe $install
+Copy-Item .\templates\bwac-launcher.ps1 "$install\Start-AccessConnector.ps1"
+& "$install\bwac.exe" --version
+
+# Administrators and SYSTEM get full control. NETWORK SERVICE, which runs the connector,
+# can read the data directory, run scripts and write logs.
+icacls $data /inheritance:r /grant:r '*S-1-5-32-544:(OI)(CI)F' /grant:r '*S-1-5-18:(OI)(CI)F' /grant:r '*S-1-5-20:(OI)(CI)R'
+icacls "$data\scripts" /inheritance:r /grant:r '*S-1-5-32-544:(OI)(CI)F' /grant:r '*S-1-5-18:(OI)(CI)F' /grant:r '*S-1-5-20:(OI)(CI)RX'
+icacls "$data\logs" /inheritance:r /grant:r '*S-1-5-32-544:(OI)(CI)F' /grant:r '*S-1-5-18:(OI)(CI)F' /grant:r '*S-1-5-20:(OI)(CI)M'
+```
+
+Your rotation scripts go in `C:\ProgramData\Bitwarden\bwac\scripts`.
+2. Write the configuration file and the environment file. Both files must be UTF-8 without a byte order mark (BOM). Windows PowerShell's `Set-Content` and `Out-File` add a BOM, so write the files like this:
+
+```plain text
+[IO.File]::WriteAllLines("$data\config.toml", [string[]] @(
+ "script_root = 'C:\ProgramData\Bitwarden\bwac\scripts'"
+ ''
+ '[environment]'
+ 'base = "https://bitwarden.com"'
+))
+
+# Prompts for the token, so it stays out of the command history.
+$secure = Read-Host 'Access connector token' -AsSecureString
+New-Item -ItemType File -Force -Path "$data\env" | Out-Null
+icacls "$data\env" /inheritance:r /grant:r '*S-1-5-32-544:F' /grant:r '*S-1-5-18:R' /grant:r '*S-1-5-20:R'
+[IO.File]::WriteAllLines("$data\env", [string[]] @(
+ 'BWAC_TOKEN=' + [Net.NetworkCredential]::new('', $secure).Password
+ 'RUST_LOG=info'
+))
+Remove-Variable secure
+```
+
+Set `base` to your Bitwarden server's URL.
+3. Register the scheduled task and start it:
+
+```plain text
+$task = 'Bitwarden PAM access connector'
+$powershell = "$env:SystemRoot\System32\WindowsPowerShell\v1.0\powershell.exe"
+$arguments = '-NoProfile -NonInteractive -ExecutionPolicy Bypass -File "{0}\Start-AccessConnector.ps1" -Exe "{0}\bwac.exe" -Config "{1}\config.toml" -EnvFile "{1}\env" -LogFile "{1}\logs\bwac.log"' -f $install, $data
+
+$action = New-ScheduledTaskAction -Execute $powershell -Argument $arguments -WorkingDirectory $install
+$trigger = New-ScheduledTaskTrigger -AtStartup
+$principal = New-ScheduledTaskPrincipal -UserId 'NT AUTHORITY\NETWORK SERVICE' -LogonType ServiceAccount -RunLevel Limited
+$settings = New-ScheduledTaskSettingsSet -MultipleInstances IgnoreNew -StartWhenAvailable -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries -RestartCount 999 -RestartInterval (New-TimeSpan -Minutes 1) -ExecutionTimeLimit ([TimeSpan]::Zero)
+
+Register-ScheduledTask -TaskName $task -Action $action -Trigger $trigger -Principal $principal -Settings $settings | Out-Null
+Start-ScheduledTask -TaskName $task
+Get-Content "$data\logs\bwac.log" -Tail 20 -Wait
+```
+
+> [!NOTE] Restart the access connector on Windows
+> To restart the Access Connector, for example after you edit `env` or `config.toml`:
+> 
+> 1. Stop the task with `Stop-ScheduledTask -TaskName 'Bitwarden PAM access connector'`.
+> 2. Wait until `(Get-ScheduledTask -TaskName 'Bitwarden PAM access connector').State` returns `Ready`. `Stop-ScheduledTask` returns before the Access Connector has exited, and the task ignores a start request while it's still running.
+> 3. Start the task again with `Start-ScheduledTask`.
+> 
+> To edit `env` later, open it in Notepad run as administrator, and save it as UTF-8 without a byte order mark (BOM).
+
+### Add target system credentials
+
+The Access Connector needs credentials for each target system it rotates passwords on, for example the client ID and secret of a Microsoft Entra ID app registration, or the path to a custom rotation script. These credentials stay on the host.
+
+Each credential is an environment variable named after the target system's ID, which is shown in the Admin Console. To build the name, start with `BWAC_`, add the ID in uppercase with each hyphen `-` replaced by an underscore `_`, then add an underscore and the setting name:
+
+```plain text
+BWAC_85808642_BABA_4B8E_8C34_B48000D60A0A_TENANT_ID=…
+BWAC_85808642_BABA_4B8E_8C34_B48000D60A0A_CLIENT_ID=…
+BWAC_85808642_BABA_4B8E_8C34_B48000D60A0A_CLIENT_SECRET=…
+```
+
+> [!NOTE] Add BWAC_ if Access Connector set up before GA
+> If you set up the Access Connector before release 2026.11.2, add `BWAC_` to the start of each target system credential name and then restart the Access Connector. It ignores the old names, and rotations fail with `credentials_unresolved` until you rename them. 
+> 
+> `BWAC_TOKEN` and the other settings in [Environment variables](https://bitwarden.com/help/access-connector-setup/#environment-variables/) do not require this change.
+
+Add the variables in the same place as the token:
+
+| Operating system | Location | Format |
+|------|------|------|
+| Linux | `/etc/bwac/env` | One `NAME=value` per line |
+| macOS | The `EnvironmentVariables` dictionary in `/Library/LaunchDaemons/com.bitwarden.bwac.plist` | `<key>NAME</key><string>value</string>` |
+| Windows | `C:\ProgramData\Bitwarden\bwac\env` | One `NAME=value` per line, saved without a BOM |
+
+Restart the Access Connector after any change. Settings that aren't secret, such as a script path or an Entra tenant ID and client ID, can go in the [configuration file](https://bitwarden.com/help/access-connector-setup/#configuration-file/) instead.
+
+The settings each target system needs depend on its integration type. For more detail, see:
+
+- [Rotate Active Directory Passwords](https://bitwarden.com/help/rotate-active-directory-passwords/)
+- [Rotate Microsoft Entra ID accounts](https://bitwarden.com/help/rotate-entra-id-passwords/)
+- [Rotate passwords with a custom script](https://bitwarden.com/help/rotate-passwords-with-a-custom-script/).
+
+### Check that the Access Connector is running
+
+Within a few seconds of starting, the Access Connector's log should show:
+
+```plain text
+INFO access connector starting api_url=… identity_url=… …
+INFO session authenticated
+```
+
+In the Admin Console, the **Access connectors** tab shows which are **Connected**, **Disconnected**, or **Inactive**: 
+
+![Access connector badge](https://bitwarden.com/assets/6rqwMiZjrq6fDI6XutauBn/105bac7e41094d45c01adf8c2240d0a1/Access_Connector_statuses.png)
+*Access connector badge*
+
+If the Access Connector stops instead, check its log and its exit code. To see the exit code:
+
+- **Linux:** Run `journalctl -u bwac -f`.
+- **macOS:** Run `sudo launchctl print system/com.bitwarden.bwac`.
+- **Windows:** Run `Get-ScheduledTaskInfo -TaskName 'Bitwarden PAM access connector'` and check `LastTaskResult`.
+
+| Exit code | Meaning | What to do |
+|------|------|------|
+| `0` | The Access Connector shut down normally. | Nothing. |
+| `1` | Startup error, such as an invalid configuration file or a missing token. | Fix the problem the log names. |
+| `2` | The token was refused. | Ask an admin to issue a new token, then re-register and restart it. |
+| `3` | The Access Connector isn't allowed to rotate. | Check that the Access Connector isn't revoked, your organization's license is active, and Privileged Controls is enabled. |
+| `4` | Couldn't sign in, for example because of a network error. | Check that the host can reach your Bitwarden server. |
+| `5` | Another Access Connector is already running with the same token. | Stop the other one, for example a copy of `bwac` you started from a terminal. |
+
+## Update Access Connector
+
+To update, replace the binary and restart the Access Connector. Your configuration file and credentials stay as they are.
+
+> [!NOTE] Restart between rotations
+> Restarting the Access Connector stops a rotation that's in progress without reporting it. Where you can, restart between rotations. The Access Connector's [audit log](https://bitwarden.com/help/privileged-controls-audit-log/) shows when a rotation is running.
+
+### 🐧 Linux
+
+```bash
+sudo install -m 0755 -o root -g root bwac /usr/local/bin/bwac
+sudo systemctl restart bwac
+```
+
+### 🍎 macOS
+
+```bash
+sudo install -m 0755 -o root -g wheel bwac /usr/local/bin/bwac
+sudo launchctl kickstart -k system/com.bitwarden.bwac
+```
+
+### 🪟 Windows
+
+1. Stop every Access Connector task on the host, because Windows can't replace a running program.
+2. Copy the new `bwac.exe` over `C:\Program Files\Bitwarden\bwac\bwac.exe`.
+3. Start the tasks again.
+
+## Uninstall Access Connector
+
+### 🐧 Linux
+
+```bash
+sudo systemctl disable --now bwac
+sudo rm /etc/systemd/system/bwac.service /usr/local/bin/bwac
+sudo rm -rf /etc/bwac /var/lib/bwac
+sudo userdel bwac
+```
+
+These commands leave your scripts in `/opt/bwac/scripts`.
+
+### 🍎 macOS
+
+```bash
+sudo launchctl bootout system/com.bitwarden.bwac
+sudo rm /Library/LaunchDaemons/com.bitwarden.bwac.plist /usr/local/bin/bwac
+sudo rm -rf /etc/bwac /var/lib/bwac /var/log/bwac
+sudo dscl . -delete /Users/_bwac
+sudo dscl . -delete /Groups/_bwac
+```
+
+These commands leave your scripts in `/opt/bwac/scripts`.
+
+### 🪟 Windows
+
+> [!NOTE] Uninstalling on Windows deletes your scripts
+> These commands also delete `C:\ProgramData\Bitwarden\bwac\scripts`. Move your scripts somewhere else first if you want to keep them.
+
+```plain text
+Unregister-ScheduledTask -TaskName 'Bitwarden PAM access connector' -Confirm:$false
+Remove-Item -Recurse 'C:\Program Files\Bitwarden\bwac'
+Remove-Item -Recurse 'C:\ProgramData\Bitwarden\bwac'
+```
+
+After you uninstall an Access Connector, delete or deactivate it in the Admin Console:
+
+1. From the Admin Console, navigate to **Privileged Controls**→ **Rotation**.
+2. Select the ⋮ **Options** for the Access Connector you would like to remove.
+3. Select 🕐 **Deactivate** or 🗑️ **Delete access connector**.
+
+## Configuration reference
+
+### Commands
+
+| Command | Description |
+|------|------|
+| `bwac run` | Start the Access Connector. |
+| `bwac run --config <PATH>` | Start the Access Connector with this configuration file. Setting `BWAC_CONFIG` does the same. |
+| `bwac --version` | Print the version. |
+| `bwac --help` | Print help. |
+
+### Environment variables
+
+| Variable | Description |
+|------|------|
+| `BWAC_TOKEN` (**Required**) | The Access Connector token. |
+| `BWAC_CONFIG` | Path to the configuration file. |
+| `BWAC_BASE_URL` | Bitwarden server URL. Overrides `base` in the configuration file. |
+| `BWAC_API_URL` | Bitwarden API URL. Overrides the configuration file. |
+| `BWAC_IDENTITY_URL` | Bitwarden identity URL. Overrides the configuration file. |
+| `RUST_LOG` | Log detail level. Defaults to `info`. Use `debug` for more detail when troubleshooting. |
+| `BWAC_<TARGET_ID>_<SETTING>` | A target system credential. See Add target system credentials, above. |
+
+### Configuration file
+
+Every key is optional. An unrecognized key stops the Access Connector from starting, so a typo doesn't go unnoticed. The sample configuration file is located at `templates/config.toml.in`.
+
+```bash
+# bwac configuration. After editing it, restart the service.
+#
+# Secrets do not belong here. The connector treats a config containing a token as a
+# startup error, and rejects client_secret inside [targets], because config files end
+# up in repositories. Unknown keys are rejected too, so a typo is loud.
+#
+# Defaults not shown: poll_interval 15, heartbeat_interval 30, offline_grace 60,
+# max_retry_attempts 5, retry_base_delay 1, script_timeout 60.
+
+script_root = "@SCRIPT_ROOT@"
+
+[environment]
+base = "@SERVER_URL@"
+
+# For Bitwarden's cloud, set base to https://bitwarden.com (US) or https://bitwarden.eu (EU).
+# api and identity override base; set both only for a non-standard layout:
+# api = "https://bitwarden.example.com/api"
+# identity = "https://bitwarden.example.com/identity"
+```
+
+| Key | Default | Description |
+|------|------|------|
+| `poll_interval` | `15` | Seconds between checks for new rotation jobs. The minimum is `15`. |
+| `heartbeat_interval` | `30` | Seconds between status updates to Bitwarden during a rotation. Must be between `1` and `119`. |
+| `offline_grace` | `60` | Seconds a rotation can continue without reaching Bitwarden. |
+| `max_retry_attempts` | `5` | Tries per retryable step, including the first. |
+| `retry_base_delay` | `1` | Seconds before the first retry. The delay doubles with each retry, up to 32 times this value. |
+| `script_timeout` | `60` | Seconds a rotation script can run before it's stopped. |
+| `script_root` | None | If set, rotation scripts must be inside this directory. Recommended. |
+| `powershell_path` | None | The PowerShell host to use for `.ps1` scripts. If not set, the Access Connector looks for `pwsh`, then `powershell.exe`. |
+| `powershell_execution_policy` | `Bypass` | Passed to PowerShell as `-ExecutionPolicy`. Use `AllSigned` if you sign your scripts. |
+| `entra_verify_probe` | `false` | Also verify [Microsoft Entra ID rotations](https://bitwarden.com/help/rotate-entra-id-passwords/) by signing in as the user. |
+
+#### Server settings
+
+The `[environment]` section sets which Bitwarden server the Access Connector connects to:
+
+| Key | Description |
+|------|------|
+| `base` | Your Bitwarden server's URL. `https://bitwarden.com` or `https://vault.bitwarden.com` connects to the US cloud, and `https://bitwarden.eu` or `https://vault.bitwarden.eu` to the EU cloud. |
+| `api`, `identity` | Override the API and identity URLs worked out from `base`. If you set one, also set the other or `base`. |
+
+If you don't set a server, the Access Connector connects to the US cloud.
+
+#### Target system settings
+
+A `[targets.<target-system-id>]` section holds settings for one target system that aren't secret:
+
+```plain text
+[targets.85808642-baba-4b8e-8c34-b48000d60a0a]
+tenant_id = "…"
+client_id = "…"
+```
+
+Only `script`, `script_type`, `tenant_id`,` client_id`, `idap_host`, `bind_dn`, `base_dn`, and `ca_certificate` are allowed here. Client secrets, bind passwords, and any other settings your scripts need, must be environment variables. If a setting is in both places, the configuration file's value is used.
+
+## Run more than one Access Connector
+
+Each Access Connector runs one rotation at a time. Run more than one Access Connector to:
+
+- Rotate more passwords at the same time.
+- Keep rotating if one host goes down.
+- Reach target systems in different network segments that no single host can reach. Each Access Connector only needs credentials for the target systems it serves.
+
+Register a separate Access Connector in the Admin Console for each one you run, and [assign each to the target systems](https://bitwarden.com/help/password-rotation/#manage-target-system-settings/) it should serve. When more than one Access Connector is assigned to a target system, whichever claims a rotation job first runs it.
+
+### Multiple organizations on one host
+
+A token belongs to one organization. To rotate passwords for more than one organization from the same host, run one Access Connector per organization. Give each one its own configuration file, environment file, state directory, and service. For example, on Linux:
+
+- `/etc/bwac/acme/config.toml`
+- `/etc/bwac/acme/env`
+- `/var/lib/bwac/acme`
+- `bwac-acme.service`
+
+The Access Connector can share the binary, the service account, and the scripts directory, but not a token.
+---
 URL: https://bitwarden.com/help/access-intelligence-email-templates/
 ---
 # Access Intelligence email templates
@@ -976,6 +1611,138 @@ To request password changes on all applications currently marked [critical](http
 
 ![Request a password change](https://bitwarden.com/assets/6wQ3EUzMFkzRIkA2FHgnlY/1430de7dc8866b117c6dc38eae9a6aec/2026-10-06_11-03-09.png)
 *Request a password change*
+---
+URL: https://bitwarden.com/help/access-rules/
+---
+# Access Rules
+
+Access rules define how members get access to privileged credentials protected by [Privileged Controls](https://bitwarden.com/help/about-privileged-controls/). Each rule applies to one or more shared folders, and governs every item within the shared folder(s). Members can see that an item exists, but its credentials remain unavailable until they request access, the request is approved, and they [start access](https://bitwarden.com/help/request-privileged-access/#3-start-access/). Use access rules to set how long access lasts, whether requests need approval, and what conditions a request must meet.
+
+## Requirements
+
+To create or manage access rules, you'll need:
+
+- An organization with an Enterprise plan and Privileged Controls. If your organization doesn’t have it yet, [contact the Bitwarden Sales team](https://bitwarden.com/contact-sales/).
+- The owner or admin role, or a [custom role](https://bitwarden.com/help/user-types-access-control/#custom-roles/) with the **Manage access rules** permission.
+- An existing [shared folder](https://bitwarden.com/help/about-shared-folders/) with members assigned.
+
+## Create an access rule
+
+To create an access rule:
+
+1. Log in to the Bitwarden web app and open the Admin Console using the product switcher:
+
+![Switch between products](https://bitwarden.com/assets/2uxBDdQa6lu0IgIEfcwMPP/44c91811c096d159ede1222f550f4076/2026-10-05_10-53-05.png)
+*Switch between products*
+2. Go to 🔒 **Privileged Controls** → **Access rules**.
+3. Select + **Create access rule**.
+4. From the dropdown, choose a template with prefilled settings or a **Custom** rule:
+
+ - 🔒 **Custom**: Combines settings to fit your organization’s needs.
+ - 🕐 **Just-in-time**: Approves each request automatically so members can start access immediately
+ - ✓ **Approval required**: Sends each request to an approver to review before granting access.
+ - [wireless]**IP-restricted**: Limits requests to approved IP addresses.
+5. Complete or edit the fields that appear and select **Save** when done. If you selected a template, some of the settings below will already be configured:
+
+| Field | Description |
+|------|------|
+| Name (**Required**) | The name that appears on the Admin Console's **Privileged Controls**→ **Access rule** page. Rule names must be unique within an organization. |
+| Description | A summary of that rule, visible only when the access rule is viewed on the Admin Console's **Privileged Controls**→ **Access rules** page. |
+| Select shared folders (**Required**) | Choose which shared folder(s) the rule covers. |
+| Active (**Required**) | Check **Active** to enforce the rule once saved. If unchecked, the status will be inactive and the rule will not be applied. |
+| Default duration (**Required**) | The duration pre-filled for members when they request access, which is set to **1 hour** by default. Members can choose a different duration within the rule’s limits. |
+| Maximum duration | The longest a single period of access can last, counted from when the member starts access. Choose **No cap** to set no limit. |
+| Allow access extensions | If checked, members can [extend their active access](https://bitwarden.com/help/request-privileged-access/#extend-access/) once without a second approval, as long as the total stays within the **Maximum duration**. |
+| Require approval | Check **Require approval** to send a request for an [approver to review](https://bitwarden.com/help/grant-privileged-access/) before the member can access the item. Leaving it unchecked means requests are automatically approved. |
+| Restrict IP address | If checked, enter each allowed IP address or range in CIDR notation. To enter more than one, select + **Add CIDR range**. |
+| Only 1 user can have active access at a time | If checked, multiple people can have an approved request. Only one person, however, can [start or have access](https://bitwarden.com/help/request-privileged-access/#3-start-access/) at a time. Others with approval can start access only once the current access ends or is revoked. |
+
+> [!NOTE] Shared folders only have one access rule
+> A shared folder can only have one access rule. If a shared folder already has a rule, remove the rule before creating a new one.
+
+The rule now appears on the **Access rules** page. While it's active, [what members can see](https://bitwarden.com/help/access-rules/#what-members-see/) of items in its shared folders varies by Bitwarden app.
+
+## Manage access rules
+
+Once a rule has been created, open the **Admin Console**and go to **Privileged Controls** → **Access rules**:
+
+![Access rules in Admin Console](https://bitwarden.com/assets/3kchPrZXckGtWH3d6dxymm/11ea5b9bde7f59b8cd21b6d17cda0d2b/Access_rules_in_Admin_Console.jpg)
+*Access rules in Admin Console*
+
+Select ⋯ **Options icon** to:
+
+- [pencil]**Edit**: Change the rule's settings, and then select **Save**. Changes apply to new requests only. Requests that are already approved, including active access, keep the settings they were approved with.
+- [clone]**Make a copy**: Create a new access rule with the same settings as an existing one. Because each shared folder can only be covered by one rule, the copy doesn't include shared folders, so select them before you activate it.
+- - **Deactivate rule**: Stop applying the rule to new requests while keeping its configuration. To apply it again, select **Activate rule**.
+- 🗑️ **Delete**: Permanently remove the rule. The shared folders and their items remain, but their items are no longer privileged. Items in the shared folder become available to anyone with access to that shared folder.
+
+To change several rules at once, select their checkboxes and use the actions in the bar that appears. 
+
+## Items in multiple shared folders
+
+Each shared folder can have only one access rule. The same item, however, can be in several shared folders, each with a different rule or no rule at all. When that happens, Bitwarden checks the following conditions in order, and the first one that applies determines how a member gets access to the item:
+
+1. **A shared folder without an active access rule**: Members of that shared folder can view the item's credentials without requesting access, even if the item's other shared folders have active rules. Members with **Edit items** or **Edit items, hidden passwords** [permission](https://bitwarden.com/help/shared-folder-permissions/#permissions/) on the shared folder without a rule can also remove the item from any of its other shared folders they have access to, including shared folders with an access rule.
+2. **A rule that approves requests automatically**: For example, an IP-restricted rule that matches the member's IP address.
+3. **A rule that requires an approver**: The member's request is sent to an approver.
+4. **A rule that denies requests automatically**: The member's request is denied.
+
+If more than one rule falls in the same group, the oldest rule applies, based on when it was first created. To require requests from every member for a specific item, make sure each shared folder the item is in has an active access rule, or remove the item from shared folders without one.
+
+## What members see
+
+After an access rule becomes active, items in its shared folder(s) cannot be [shared via link](https://bitwarden.com/help/sharing/#share-via-link/) and appear differently depending on which Bitwarden app a member uses:
+
+### Web app
+
+When using the web app, items in shared folders with an active access rule show a 🔑 **Privileged** badge in the **Controlled access** column of the vault:
+
+![Privileged item in your web vault](https://bitwarden.com/assets/4P5fNuH610zRWOn75bgaS4/21e3c693a5959d9d89074d5b257fc448/2026-11-03_09-44-56.png)
+*Privileged item in your web vault*
+
+This column is empty for items without an access rule. Members can also apply a **Controlled access** [filter](https://bitwarden.com/help/filter-your-vault/) by [status](https://bitwarden.com/help/request-privileged-access/#privileged-item-statuses/).
+
+If a member opens an item located in a privileged shared folder before they're granted access, the member can still see the item’s:
+
+- Name
+- Website
+- When the item was first created
+- When the item was last edited
+
+The item's password, verification code, and other credential fields are not available until the member [starts an approved access request](https://bitwarden.com/help/request-privileged-access/#3-start-access/). Owners and admins will also have to request access. Privileged items can't be edited or deleted without an active access session.
+
+### Browser extension
+
+When using the browser extension, items in shared folders with an active access rule show a 🔒 **Lock** icon next to the item's name:
+
+![Privileged item in your browser vault](https://bitwarden.com/assets/1uN1CtR0bw2FB7Q8b0FdO4/447c65d6bd04145542256d2c2336dfa5/Privileged_item_in_your_browser_vault.png)
+*Privileged item in your browser vault*
+
+Members can also apply a **Controlled access** [filter](https://bitwarden.com/help/filter-your-vault/) by [status](https://bitwarden.com/help/request-privileged-access/#privileged-item-statuses/).
+
+If a member opens an item located in a privileged shared folder before they're granted access, the member can still see the item’s:
+
+- Name
+- Website
+- When the item was first created
+- When the item was last edited
+
+The item's password, verification code, and other credential fields are not available until the member [starts an approved access request](https://bitwarden.com/help/request-privileged-access/#3-start-access/). Owners and admins will also have to request access. Privileged items can't be edited or deleted without an active access session.
+
+### Mobile
+
+When using a Bitwarden mobile app, items in shared folders with an active access rule are not visible in a member's vault. Use the Bitwarden web app or browser extension instead.
+
+### Desktop
+
+When using the desktop app, items in shared folders with an active access rule are not visible in a member's vault. Use the Bitwarden web app or browser extension instead.
+
+### CLI
+
+When using the Bitwarden CLI, items in shared folders with an active access rule are not accessible. Use the Bitwarden web app or browser extension instead.
+
+> [!WARNING] Privileged credentials hidden without a license
+> Once an access rule is active, members cannot fully access any items in that shared folder until they meet the rule’s requirements. If a member without a Privileged Controls license tries to open an item, they’ll see an error directing them to ask an admin for a [Privileged Controls license](https://bitwarden.com/help/about-privileged-controls/#assign-members-a-privileged-controls-license/). To avoid interruptions, make sure members of the shared folder have licenses before you create an access rule.
 ---
 URL: https://bitwarden.com/help/access-tokens/
 ---
@@ -2826,7 +3593,7 @@ URL: https://bitwarden.com/help/assign-users-to-shared-folders/
 ---
 # Assign Users to Shared Folders
 
-When you [create a shared folder](https://bitwarden.com/help/about-shared-folders/), you can assign access to existing [groups](https://bitwarden.com/help/about-groups/) or members. You can, at any time, modify who has access to a shared folder from the Password Manager web app:
+When you [create a shared folder](https://bitwarden.com/help/add-shared-folders/), you can assign access to existing [groups](https://bitwarden.com/help/about-groups/) or members. You can, at any time, modify who has access to a shared folder from the Password Manager web app:
 
 1. In the web app, open the shared folder and select the ⋮ **Options menu** to see your options:
 
@@ -2844,6 +3611,9 @@ When you [create a shared folder](https://bitwarden.com/help/about-shared-folder
 > 
 > ![Bulk manage shared folders](https://bitwarden.com/assets/42edJRnvap8xiBpURskIVI/60898d676f58ef904d6d1299d81cf4a6/2026-10-05_16-01-17.png)
 
+> [!WARNING] Make sure members have Privileged Controls license when added to a shared folder
+> If a shared folder has a [Privileged Controls access rule](https://bitwarden.com/help/access-rules/), make sure each member you assign has a [Privileged Controls license](https://bitwarden.com/help/about-privileged-controls/#assign-members-a-privileged-controls-license/). Without one, they can't request access to its items. Members you give the **Manage** permission also become [approvers](https://bitwarden.com/help/grant-privileged-access/) for the shared folder's access requests.
+
 ## Assign access to unmanaged shared folders
 
 > [!NOTE] Only applies if 'Owner/Admin Manage All' setting is off.
@@ -2852,7 +3622,7 @@ When you [create a shared folder](https://bitwarden.com/help/about-shared-folder
 > - [Owners, admins, and custom role members](https://bitwarden.com/help/user-types-access-control/) with the **Edit any shared folder**permission can always, rather than temporarily, modify access to a shared folder from the **Shared folder** view.
 > - The **Add Access** badge and tab described below will not appear.
 
-Shared folders should always have at least one assigned member with the **Manage**[ permission](https://bitwarden.com/help/shared-folder-permissions/). Under certain circumstances, for example when a managing member leaves your organization, shared folders can end up without a member with that level of permission.
+Shared folders should always have at least one assigned member with the **Manage**[ permission](https://bitwarden.com/help/shared-folder-permissions/). Under certain circumstances, for example when a managing member leaves your organization, shared folders can end up without a member with that level of permission. For a shared folder with an [access rule](https://bitwarden.com/help/access-rules/) that requires approval, this also means no one can approve its access requests.
 
 When this occurs, [owners, admins, and custom role members](https://bitwarden.com/help/user-types-access-control/) with the **Edit any shared folder**permission will temporarily gain management capabilities for these shared folders through the **Add Access** tab of the **Shared folders**view:
 
@@ -4687,21 +5457,94 @@ URL: https://bitwarden.com/help/basic-auth-autofill/
 ---
 # Autofill Basic Auth Prompts
 
-> [!WARNING] Temporary disabling of this feature
-> This feature is currently disabled in Bitwarden browser extensions as part of remediation for a vulnerability.
-
-Login prompts like the one pictured below, called "basic" or "native" authentication prompts, will be automatically autofilled by Bitwarden browser extensions **if there is only one login item with a** [**matching URI**](https://bitwarden.com/help/uri-match-detection/). You can also use the browser extension's ✗ **Launch** button to automatically open and log in to a basic auth-protected resource.
-
-Autofilling on basic auth prompts will, by default, use the [Host](https://bitwarden.com/help/uri-match-detection/#host/) URI match detection option so that autofilling is more restrictive. This can be changed by setting the [match detection option](https://bitwarden.com/help/uri-match-detection/) for the relevant login.
-
-If more than one login with a matching URI is found, the browser extension will not be able to autofill your credentials and you will need to manually copy/paste your username and password to log in.
-
-If a single login item is present for a matching URI, the credentials will be autofilled in the background and no authentication prompt will be shown.
+Some sites ask for a username and password in a prompt drawn by the browser itself, rather than in a form on the page. These are called basic authentication (or native authentication) prompts:
 
 ![Basic Auth Prompt ](https://bitwarden.com/assets/6rUtQ8FzPTPuKM0sXZ4iyc/3fc116ce5eba8bc70f8dbebfac0eafa6/basic-auth-prompt.png)
 
-> [!NOTE]
-> Due to the way basic auth prompts are designed, auto-filling must be non-interactive. This means you cannot autofill on a basic auth prompt using the **Vault** view, context-menu, or keyboard shortcuts.
+Bitwarden browser extensions for **Chrome, Edge, Firefox, and Opera** can answer these prompts for you. Basic auth autofill is **turned off by default**.
+
+## Turn on basic auth autofill
+
+Basic auth autofill is turned on **separately for each individual login item** from browser extensions. When turned on for a login item, that status is saved and synced between apps. To turn it on:
+
+1. Open the login item and select **Edit**.
+2. In the **Autofill options** section, check that the login has a URI for the site that shows the basic auth prompt. Learn [how match detection affects where a login is offered](https://bitwarden.com/help/basic-auth-autofill/#how-match-detection-affects-where-a-login-is-offered/).
+3. In the **Additional options** section, check the **Fill browser login pop-up prompts** checkbox:
+
+![Fill browser login pop-up prompts](https://bitwarden.com/assets/5uLh7IOxZO7BqrpaNWWRSc/78b5a36af990bd364482cb3521809834/2026-12-01_12-50-15.png)
+*Fill browser login pop-up prompts*
+4. Select **Save**.
+
+> [!NOTE] Basic auth autofill for organization items
+> For organization items, anyone who can edit the item can turn on basic auth autofill, and the setting applies to everyone the item is shared with. When a member uses an organization item to answer a basic auth prompt, an event is recorded in the organization's [event logs](https://bitwarden.com/help/event-logs/).
+
+### Client and item type support
+
+- Editing and saving the login from a Bitwarden app on a version prior to support for basic auth autofill can turn the setting off, so keep your Bitwarden apps up to date.
+- The Safari browser extension is not supported.
+- Basic auth autofill cannot be turned on for other item types.
+
+## Use basic auth autofill
+
+When a site asks for basic authentication, the browser extension checks your unlocked vault for logins that [match the site](https://bitwarden.com/help/basic-auth-autofill/#how-match-detection-affects-where-a-login-is-offered/) and have the **Fill browser login pop-up prompts** option turned on:
+
+- **If there are no matching logins with the setting turned on,** or if your vault is locked, Bitwarden does nothing and your browser shows its usual prompt.
+- **If there is at least one,** the extension opens a Bitwarden pop-out in place of the browser's natively drawn prompt.
+
+![Autofill a basic auth prompt](https://bitwarden.com/assets/4rhv4FzecdjbDSYMdDm8ol/2287f03e974b0dce1e941297f1005d59/2026-12-01_12-53-38.png)
+*Autofill a basic auth prompt*
+
+> [!TIP] Use the browser's own basic auth prompt
+> To type your credentials into the browser's own prompt instead, select **Use browser instead**. No credentials are sent if you close the window, lock your vault, or switch accounts.
+
+On that pop-out:
+
+1. Read the address at the top of the pop-out, shown as **Log in to {site}**, and [check that it looks correct before you choose a login](https://bitwarden.com/help/basic-auth-autofill/#checking-the-site-before-logging-in/).
+2. Select the login you want to use. Every login that both matches the URI and has the **Fill browser login pop-up prompts** option turned on will be offered, including shared items.
+3. If the login has [master password re-prompt](https://bitwarden.com/help/master-password-re-prompt/) turned on, enter your master password when asked.
+
+Once you select the login to use, Bitwarden sends the username and password to the site and closes the pop-out. Bitwarden **never** sends credentials to a basic auth prompt without you actively choosing a login to autofill when configured in this way.
+
+> [!NOTE] Browsers remember basic auth credentials
+> After you log in to a site with basic auth, your browser usually remembers those credentials and sends them by itself until you close the browser. The site doesn't ask again, so Bitwarden doesn't open its window. To log in with a different login, close and reopen your browser or use a private window.
+
+## More information
+
+### Checking the site before logging in
+
+The pop-out window shows the address that will receive your credentials: its scheme, host, and port, such as `https://router.example.com:8443`. It doesn't show the page path. Before you choose a login, check that:
+
+- The host is the one you expect, including any subdomain. For example, `https://example.com.attacker.net` is not `https://example.com`.
+- The address starts with `https://`. If it starts with `http://`, your username and password will be sent without encryption. Basic auth prompts send credentials with every request, so only use them over `http://` on a network you trust, such as a device on your home network.
+
+If anything about the address looks wrong, select **Use browser instead** or close the pop-out.
+
+### How match detection affects where a login is offered
+
+Each URI on a login has a [match detection](https://bitwarden.com/help/uri-match-detection/) option that decides which sites the URI matches. Bitwarden uses the same option to decide which basic auth prompts a login is offered for:
+
+| Match detection | Where the login is offered for basic auth |
+|------|------|
+| **Base domain** | Any host on the same base domain, including other subdomains and [equivalent domains](https://bitwarden.com/help/uri-match-detection/#equivalent-domains/). This is the widest option. |
+| **Host** | Only the exact host and port in the URI. |
+| **Starts with** | Only addresses that begin with the full URI. |
+| **Exact** | Only the exact address in the URI. |
+| **Regular expression** | Any address the expression matches. Expressions aren't anchored and aren't case-sensitive, so `https://example.com` also matches `https://example.com.attacker.net/`. |
+| **Never** | Not offered for that URI. |
+
+**Base domain** and **Host** don't consider whether the address starts with `http://` or `https://`, so a login saved with an `https://` URI can be offered to the same host over `http://`. Check the address in the Bitwarden pop-out before you choose a login.
+
+For basic auth, **Host** or **Exact** is usually the safest choice, because the login is offered to as few addresses as possible.
+
+### Use different match detection for basic auth and form autofill
+
+A URI's match detection applies both to basic auth prompts and to autofilling forms on pages. If you want a login to autofill forms broadly, for example with **Base domain**, but only be offered for basic auth on one host, use two copies of the login:
+
+1. Open the login item and [clone it](https://bitwarden.com/help/managing-items/).
+2. On the copy, set its URIs to **Host** or **Exact**, turn on basic auth autofill, and save.
+3. On the original, leave basic auth autofill turned off.
+
+The copy is offered for basic auth prompts, and the original continues to autofill forms on pages. If you need to change the password, update both items.
 ---
 URL: https://bitwarden.com/help/billing-faqs/
 ---
@@ -10795,6 +11638,7 @@ Choose a role or product below to get started. Need more detail? Browse the [ful
 
 ### Beyond password management
 
+- [Privileged Controls](https://bitwarden.com/help/courses/privileged-controls-overview/)
 - [Secrets Manager](https://bitwarden.com/help/courses/secrets-manager/)
 ---
 URL: https://bitwarden.com/help/courses/bitwarden-for-business-admins/
@@ -13175,6 +14019,45 @@ Connect with experienced Bitwarden users who share tips and solve problems toget
 Running into a technical issue or have account questions? Contact the Bitwarden support team for direct assistance.
 
 [Embedded content componentCtaLink]
+---
+URL: https://bitwarden.com/help/courses/privileged-controls-admin/
+---
+# Privileged Controls for Admins
+
+Learn how to set up Bitwarden Privileged Controls for your organization. You'll create access rules, approve requests, and review audit logs, so you decide who can use your most sensitive credentials, when they can use them, and for how long.
+
+[![Vimeo Video](https://vumbnail.com/1249845056.jpg)](https://vimeo.com/1249845056)
+*[Watch on Vimeo](https://vimeo.com/1249845056)*
+
+**Video Chapters**
+
+00:00 Introduction to privileged controls
+
+00:29 Configuring access rules
+
+01:22 Requesting and approving access
+
+02:30 Automated password rotation
+
+03:09 Audit logs and compliance
+---
+URL: https://bitwarden.com/help/courses/privileged-controls-member/
+---
+# Privileged Controls for Members
+
+Learn how to request access to credentials protected by Bitwarden Privileged Controls. You'll find privileged items in your vault, request access, and use the credential during your approved access window.
+
+[![Vimeo Video](https://vumbnail.com/1253423885.jpg)](https://vimeo.com/1253423885)
+*[Watch on Vimeo](https://vimeo.com/1253423885)*
+---
+URL: https://bitwarden.com/help/courses/privileged-controls-overview/
+---
+# Privileged Controls Overview
+
+Bitwarden Privileged Controls protects your most sensitive credentials with access rules, approvals, and time-limited access, and is available as an add-on for Enterprise plans. In this course, admins learn how to set up and manage access rules, and members learn how to request and use privileged credentials.
+
+- [Member](https://bitwarden.com/help/courses/privileged-controls-member/)
+- [Admin](https://bitwarden.com/help/courses/privileged-controls-admin/)
 ---
 URL: https://bitwarden.com/help/courses/secrets-manager/
 ---
@@ -16752,15 +17635,52 @@ The following variables are among those that already exist in `global.override.e
 | `globalSettings__duo__aKey=` | A randomly generated Duo akey. For more information, see [Duo's Documentation](https://duo.com/docs/duoweb-v2#1.-generate-an-akey). |
 | `globalSettings__yubico__clientId=` | Client ID for YubiCloud Validation Service or self-hosted Yubico Validation Server. If YubiCloud, get your client ID and secret key [here](https://upgrade.yubico.com/getapikey/). If self-hosted, see optional variable `globalSettings__yubico__validationUrls`. |
 | `globalSettings__yubico__key=` | Secret Key for YubiCloud Validation Service or self-hosted Yubico Validation Server. If YubiCloud, get your client ID and secret key [here](https://upgrade.yubico.com/getapikey/). If self-hosted, see optional variable `globalSettings__yubico__validationUrls`. |
-| `globalSettings__mail__replyToEmail=` | Email address used for invitations, typically `no_reply@smpt__host`. |
-| `globalSettings__mail__smtp__host=` | Your SMTP server hostname (recommended) or IP address. |
-| `globalSettings__mail__smtp__port=` | The SMTP port used by the SMTP server. |
-| `globalSettings__mail__smtp__ssl=` | (Boolean) Whether your SMTP server uses an encryption protocol: `true` = SSL `false` = TLS |
-| `globalSettings__mail__smtp__username=` | A valid username for the `smtp__host`. |
-| `globalSettings__mail__smtp__password=` | A valid password for the `smtp__host`. Dollar sign `$` characters are not supported in SMTP passwords. |
 | `globalSettings__disableUserRegistration=` | Specify `true` to disable new users signing up for an account on this instance via the registration page. |
 | `globalSettings__hibpApiKey=` | Your HaveIBeenPwned (HIBP) API Key, available [here](https://haveibeenpwned.com/API/Key). This key allows users to run the [Data Breach report](https://bitwarden.com/help/reports/#data-breach-individual-vaults-only/) and to check their master password for presence in breaches when they create an account. |
 | `adminSettings__admins=` | Email addresses which may access the [System Administrator Portal](https://bitwarden.com/help/system-administrator-portal/). |
+
+### SMTP variables
+
+Your server uses SMTP to send [emails from Bitwarden](https://bitwarden.com/help/list-of-emails/), like invitations to join an organization. Bitwarden supports basic authentication or OAuth. Not all SMTP variables are included in the `.env` file by default, but for most installations a functional SMTP configuration is **required**.
+
+The following variables are relevant regardless of how your server authenticates with your SMTP server:
+
+| Variable | Description |
+|------|------|
+| `globalSettings__mail__replyToEmail=` | Email address used for invitations and other emails sent by your server, for example `no-reply@yourdomain.com`. |
+| `globalSettings__mail__smtp__host=` | Your SMTP server hostname (recommended) or IP address. |
+| `globalSettings__mail__smtp__port=` | The SMTP port used by the SMTP server. |
+| `globalSettings__mail__smtp__ssl=` | (Boolean) Whether your SMTP server uses an encryption protocol: `true` = SSL `false` = TLS |
+| `globalSettings__mail__smtp__startTls=` | Specify `true` to force STARTTLS (Opportunistic TLS). |
+| `globalSettings__mail__smtp__sslOverride=` | Specify `true` to use SSL (not TLS) on port 25. |
+| `globalSettings__mail__smtp__trustServer=` | Specify `true` to explicitly trust the certificate presented by the SMTP server (**not recommended for production**). |
+| `globalSettings__mail__smtp__authType=` | The method your server uses to authenticate to your SMTP server. Specify `Password`, `MicrosoftOAuth`, or `CustomOAuth`. |
+
+#### Basic authentication
+
+Use the following variables for basic authentication, with a username and password, to the SMTP server. These variables are used when `authType` is `Password` or not set.
+
+| Variable | Description |
+|------|------|
+| `globalSettings__mail__smtp__username=` | A valid username for the `smtp__host`. |
+| `globalSettings__mail__smtp__password=` | A valid password for the `smtp__host`. Dollar sign `$` characters are not supported in SMTP passwords. |
+
+#### OAuth
+
+Use the following variables to use OAuth for authentication to the SMTP server. Two options are available and chosen via the `authType` variable:
+
+- `MicrosoftOAuth`: Use this if you use Microsoft 365 for SMTP.
+- `CustomOAuth`: Use this for any other SMTP service for which you'd like to use OAuth.
+
+| Variable | Description |
+|------|------|
+| `globalSettings__mail__smtp__clientId=` | The client ID of the application registered with your OAuth provider. |
+| `globalSettings__mail__smtp__clientSecret=` | The client secret of the application registered with your OAuth provider. |
+| `globalSettings__mail__smtp__outboundMailbox=` | The mailbox your server sends email as, for example `no-reply@yourdomain.com`. Your OAuth application must have permission to send as this mailbox. |
+| `globalSettings__mail__smtp__tenantId=` | (`MicrosoftOAuth` only) Your Microsoft Entra ID directory (tenant) ID. |
+| `globalSettings__mail__smtp__oAuth__tokenEndpoint=` | (`CustomOAuth` only) The URL of your OAuth provider's token endpoint, for example `https://auth.yourdomain.com/oauth2/token`. |
+| `globalSettings__mail__smtp__oAuth__scope=` | (`CustomOAuth` only) The scope to request from your OAuth provider when your server requests an access token. |
+| `globalSettings__mail__smtp__oAuth__grantType=` | The OAuth grant type. Only `client_credentials` is supported. |
 
 ## Optional variables
 
@@ -16773,9 +17693,6 @@ The following variables do not already exist in `global.override.env`, and can b
 | `globalSettings__logDirectory=` | Specifies the directory to save container log file output to. This must be a directory inside the container, by default, `globalSettings__logDirectory=etc/bitwarden/logs`. |
 | `globalSettings__logRollBySizeLimit=` | Specify the size limit in bytes to use for container log files (for example, `globalSettings__logRollBySizeLimit=1073741824`). |
 | `globalSettings__enableEmailVerification=` | Specify `true` to require users to verify their email address during account registration. By default, `false`. |
-| `globalSettings__mail__smtp__trustServer=` | Specify `true `to explicitly trust the certificate presented by the SMTP server (**not recommended for production**). |
-| `globalSettings__mail__smtp__sslOverride=` | Specify `true `to use SSL (not TLS) on port 25. |
-| `globalSettings__mail__smtp__startTls=` | Specify `true `to force STARTTLS (Opportunistic TLS). |
 | `globalSettings__organizationInviteExpirationHours=` | Specify the number of hours after which an organization invite will expire (`120 `by default). |
 | `globalSettings__yubico__validationUrls__0=` | Primary URL for self-hosted Yubico Validation Server. For example: `=https://your.url.com/wsapi/2.0/verify` Add additional validation server URLs by creating incremented environment variables, for example  `globalSettings__yubico__validationUrls__1=`, `globalSettings__yubico__validationUrls__2=` |
 | `globalSettings__enableCloudCommunication=` | Set to `true `to allow communication between your server and our cloud system. Doing so [enables billing and license sync](https://bitwarden.com/help/self-host-an-organization/#step-4-setup-billing-and-license-sync/). |
@@ -16831,7 +17748,7 @@ To review event logs in the Bitwarden web app:
 
 Some events include a pink resource identifier in the **Event** column:
 
-![Event identifier](https://bitwarden.com/assets/011fNmRs4fFzD5RjtL7bVT/bda04d6785c1749e0e85d9ee3d60872e/Event_identifier.png)
+![Event identifier](https://bitwarden.com/assets/011fNmRs4fFzD5RjtL7bVT/4d99ea832798a1ae2ca8e888778da86e/Event_identifier.png)
 *Event identifier*
 
 Select the event identifier to:
@@ -17013,6 +17930,30 @@ Secrets Manager events are available both from the **Reporting** tab of your org
 - Deleted item Send `send-id (2516)`
 - Accessed item Send `send-id` created by `user-id (2517)`
 
+### Privileged Controls events
+
+If your organization uses [Privileged Controls](https://bitwarden.com/help/about-privileged-controls/), event logs record access requests, access sessions, access rule changes, and password rotations, so you can keep a long-term record or [send it to a SIEM](https://bitwarden.com/help/event-logs/#siem-and-external-systems-integrations/). For the full record, including which access rule changed and any target system, Access Connector, or managed credential changes, use the [Privileged Controls audit log](https://bitwarden.com/help/privileged-controls-audit-log/).
+
+> [!NOTE] request v. access identifiers in event logs
+> A `request-identifier` represents a member’s [request for access](https://bitwarden.com/help/request-privileged-access/#1-request-access/) to a privileged item. An `access-identifier` represents a single [access session](https://bitwarden.com/help/request-privileged-access/#manage-an-active-access-session/), from when the member starts access until it ends or is revoked.
+
+The following Privileged Controls events are captured:
+
+- Requested privileged access to item `item-identifier` (request `request-identifier`). (`2600`)
+- Approved privileged access to item `item-identifier` (request `request-identifier`). (`2601`)
+- Denied privileged access to item `item-identifier` (request `request-identifier`). (`2602`)
+- Activated privileged access to item `item-identifier` (access `access-identifier`). (`2603`)
+- Revoked privileged access to item `item-identifier` (access `access-identifier`). (`2604`)
+- Cancelled the privileged access request for item `item-identifier` (access `access-identifier`). (`2605`)
+- Extended privileged access to item `item-identifier` (access `access-identifier`). (`2606`)
+- Privileged access to item `item-identifier` expired (access `access-identifier`). (`2607`)
+- Could not activate privileged access to item `item-identifier` (request `request-identifier`). (`2608`)
+- Created a privileged access rule. (`2609`)
+- Edited a privileged access rule. (`2610`)
+- Deleted a privileged access rule. (`2611`)
+- Rotated the credential for item `item-identifier` (`2612`)
+- Could not rotate the credential for item `item-identifier` (`2613`)
+
 ### Provider events
 
 When any of the above events is executed by a member of an [administering provider](https://bitwarden.com/help/providers/), the **User** column will record the name of the provider. Additionally, a provider-specific event will record whenever a member of an administering provider accesses your organization vault:
@@ -17024,7 +17965,7 @@ When any of the above events is executed by a member of an [administering provid
 
 To export a `.csv` of all events within the specified date range, select **Export**:
 
-![Export Event Logs ](https://bitwarden.com/assets/QL3nTOsAOsCPQtQTONOEw/53652d49e4bf8eaa67c972c1b55c12fc/2024-12-04_09-48-02.png)
+![Export Event Logs ](https://bitwarden.com/assets/QL3nTOsAOsCPQtQTONOEw/fe1ad198b4fda82f19d8ffac11dd4898/Export_event_logs.png)
 *Export Event Logs *
 
 For example:
@@ -17692,7 +18633,7 @@ Fill assist can be turned on for Bitwarden browser extensions from the **Setting
 > [!NOTE] Fill assist, keep reading for more details.
 > No further action is required! Once turned on, you should observe better autofill performance on sites included in the curated list. The rest of the article covers more detail about how fill assist works.
 
-If an organization you're a member of has turned on the [Activate fill assist policy](https://bitwarden.com/help/policies/#enable-fill-assist/), your fill assist setting may already reflect a default choice set by your organization. This is a default for members who haven't chosen a setting themselves. Once you turn fill assist on or off yourself, your choice takes over.
+If a shared vault you're a member of has turned on the [Activate fill assist policy](https://bitwarden.com/help/policies/#enable-fill-assist/), your fill assist setting may already reflect a default choice set by your administrators. This is a default for members who haven't chosen a setting themselves. Once you turn fill assist on or off yourself, your choice takes over.
 
 Because fill assist is one method for facilitating easier autofill, [custom fields](https://bitwarden.com/help/custom-fields/) are superseded by sites that are fill assisted.
 
@@ -17701,8 +18642,8 @@ Because fill assist is one method for facilitating easier autofill, [custom fiel
 Powered by the [Map the Web](https://github.com/bitwarden/map-the-web/) project, fill assist is one of several tools built to resolve autofill issues. It does this by substituting the default autofill logic with human-written and reviewed instructions for how autofill should behave on any site that it supports. Let's break that down:
 
 - **Supported sites**: Fill assist only steps in when the site you're browsing is included in the maps; typically, these are websites that are broadly reported to cause autofill issues for Bitwarden users.
-- **Organization-supplied rules**: Optionally, organizations can replace the Bitwarden-curated maps with their own [custom maps](https://bitwarden.com/help/custom-fill-assist-rules/) to expand coverage to the websites and applications that members of your organization use most often.
-- **Substituting for default logic**: When autofilling on one of those supported sites, fill assist instructs browser extensions to ignore the typical heuristics, including user-created [custom fields](https://bitwarden.com/help/custom-fields/), that they look in favor of a more targeted alternative.
+- **Organization-supplied rules**: Optionally, organizations can replace the Bitwarden-curated maps with their own [custom maps](https://bitwarden.com/help/custom-fill-assist-rules/) to expand coverage to the websites and applications that members use most often.
+- **Substituting for default logic**: When autofilling on one of those supported sites, fill assist instructs browser extensions to ignore the typical heuristics, including user-created [custom fields](https://bitwarden.com/help/custom-fields/), that they look in favor of a more targeted alternative. If the site's instructions no longer match the page, the browser extension will fall back to its default autofill logic.
 - **Human-written instructions**: Fill assist uses a map of CSS selectors, that has been written and reviewed by humans, to describe where Bitwarden should autofill which credentials on a fill assisted site.
 
 Those maps are retrieved by your browser extension client on every sync or every 6 hours in order to keep up-to-date with the latest fill assist instructions. As a result, there are two key things to note:
@@ -17712,9 +18653,9 @@ Those maps are retrieved by your browser extension client on every sync or every
 
 ### Report an issue
 
-Please also note that, because fill assist instructions are targeted on specific CSS selectors on a form, they are liable to stop working when the maintainers of that website make changes. If you're experiencing issues with fill assist:
+Please also note that, because fill assist instructions are targeted on specific CSS selectors on a form, they are liable to stop working when the maintainers of that website make changes. If a targeted field is missing, or the form contains fields that the instructions don't account for, Bitwarden uses default autofill for that page instead. If you're experiencing issues with fill assist:
 
-- If you're a member of an organization, check with an admin before filing a report with Bitwarden. Your organization may be using a custom ruleset that they manage.
+- If you're a member of a shared vault, check with an admin before filing a report with Bitwarden. Your team may be using a custom ruleset that they manage.
 - Otherwise, we encourage all users to continue to [report autofill issues](https://docs.google.com/forms/d/e/1FAIpQLSfkxh1w6vK8fLYwAbAAEVhvhMAJwfFNDtYtPUVk1y5WTHvJmQ/viewform), as some reports may be good candidates for updating or adding fill assist instructions.
 ---
 URL: https://bitwarden.com/help/filter-your-vault/
@@ -19562,6 +20503,39 @@ Where:
 
 On the left, select **Build** > **Pipelines** and select **Run pipeline** at the top-right of the pace. Select **Run pipeline**on the page to run the newly-created pipeline.
 ---
+URL: https://bitwarden.com/help/grant-privileged-access/
+---
+# Grant Privileged Access
+
+When your organization uses [Privileged Controls](https://bitwarden.com/help/about-privileged-controls/), members must [request access](https://bitwarden.com/help/request-privileged-access/#1-request-access/) to any item in a shared folder that has an access rule. These [items still appear in their vaults](https://bitwarden.com/help/access-rules/#what-members-see/), but credentials like usernames and passwords are **released only after an approved request is started**.
+
+## Manage pending access requests
+
+If you, or a [group](https://bitwarden.com/help/about-groups/) you're in, have [Manage permission](https://bitwarden.com/help/shared-folder-permissions/) on one of these shared folders, you're an approver for its access requests. You can review and manage them from the **Access requests** tracker:
+
+![Manage access requests](https://bitwarden.com/assets/3dHVqTHrMf5ke1uKFfzvbH/8a2104acf4c4fa2118abbc61a78d8b1f/Access_approvals_dashboard_.png)
+*Manage access requests*
+
+From the **Approvals** tab, you can:
+
+- **Approve** an access request: Approving a request allows a user to [start access](https://bitwarden.com/help/request-privileged-access/#3-start-access/). Credentials become available to the user when they start access, not when their request is approved. You can optionally leave a comment to be recorded in the [audit logs](https://bitwarden.com/help/privileged-controls-audit-log/).
+- **Deny** an access request: When you deny a request, you'll be **required** to cite a reason for denial to be recorded in the [audit logs](https://bitwarden.com/help/privileged-controls-audit-log/).
+- **Monitor active access**: Keep track of all active access for your managed shared folders. Active access starts when the user [starts access](https://bitwarden.com/help/request-privileged-access/#3-start-access/), not when their request is approved.
+- **Revoke**active access: Revoking active access will end that user's ability to use the item's credentials immediately.
+
+> [!NOTE] Access request expire after seven days
+> Until you [start access](https://bitwarden.com/help/request-privileged-access/#3-start-access/), you can cancel a request from **Access requests** → **My requests**. If a request isn't approved or denied within seven days, it expires. Denied requests appear in **Access requests** → **History**.
+
+## Track your access requests and history
+
+The **Access requests** view also includes the following tabs:
+
+- **My requests**: When you [make access requests](https://bitwarden.com/help/request-privileged-access/#1-request-access/) for yourself, use this view to monitor their [status](https://bitwarden.com/help/request-privileged-access/#privileged-item-statuses/). On this page you can see all requests that are pending and active, and for approved requests you can [start access](https://bitwarden.com/help/request-privileged-access/#3-start-access/) from here.
+
+> [!WARNING] Access approvers can't approve their own access.
+> If you're an approver for a specific access rule, you **are not permitted to approve your own access requests**. For this reason, it may make sense for a secondary approver to be assigned **Manage** permission to your shared folders.
+- **History**: Use this view for a historical record of both your access requests and, if applicable, your approvals. **History** will contain a 90-day record of every completed exchange from your **Approvals** and **My requests** views.
+---
 URL: https://bitwarden.com/help/hosting-faqs/
 ---
 # Self-host FAQs
@@ -20430,7 +21404,10 @@ To import 1Password data directly to Bitwarden, without needing to download an e
  - **1Password email**: Enter the email you use to sign in to 1Password.
  - **Sign-in address**: Enter the subdomain you use to sign in to 1Password. For many personal users, for example, this will be the `my` in `my.1password.com`.
  - **Domain**: Select domain you use to sign in to 1Password, for example `1password.com` or `1password.eu`.
-6. Select **Import** and, when prompted, complete your required authentication steps for 1Password. Currently, only authentication with your 1Password account password is supported.
+6. Select **Import** and, when prompted, complete your required authentication steps for 1Password:
+
+ - **With your account password**: Enter your 1Password account password.
+ - **With SSO**: Sign in to your identity provider in the window that opens. Then approve this import from another device where you're signed in to 1Password, and enter the verification code that device shows. You'll need to approve each import this way. This option is currently supported on Bitwarden desktop apps and browser extensions.
 
 ## Use an exported file for import to Bitwarden
 
@@ -26732,13 +27709,15 @@ Choose a method to invite a user to your organization:
 
 ![Invite a member](https://bitwarden.com/assets/7AJjR4oqEnCH3A89YYoWpH/d65070b547df1c2338723f2a3290e809/2026-10-13_16-48-57.png)
 *Invite a member*
-3. Select the By email tab:
+3. Near the top of the window, select **By email** and then:
 
  - Enter the **Email** address where new users should receive invites. You can add multiple users at a time by comma-separating email addresses.
  - Select the **Member role** to be applied to new users. [Member role](https://bitwarden.com/help/user-types-access-control/) will determine what permissions these users will have at an organizational level.
- - In the **Groups**tab, select which [groups](https://bitwarden.com/help/about-groups/) to add this user to.
- - In the **Collections**tab, select collections to give this user access to and what [permissions](https://bitwarden.com/help/user-types-access-control/#permissions/) they should have to each collection.
-4. Click **Save** to invite the designated users to your organization.
+4. (Optional) Select **More settings** and customize:
+
+ - From the **Groups**dropdown, select which [groups](https://bitwarden.com/help/about-groups/) to add this user to.
+ - Use the **Shared folders** dropdown to select which shared folder(s) the user can access, and the **Permission** dropdown to choose what they can do with those shared folders. Once added, the assigned shared folders will appear in a list below, where you can set a different [permission](https://bitwarden.com/help/user-types-access-control/#permissions/) for each shared folder.
+5. Select **Invite** to send invitations to the user(s) you added.
 
 ### Invite by link
 
@@ -26774,7 +27753,11 @@ To generate an invite link:
 
 > [!NOTE] Restrict link domain
 > **Allowed** domains provide more control over who is able to attempt to join your organization. Additionally, please note that allowed domains are a different mechanism than **Claimed domains**. If your organization has a claimed domain, it will be automatically populated in the allowed domains for the first link generated.
-5. Select **Copy link** and share through your preferred channel.
+5. Use the **Require admin confirmation** toggle to choose what happens after someone joins with an invite link:
+
+ - **Off**: Members are confirmed automatically and they can access shared items right away. With the toggle off, the link includes an encrypted copy of the organization encryption key, so the member's Bitwarden client can complete confirmation on its own.
+ - **On**: Members join with the Accepted status and an admin must confirm them before they can access shared items.
+6. Select **Copy link** and share through your preferred channel.
 
 > [!NOTE] To accept invite link
 > In order to accept an invite link, a member's email address must be verified. Cloud accounts will typically be verified during [sign-up](https://bitwarden.com/help/create-bitwarden-account/). If an email is not verified, unverified users may log in to the web app and select **Verify Email**.
@@ -26787,7 +27770,9 @@ The invite link does not expire on its own. To invalidate it, select **Refresh**
 > Invite links are available for Enterprise organizations. If your organization was downgraded from Enterprise, existing links will no longer work and the **By link** tab will be unavailable.
 
 > [!NOTE] Invitations expire
-> **Email invitations expire after five days**, at which point the member will need to be re-invited. Re-invite members in bulk by selecting each member and using the ⋮ **Options icons**to select **Resend invitations**:
+> **Email invitations expire after seven days.**If a member hasn't accepted, they're automatically sent reminder emails, 5, 10, and 15 days after the original invitation. A reminder that falls on a weekend is sent the following Monday. Each reminder includes a new invitation link that's valid for seven days, and reminders stop as soon as the member accepts.
+> 
+> If a member's invitation expires after the last reminder, you'll need to re-invite them. Re-invite members in bulk by selecting each member and using the ⋮ **Options icon**to select **Resend invitations**:
 > 
 > 
 > ![Resend invitations in bulk](https://bitwarden.com/assets/1yj3MLJDTr7zOn5TwP0FGJ/67a16c6ee6ee14a92aa350986244e164/Resend_invitations.png)
@@ -26863,9 +27848,9 @@ Each fingerprint phrase is unique to its account, and ensures a final layer of o
 
 ## Manage existing members
 
-From the **Members** page, you can also review and update individual members' accounts, like adding them to groups, collections, or the Secrets Manager. Select the ⋮ **Menu icon** for available options per user:
+From the **Members** page, you can also review and update individual members' accounts, like adding them to groups, shared folders,[ Secrets Manager](https://bitwarden.com/help/secrets-manager-overview/), or [Privileged Controls](https://bitwarden.com/help/about-privileged-controls/#assign-members-a-privileged-controls-license/). Select the ⋮ **Menu icon** for available options per user:
 
-![Update member](https://bitwarden.com/assets/5tspjHKPHunTlRhylIJo5O/c707a3e1780364f8820832c216b5ca64/Update_member.png)
+![Update member](https://bitwarden.com/assets/5tspjHKPHunTlRhylIJo5O/9c99a3dd1312635f89fc1dcaaee023bd/Update_member.png)
 *Update member*
 
 ### Member statuses
@@ -26877,7 +27862,7 @@ Members can have one of the following statuses relative to your organization:
 | Staged | User was provisioned with the [**Automatically send email invitations**](https://bitwarden.com/help/about-scim/#invite-users-after-provisioning/) option **Off** (default) using SCIM or Directory Connector. These users **are not automatically issued an invitation**, do not occupy a license seat, and are not subject to organization policies. Until you [invite a staged user](https://bitwarden.com/help/managing-users/#invite-staged-members/), they can only be revoked or removed. |
 | Invited | User was invited to join the organization, either by email or invite link, and has the opportunity to accept the invitation to join. |
 | Accepted | User has accepted the invitation to join the organization and is awaiting confirmation by an administrator. |
-| Confirmed | User has been confirmed by an administrator and has access to the data their account has been provisioning with access to (i.e. through assignment to collections). |
+| Confirmed | User has been confirmed by an administrator and has access to the data their account has been provisioning with access to (i.e. through assignment to shared folders). |
 | Revoked | User has has their access to organization data [suspended by an administrator](https://bitwarden.com/help/revoke-users/). These users do not occupy a license seat, and are not be subject to organization policies. |
 
 ### Invite staged members
@@ -26895,7 +27880,7 @@ There are three ways to invite a `staged` user to join your organization:
 
 The **Members** page also notes which users have set up certain features in the **Policies** column. The 🔑 **Key icon** means the member is enrolled in [account recovery](https://bitwarden.com/help/account-recovery/). The 🔒 **Lock icon** is present when [two-step login](https://bitwarden.com/help/setup-two-step-login/) is used: 
 
-![2FA status](https://bitwarden.com/assets/HNlJNX9VJVURxGqrrBdRb/1592f5c29694cf36e973ddac553e95e1/2FA_status.png)
+![2FA status](https://bitwarden.com/assets/HNlJNX9VJVURxGqrrBdRb/9359395fcb3e301b411a6a65f712a074/Member-s_2FA_status.png)
 *2FA status*
 
 ### Download list of members
@@ -26904,7 +27889,7 @@ If you want to view or share a list of all organization members outside of the A
 
 To export your member list, go to **Members** and select the ⬇️ **Download icon**:
 
-![Export member list](https://bitwarden.com/assets/6FCI1z0EtjbNAgeK5DZVx6/0e9b448678e95f10249a009d5d7f5aba/Export_member_list.png)
+![Export member list](https://bitwarden.com/assets/6FCI1z0EtjbNAgeK5DZVx6/4ad5bb61c3b23004c543c4beacbf8779/Export_member_list.png)
 *Export member list*
 
 > [!NOTE] Custom role, account recovery, member export
@@ -30108,7 +31093,7 @@ Bitwarden maintains two distinct histories: one for saved login passwords and an
 
 ## Password history
 
-Bitwarden stores the last five saved passwords for each [login item](https://bitwarden.com/help/managing-items/), including [deleted items](https://bitwarden.com/help/managing-items/#delete/) before they're permanently removed. When you edit a [hidden custom field](https://bitwarden.com/help/custom-fields/), its previous value is also saved in the password history and counts as one of the five saved entries. Logging out or switching Bitwarden clients doesn't impact or clear the password history.
+Bitwarden stores the last five saved passwords for each [login item](https://bitwarden.com/help/managing-items/), including [deleted items](https://bitwarden.com/help/managing-items/#delete/) before they're permanently removed. The password history includes those that were [rotated automatically with Privileged Controls](https://bitwarden.com/help/password-rotation/). When you edit a [hidden custom field](https://bitwarden.com/help/custom-fields/), its previous value is also saved in the password history and counts as one of the five saved entries. Logging out or switching Bitwarden clients doesn't impact or clear the password history.
 
 > [!WARNING] Password history plain text
 > Accessing password history immediately reveals the older passwords in plain text.
@@ -30352,6 +31337,158 @@ In the following table, "premium features" (included for **Teams** and **Enterpr
 ## Self-hosted subscriptions
 
 Self-hosted Bitwarden subscriptions will be able to utilize all paid features provided by their chosen plan. Only Families and Enterprise plans can be imported to self-hosted servers. Learn more about [self-hosting an organization](https://bitwarden.com/help/self-host-an-organization/).
+---
+URL: https://bitwarden.com/help/password-rotation/
+---
+# Password Rotation
+
+[Privileged Controls](https://bitwarden.com/help/about-privileged-controls/) can rotate credential passwords in your organization's vault, either automatically or by tracking when members need to change them manually. You set up rotation from the Admin Console, where you can also manage rotated credentials over time.
+
+To set up and manage rotation, you must be an organization owner, admin, or have a [custom role](https://bitwarden.com/help/user-types-access-control/#custom-roles/) with **Manage rotation** permission.
+
+## Automatic versus manual rotation
+
+Privileged Controls can rotate passwords automatically or manually. You choose a **Rotation method** when [creating a target system](https://bitwarden.com/help/password-rotation/#create-a-target-system/), which represents the external service where the accounts live. The rotation method determines how passwords are changed for every managed credential on that target system:
+
+- **Automatic**: The [Access Connector](https://bitwarden.com/help/access-connector-setup/) changes the password on the target system and updates the vault item with a new password that meets the target system's password policy. Rotation happens on the managed credential's schedule, on demand, or when someone's access ends.
+- **Manual**: Bitwarden tracks when each password is due but doesn't change it, so the Access Connector is not needed. When a credential is due, its status changes to **Rotation due**. A member then changes the password on the target system, [updates the vault item](https://bitwarden.com/help/managing-items/#edit/), and selects **Mark as rotated**. The password policy is guidance only, since Bitwarden doesn't generate or check the new password.
+
+> [!WARNING] Can't change target system type, automatic or manual
+> You can't change a target system's rotation method, **Automatic** or **Manual,** after you create it. To use a different rotation method, [create a new target system](https://bitwarden.com/help/password-rotation/#create-a-target-system/).
+
+## Set up password rotation
+
+Password rotation links the target systems that host your accounts, such as a [Microsoft Entra ID](https://bitwarden.com/help/rotate-entra-id-passwords/) tenant or [Active Directory](https://bitwarden.com/help/rotate-active-directory-passwords/) domain, to managed credentials in your vault. Automatic rotation also uses the Access Connector to change passwords for you.
+
+To set up **automatic rotation**, complete every step in this section. For **manual rotation**, you only need to [create a target system](https://bitwarden.com/help/password-rotation/#create-a-target-system/) and [add managed credentials](https://bitwarden.com/help/password-rotation/#add-managed-credentials/).
+
+### Set up the Bitwarden Access Connector
+
+**Automatic rotation** requires the Access Connector, a service you run in your own environment that changes passwords on your target systems and updates the matching vault items. [Set up the Access Connector](https://bitwarden.com/help/access-connector-setup/) before you create a target system, so it's available to select for automatic rotation.
+
+**Manual rotation** works without the Access Connector, so begin by [creating a target system](https://bitwarden.com/help/password-rotation/#create-a-target-system/).
+
+### Create a target system
+
+Target systems represent an external service, like a Microsoft Entra ID tenant, where credentials need to be rotated. Target systems can enforce automatic or manual rotation, as well as password requirements like length and allowed characters. To create a target system:
+
+1. In the Admin Console, go to **Privileged Controls** → **Rotation**.
+2. Select + **Add**.
+3. Select **Target system**.
+4. On the **Add target system** page:
+
+ - Enter a descriptive **Name**.
+ - Choose a [Rotation method](https://bitwarden.com/help/password-rotation/#automatic-versus-manual-rotation/):
+
+ - **Automatic**: The Access Connector rotates passwords for you. If selected, choose a **Type**, [Entra](https://bitwarden.com/help/rotate-entra-id-passwords/), [Active directory](https://bitwarden.com/help/rotate-active-directory-passwords/), or [**Custom script**](https://bitwarden.com/help/rotate-passwords-with-a-custom-script/). Select the **Access connector** that will rotate it.
+ - **Manual**: Notify a member with access that the credential needs to be rotated.
+ - Set a **Password policy** for this target system to dictate the requirements for passwords that will be created on rotation.
+5. Select **Save**.
+
+> [!TIP] Privileged Controls - Assign Access Connector
+> You can later [edit some target system settings](https://bitwarden.com/help/password-rotation/#manage-target-system-settings/), like assigning Access Connectors, using the ⋮ **Options menu**:
+> 
+> 
+> ![Edit target system](https://bitwarden.com/assets/3PE8zyTLIAdhyqFbOeVBfz/f11c2d953adeb54a1540289673b53bd3/Edit_target_system.png)
+> *Edit target system*
+
+### Give Access Connector access
+
+**Manual rotation** does not use the Access Connector, so skip to [adding managed credentials](https://bitwarden.com/help/password-rotation/#add-managed-credentials/).
+
+When setting up **automatic rotation**, the Access Connector needs credentials for each target system it rotates passwords on. These belong to an identity that's allowed to reset passwords on that system, such as an Entra ID app registration or an admin API token. They never include the password of the account being rotated, and they're never sent to Bitwarden.
+
+[Add each credential to the Access Connector's environment](https://bitwarden.com/help/access-connector-setup/#add-target-system-credentials/), in the same place as its token, as a variable named after the target system's ID. To build the name, start with `BWAC_`, add the target system's ID in uppercase with hyphens replaced by underscores, then add the setting name. For example:
+
+```plain text
+BWAC_85808642_BABA_4B8E_8C34_B48000D60A0A_CLIENT_SECRET=…
+```
+
+The settings you need depend on the integration type:
+
+| Integration type | Settings |
+|------|------|
+| Active Directory | `LDAP_HOST`, `BIND_DN`, `BASE_DN`, `BIND_PASSWORD`, and `CA_CERTIFICATE`. [Learn more](https://bitwarden.com/help/rotate-active-directory-passwords/). |
+| Microsoft Entra ID | `TENANT_ID`, `CLIENT_ID`, and `CLIENT_SECRET` from your app registration. |
+| Custom script | `SCRIPT`, the path to your script, plus any settings your script needs, such as an API token. |
+
+Restart the Access Connector after adding credentials. If a required setting is missing, the rotation fails and the error names the variable to add.
+
+> [!TIP] Non-secret settings can go in the configuration file
+> Settings that aren't secret, such as a script path or tenant ID, can go in the [Access Connector's configuration file](https://bitwarden.com/help/access-connector-setup/#configuration-file/) instead.
+
+### Add managed credentials
+
+Next, assign credentials in your vault to the target system:
+
+1. In the Admin Console, select **Privileged Controls** → **Rotation**.
+2. Select + **Add**.
+3. Select **Managed credential**.
+4. On the **Add managed credential** page:
+
+ - Choose the **Credential name**, vault item, to rotate. It must be a login item. Items that are already in rotation aren't listed.
+ - Choose the **Target system** that hosts the account.
+
+> [!WARNING] Can't change target system on a managed credential
+> You can't change a managed credential's target system after you save it. If the target system you need doesn't exist yet, select **Add target system** below the dropdown menu. After you save the new target system, you'll return to this page with it preselected.
+ - In **Account identity**, enter the account's username on the target system, for example `name@company.com`. For Microsoft Entra ID, you can also use the user's object ID.
+ - Check **Terminate active sessions after rotation** to sign out anyone still using the old password after each rotation. This option is available only after you select a target system that supports it. If Bitwarden can't end active sessions, the password is still rotated, but people who are already signed in may stay signed in.
+ - From **Schedule**, choose how often to rotate the password. All schedules run in UTC. You can choose:
+
+ - **None**: Rotate only on demand or, if turned on, when someone's access ends.
+ - Preset times:**Hourly**, **Every 6 hours**, **Daily**, **Weekly**, or**Monthly**
+ - **Interval**: Rotate every set number of **Days** or **Months** at the **Time of day (UTC)** you choose.
+ - **Custom**: Enter a Quartz cron expression for schedules the other options can't create.
+ - Check **Rotate when access ends** to trigger an automatic password rotation job after someone's [access ends](https://bitwarden.com/help/request-privileged-access/#end-access/), so the password they used stops working. For [manual rotation](https://bitwarden.com/help/password-rotation/#automatic-versus-manual-rotation/), the credential is marked **Rotation due** instead.
+5. Select **Save**.
+
+> [!NOTE] Rotation can break services that use the password
+> Rotating a password can break services that depend on it. Bitwarden doesn't update anything other than the vault item, so schedule rotations for service accounts during a maintenance window, and test with a non-production account first.
+
+## Test rotation
+
+Before relying on a schedule, run a rotation by hand to confirm everything is connected:
+
+1. On the **Managed credentials** tab, open the options menu for the credential and select **Rotate now**.
+2. When the rotation finishes, select the credential ⋮ → [eye]**View rotation history**to check its results.
+
+If the rotation fails, the [rotation history](https://bitwarden.com/help/password-rotation/#review-rotation-history/) will explain what to fix, for example a missing target system credential.
+
+## Manage target system settings
+
+From the ⋯ **Options menu** on the **Target systems** tab, you can:
+
+- **Edit target system**: Change some target system settings, such as the name or password policy. You can't change a target system's rotation method or type.
+- **Copy system ID**: Copy the target system's ID, used to [set up target system settings in the Access Connector](https://bitwarden.com/help/access-connector-setup/#add-target-system-credentials/).
+- **Assign access connectors**: For automatic target systems only. Choose an active Access Connector that isn't already assigned to rotate passwords on this target system. [Assigning additional Access Connectors](https://bitwarden.com/help/access-connector-setup/#run-more-than-one-access-connector/) lets you rotate more passwords at once or keep rotating if a host goes down.
+- **Deactivate**: Stop rotations on the target system without deleting it. Pending rotations wait until you select **Activate**.
+- **Delete target system**: Permanently remove the target system and its Access Connector assignments. Before you can delete it, remove its managed credentials from rotation. To stop rotations without deleting the target system, select **Deactivate** instead.
+
+## Manage credential rotation settings
+
+From the ⋯ **Options menu** on the **Managed credentials** tab, you can:
+
+- **Edit credential**: Change rotation settings, such as the target system or schedule. To [see past rotation](https://bitwarden.com/help/password-rotation/#review-rotation-history/) attempts and their outcomes, select the **History** tab.
+- **Rotate now**: Change the password immediately. This option is unavailable if a rotation is already in progress, rotation for the credential is paused, or its target system is inactive. You also can't rotate a password on demand within one minute of its last rotation.
+- **Mark as rotated**: For [manually rotated](https://bitwarden.com/help/password-rotation/#automatic-versus-manual-rotation/) credentials only. Record a password change you made outside Bitwarden, then [update the item](https://bitwarden.com/help/managing-items/#edit/) with the new password from your vault.
+- **Pause rotation**: Temporarily stop scheduled rotation without losing its settings. A rotation already in progress will finish.
+- **Resume rotation**: Restart scheduled rotation for a paused credential. A manually rotated credential that's past its due date is marked **Rotation due** as soon as you resume it.
+- **Remove from rotation**: Stop managing rotation for the credential. After you confirm, Bitwarden deletes its rotation settings and removes it from the **Managed credentials** list. The item stays in your vault with its last saved password.
+
+## Review rotation history
+
+Managed credentials include a history of rotations, results, and rotation failures. To access the credential history, navigate to the **Managed credentials** tab, and select a credential's ⋮ options → [eye]**View rotation history** to view a credential's rotations. The history page shows what started each rotation:
+
+| **Trigger** | **Description** |
+|------|------|
+| Scheduled | The credential was rotated automatically on its rotation schedule. |
+| On demand | A member selected **Rotate now**. |
+| Access ended | The credential was rotated automatically after a member's privileged access ended. |
+
+> [!NOTE] Manual rotations arent shown in rotation history
+> Manual rotations are not currently shown in rotation history.
+
+Rotation events also appear in **Privileged Controls** → [**Audit log**](https://bitwarden.com/help/privileged-controls-audit-log/) and the organization's [event logs](https://bitwarden.com/help/event-logs/). To review an item's previous passwords, updated with Privileged Controls or by [editing an item](https://bitwarden.com/help/managing-items/#edit/), open the item's [password history](https://bitwarden.com/help/password-and-generator-history/#password-history/).
 ---
 URL: https://bitwarden.com/help/payment-methods/
 ---
@@ -31259,6 +32396,146 @@ To allow the browser extension to run in Firefox private windows:
 2. On the **Details** tab, scroll down to **Run in Private Windows**and toggle **Allow.**
 
 ![Enable Extensions in Private Windows](https://bitwarden.com/assets/1tdckgSp5yF97cp3Jk1nsw/41ae31a8c39b067edefb09a6236d9302/Screen_Shot_2022-03-10_at_11.56.20_AM.png)
+---
+URL: https://bitwarden.com/help/privileged-controls-audit-log/
+---
+# Privileged Controls Audit Log
+
+The [Privileged Controls](https://bitwarden.com/help/about-privileged-controls/) audit log records access requests, approval decisions, periods of access, access rule changes, and password rotation activity across your organization. Organization vault owners, admins, and custom role members with **Access event logs** permission can use it to see who requested, approved, and used a privileged credential. The audit log can also be filtered and exported to share it with others, such as during a security review or compliance audit.
+
+> [!NOTE] Event logs different from audit logs
+> The [audit log](https://bitwarden.com/help/privileged-controls-audit-log/) is a filtered tracking interface specifically for Privileged Controls activity. Activity across your organization, such as Password Manager, Secrets Manager, and Privileged Controls are located in [event logs](https://bitwarden.com/help/event-logs/).
+
+## Access audit logs
+
+Privileged Controls activity appears in several locations in the web vault:
+
+| Location | What it shows |
+|------|------|
+| In the **Admin Console**, navigate to **Privileged Controls → Audit log**. | All [Privileged Controls events](https://bitwarden.com/help/privileged-controls-audit-log/#log-events/) in your organization |
+| In the **Password Manager**, navigate to **Access requests → History**. | A 90-day record of your completed access requests and, if you're an approver, completed requests for shared folders where you have [Manage permission](https://bitwarden.com/help/shared-folder-permissions/), including the reason given for each request |
+| In the **Admin Console**, go to **Privileged Controls → Rotation →** **Managed credentials**. Open a managed credential and select **History**. | [Password rotation](https://bitwarden.com/help/access-connector-setup/) jobs for that credential, including the result, duration, and number of attempts |
+| In the **Admin Console**, navigate to **Reporting → Event logs**. | Some [Privileged Controls events](https://bitwarden.com/help/privileged-controls-audit-log/#log-events/) in your organization are located in the **Event logs**. |
+
+### View audit log
+
+To view the audit log, open the Admin Console and select **Privileged Controls → Audit log**. Each row is one event and contains:
+
+| Column | Description |
+|------|------|
+| **Timestamp** | When the event happened |
+| **Event** | The [type of event](https://bitwarden.com/help/privileged-controls-audit-log/#log-events/), such as **Request approved** or **Access activated**. |
+| **Actor** | The member who performed the action, or **System** when Bitwarden performed it automatically, such as offering a credential to an access connector for rotation |
+| **Requester** | The member who requested access |
+| **Item** | The privileged item the event relates to |
+| **Duration** | The length of access requested or granted, where it applies |
+
+### Filter
+
+Use the filters at the top of the audit log to narrow the results:
+
+| Filter | Use it to find |
+|------|------|
+| **Event** | Events of one type, for example, every denied request |
+| **Actor** | Every action a specific person performed |
+| **Requester** | Every request a specific member made |
+| **Item** | Every event related to a specific credential or access rule |
+| **Time period** | Events from **Today**, the **Past 7 days**, the **Past 30 days**, **All time**, or a **Custom** date range |
+
+To download the filtered results, select **Export**⬇️ . The export includes only the events that match your current filters.
+
+## Example
+
+See who accessed a specific credential, when, and why:
+
+1. In the audit log, select the **Item** filter and choose the credential.
+2. Select the **Time period** filter and choose the range you want to review, for example, **Past 30 days**.
+3. Review the results. Each request shows the requester, the approver, the approved duration, and when access started and ended.
+4. Select **Export**⬇️ to download the results.
+
+## Log events
+
+The audit log records the following events:
+
+### Requests 
+
+| Event | Recorded when |
+|------|------|
+| **Access requested** | A member submits a request for access. |
+| **Request approved** | A request is manually or automatically approved. |
+| **Request denied** | An approver denies a request. Denials always include a reason. |
+| **Request canceled** | A member cancels their request. |
+
+### Access
+
+| Event | Recorded when |
+|------|------|
+| **Access activated** | A member starts approved access. |
+| **Access extended** | A member extends active access. |
+| **Access expired** | Access ends at its scheduled end time. |
+| **Access ended by requestor** | The member with access ends their own access before its scheduled end time. (The **Access revoked** filter displays two event types: **Access ended by requestor** and**Access revoked**.) |
+| **Access revoked** | An approver ends another member's access before its scheduled end time. (The **Access revoked** filter displays two event types: **Access ended by requestor** and **Access revoked**.) |
+| **Activation rejected** | A member tries to start access but can't, for example because another member has active access to a single-user item. |
+| **Controlled access bypassed** | A privileged item is added to a [shared folder without an active access rule](https://bitwarden.com/help/access-rules/#items-in-multiple-shared-folders/), so members of that shared folder can view its credentials without requesting access. One event is recorded for each affected item. |
+| **Vault exported** | A member [exports the shared vault](https://bitwarden.com/help/export-shared-vaults/) and the export includes at least one privileged item. |
+
+### Rules
+
+| Event | Recorded when |
+|------|------|
+| **Access rule created** | An owner, admin, or custom role member with **Manage access rules** permission creates an access rule. |
+| **Access rule updated** | An owner, admin, or custom role member with **Manage access rules** permission edits, activates, or deactivates an access rule. |
+| **Access rule deleted** | An owner, admin, or custom role member with **Manage access rules** permission deletes an access rule. |
+
+### Password rotation
+
+> [!NOTE] Credential rotation History tab
+> For details on a specific credential's rotation jobs, see its [**History tab**](https://bitwarden.com/help/password-rotation/#review-rotation-history/). To see an item's previous passwords, changed via password rotation or manually, review the item's [password history](https://bitwarden.com/help/password-and-generator-history/#password-history/).
+
+| Event | Recorded when |
+|------|------|
+| **Rotation offered to access connector** | A rotation job is created and offered to an access connector. |
+| **Rotation dispatched** | An access connector takes a rotation job and begins working on it. |
+| **Rotation released** | Bitwarden releases a rotation job from an offline access connector so the job can be offered again. |
+| **Credential rotated** | An access connector rotates a credential's password successfully. |
+| **Rotation attempt failed** | A rotation attempt fails, and the job is retried until it succeeds, reaches the maximum number of attempts, or times out. |
+| **Rotation failed** | A rotation job fails. |
+| **Rotation timed out** | A rotation job doesn't finish in time. |
+| **Rotation report rejected** | Bitwarden rejects an access connector's report of a rotation result, for example because it timed out or was released to another Access Connector. |
+| **Vault write rejected** | Bitwarden rejects an access connector's update to a vault item after a rotation. |
+| **Manual rotation due** | A credential on a manual target system is due to be rotated. |
+| **Manual rotation recorded** | A member marks a credential as rotated after changing its password outside Bitwarden. |
+
+### Managed credentials
+
+| Event | Recorded when |
+|------|------|
+| **Rotation config created** | A managed credential is added. |
+| **Rotation config updated** | A managed credential's rotation settings are edited. |
+| **Rotation config deleted** | A credential is removed from rotation. |
+| **Rotation paused** | Scheduled rotation is paused for a managed credential. |
+| **Rotation resumed** | Scheduled rotation is resumed for a managed credential. |
+
+### Target systems
+
+| Event | Recorded when |
+|------|------|
+| **Target system registered** | A target system is created. |
+| **Target system updated** | A target system is edited. |
+| **Target system activated** | A target system is activated. |
+| **Target system deactivated** | A target system is deactivated. |
+| **Target system deleted** | A target system is deleted. |
+
+### Access Connectors
+
+| Event | Recorded when |
+|------|------|
+| **Access connector registered** | An access connector is registered with the organization. |
+| **Access connector activated** | An access connector is activated. |
+| **Access connector deactivated** | An access connector is deactivated. |
+| **Access connector deleted** | An access connector is deleted. |
+| **Access connector assigned to target** | An access connector is assigned to a target system. |
+| **Access connector unassigned from target** | An access connector is removed from a target system. |
 ---
 URL: https://bitwarden.com/help/product-faqs/
 ---
@@ -32508,6 +33785,34 @@ Bitwarden believes source code transparency is an absolute requirement for secur
 - [Directory Connector Releases](https://github.com/bitwarden/directory-connector/releases)
 
 ## Release Announcements
+
+## 2026.11.2
+
+(The listed release number is for the Bitwarden Server. Other version numbers released in this cycle include Web 2026.11.1, Browser Extension 2026.11.1, Desktop 2026.11.1, Mobile 2026.11.1, and CLI 2026.11.2)
+
+#### Password Manager
+
+- ⭐ **Synchronize unlock between apps**: Bitwarden web apps, browser extensions, and desktop apps can now [synchronize their lock and unlock state](https://bitwarden.com/help/synchronized-unlock/) when running on the same device.
+- ⭐ **Support for basic auth autofill**: Browser extensions now support autofill for basic auth prompts. This feature must be [turned on on a per-item basis](https://bitwarden.com/help/basic-auth-autofill/).
+- **DuckDuckGo browser extension**: The Bitwarden browser extension is now available in DuckDuckGo for Windows and macOS. It replaces the desktop app integration on macOS, so the **Allow DuckDuckGo browser integration** setting has been removed. Learn more from [DuckDuckGo](https://duckduckgo.com/duckduckgo-help-pages/passwords-autofill/adding-third-party-extensions), or get started with the [browser extension](https://bitwarden.com/help/getting-started-browserext/).
+- **SSO support for 1Password direct import**: The [Direct Importer option for 1Password](https://bitwarden.com/help/import-from-1password/#import-directly-from-1password/) now support authentication with SSO on desktop apps and browser extensions.
+
+#### Admin Console
+
+- ⭐ **Privileged Controls**: [Privileged Controls](https://bitwarden.com/help/about-privileged-controls/), a new add-on for Enterprise organizations, adds stricter access and automatic password rotation for your most sensitive shared credentials. [Access rules](https://bitwarden.com/help/access-rules/) control when and for how long members can use a shared folder's items, and [password rotation](https://bitwarden.com/help/password-rotation/) changes passwords in Microsoft Entra ID, Active Directory, and other systems after access ends.
+- ⭐ **Automatic confirmation using invite links**: When inviting members [with a link](https://bitwarden.com/help/managing-users/#tab-invite-by-link-1FpWqHUBGbhM3aGLCHtK6P/), you now have the option to require or not require [confirmation](https://bitwarden.com/help/managing-users/#confirm/) by an admin. This feature is **independent** from [automatic confirmation for email invitations](https://bitwarden.com/help/automatic-confirmation/) and not subject to the same pre-requisites.
+- ⭐ **Automatic re-invitation**: When a member doesn't accept their email invitation, they'll be automatically reminded with a fresh invitation 5, 10, and 15 days after the initial invitation went out.
+
+#### Secrets Manager
+
+- ⭐ **Secret versioning**: Secrets Manager now keeps a history of each secret's previous values. Users can view earlier versions of a secret and restore one. Learn more about managing [secrets](https://bitwarden.com/help/secrets/).
+
+#### Self host
+
+> [!WARNING] MS365 OAuth for SMTP
+> At the end of December 2026, Microsoft will **automatically disable SMTP basic auth for existing tenants**. Migrating your configuration to OAuth prior to this event is recommended, however until the second half of 2027 existing tenants will be able to [temporarily re-activate basic auth](https://learn.microsoft.com/en-us/exchange/clients-and-mobile-in-exchange-online/authenticated-client-smtp-submission) to ensure continuity. New tenants created after December 2026 **must** use OAuth.
+
+- **OAuth for SMTP configurations**: Starting with this version, self-hosted servers can setup OAuth authentication to SMTP servers. Set this up [using environment variables](https://bitwarden.com/help/environment-variables/#smtp-variables/) and learn more about [SMTP configuration](https://bitwarden.com/help/smtp-configurations/).
 
 ## 2026.11.0
 
@@ -34454,6 +35759,178 @@ When a trusted emergency contact is granted and uses [takeover access](https://b
 2. Log in to the [web app](https://bitwarden.com/help/getting-started-webvault/) with the new master password.
 3. [Change your master password](https://bitwarden.com/help/master-password/#change-your-master-password/) to one that they do not know.
 ---
+URL: https://bitwarden.com/help/request-privileged-access/
+---
+# Request Privileged Access
+
+When your shared vault uses [Privileged Controls](https://bitwarden.com/help/about-privileged-controls/), some items will be visible in your vault, but their **credentials, like usernames and passwords, will be unavailable until access is granted**. After you [request access](https://bitwarden.com/help/request-privileged-access/#1-request-access/) and it's [granted](https://bitwarden.com/help/grant-privileged-access/), you can view and use them:
+
+![Privileged item](https://bitwarden.com/assets/5PKHwssym03Thf3r541YUI/56f597f1ea90123058c9dc0071040710/2026-11-03_09-33-39.png)
+*Privileged item*
+
+## Identify privileged items
+
+Any item in a [shared folder](https://bitwarden.com/help/about-shared-folders/) that has an [access rule](https://bitwarden.com/help/access-rules/) applied to it is considered a privileged item. Every item in that shared folder follows the same rule. The web app and browser extension show which items are privileged:
+
+### Web app
+
+In the web app, [privileged items show a status](https://bitwarden.com/help/request-privileged-access/#privileged-item-statuses/) in the vault's **Controlled access** column. A 🔑 **Privileged** badge means you can request access:
+
+![Privileged item in your web vault](https://bitwarden.com/assets/4P5fNuH610zRWOn75bgaS4/21e3c693a5959d9d89074d5b257fc448/2026-11-03_09-44-56.png)
+*Privileged item in your web vault*
+
+Items without a rule do not display any status in that column. 
+
+> [!TIP] Filtering for privileged items.
+> You can use the **Controlled access** selector to filter for privileged items by [status](https://bitwarden.com/help/request-privileged-access/#privileged-item-statuses/).
+
+Alternatively, open an item to view it. If you see 🔑 **You can request access** where you'd typically expect credentials like a username or password, that item is subject to access rules:
+
+![Request access to a privileged item with the web app](https://bitwarden.com/assets/4Ad2e348SGLV9JRCRVSNpq/e163460d843fdbae0cab978179aad7b6/2026-11-03_09-33-39.png)
+*Request access to a privileged item with the web app*
+
+### Browser extension
+
+In the browser extension, privileged items show a 🔒 **Lock** icon next to the item's name:
+
+![Privileged item in your browser vault](https://bitwarden.com/assets/1uN1CtR0bw2FB7Q8b0FdO4/447c65d6bd04145542256d2c2336dfa5/Privileged_item_in_your_browser_vault.png)
+*Privileged item in your browser vault*
+
+> [!TIP] Filtering for privileged items.
+> You can use the **Controlled access** selector to filter for privileged items by [status](https://bitwarden.com/help/request-privileged-access/#privileged-item-statuses/).
+
+Alternatively, open an item to view it. If you see 🔑 **You can request access** where you'd typically expect credentials like a username or password, that item is subject to access rules:
+
+![Request access to a privileged item with the web app](https://bitwarden.com/assets/7vgICHB4kFNKICrs6vM7Lc/956d06590144ad2b4e56d68a87bcd19f/Request_access_to_a_privileged_item_with_the_browser_extension.png)
+*Request access to a privileged item with the web app*
+
+> [!NOTE] Privileged items not present in other clients
+> Privileged items do not appear in the other Bitwarden clients, mobile apps, desktop, and CLI.
+
+## Get access to a privileged item
+
+### 1. Request access
+
+To request access to a privileged item:
+
+1. In the web app or browser extension, open the item and select **Request access**:
+
+![Request access to a privileged item with the web app](https://bitwarden.com/assets/4Ad2e348SGLV9JRCRVSNpq/e163460d843fdbae0cab978179aad7b6/2026-11-03_09-33-39.png)
+*Request access to a privileged item with the web app*
+
+![Request access to a privileged item with the web app](https://bitwarden.com/assets/7vgICHB4kFNKICrs6vM7Lc/956d06590144ad2b4e56d68a87bcd19f/Request_access_to_a_privileged_item_with_the_browser_extension.png)
+*Request access to a privileged item with the web app*
+
+> [!NOTE] Master password re-prompt and request access
+> If a privileged item has [master password re-prompt](https://bitwarden.com/help/master-password-re-prompt/) turned on, you'll need to enter your master password before **Request access** appears.
+> 
+> Some access rules may also require you to request, start, or extend from an allowed network, like a company VPN.
+2. Pick the window in which you'll need access to the item's credentials. Depending on the [access rule](https://bitwarden.com/help/access-rules/) for the item's shared folder, you may be asked to enter some combination of **Duration,** **Start date,** and **Start time**.
+3. Depending on the access rule, you may be asked to enter a **Reason** for the access request.
+4. Select **Request access**.
+
+After your request is [granted](https://bitwarden.com/help/request-privileged-access/#2-grant-access/), which may be immediate or require an approver depending on the access rule, you can [start accessing](https://bitwarden.com/help/request-privileged-access/#3-start-access/) the item's credentials.
+
+> [!NOTE] Access request expire after seven days
+> Until you [start access](https://bitwarden.com/help/request-privileged-access/#3-start-access/), you can cancel a request from **Access requests** → **My requests**. If a request isn't approved or denied within seven days, it expires. Denied requests appear in **Access requests** → **History**.
+
+### 2. Approve access
+
+Every access request must be approved before you can start access. Depending on the access rule, your request is either approved automatically or [sent to an approver](https://bitwarden.com/help/grant-privileged-access/), a member with **Manage** [permission](https://bitwarden.com/help/shared-folder-permissions/) on the item's shared folder.
+
+If your request is approved automatically, the item's status changes straight to **Ready to use**. Otherwise, it shows **Pending approval** while an approver reviews your request. If they approve it, the status changes to **Ready to use**. If they deny it, the request moves to **Access requests** → **History**.
+
+After your request is approved, you can [start access](https://bitwarden.com/help/request-privileged-access/#3-start-access/).
+
+> [!WARNING] Access approvers can't approve their own access.
+> If you're an approver for a specific access rule, you **are not permitted to approve your own access requests**. For this reason, it may make sense for a secondary approver to be assigned **Manage** permission to your shared folders.
+
+### 3. Start access
+
+Once your request is approved, the [status](https://bitwarden.com/help/request-privileged-access/#privileged-item-statuses/) of the item will change to **Ready to use**. To begin using the item's credentials: 
+
+### Web app
+
+In the web app, open the item from your vault or from **Access requests** → **My requests**. Select **Start access**:
+
+![Start access with web app](https://bitwarden.com/assets/3Jy2TCRMRu8Sro46w2wOed/12e57b89b3afd5513ed940c23ea16d42/2026-11-03_14-27-39.png)
+*Start access with web app*
+
+> [!NOTE] Network restrictions on access requests.
+> Some access rules may also **require** you to request, start, or extend from an allowed network, like a company VPN.
+
+Once access starts, the item's username, password, and any other sensitive credentials are available to view in the vault and autofill.
+
+You can start access at any time during the window you chose in [your request](https://bitwarden.com/help/request-privileged-access/#1-request-access/). If you don't start access during that time, the approval will expire.
+
+### Browser extension
+
+In the browser extension, open the item and select **Start access**:
+
+![Start access with browser extension](https://bitwarden.com/assets/lXrzmSLpeskrUiiza1L6i/b12012fc222b2e3d2b467c83d9e39421/Start_access_with_browser_extension.png)
+*Start access with browser extension*
+
+> [!NOTE] Network restrictions on access requests.
+> Some access rules may also **require** you to request, start, or extend from an allowed network, like a company VPN.
+
+Once you've started your access to the privileged item, its username, password, and any other sensitive credentials will become available for you to view and autofill.
+
+You can start access at any time during the window you chose in [your request](https://bitwarden.com/help/request-privileged-access/#1-request-access/). If you don't start access during that time, the approval will expire.
+
+## Manage an active access session
+
+Once you've started access, you can use the item's credentials until your access period ends. Depending on the access rule, you can also extend your access or end it early.
+
+### Extend access
+
+Some [access rules](https://bitwarden.com/help/access-rules/) may allow you to file a one-time extension of access to an item's credentials, as long as you do so before the initial access window closes. 
+
+If you're given the option, you can select the **Extend**button to extend your access period up to a duration that's pre-determined by your administrators:
+
+![Extend or end access to a privileged item](https://bitwarden.com/assets/730RulPEPnZX8Dwi3Oplju/114090332ee7d16556d4b7beda09bef9/2026-11-03_15-43-34.png)
+*Extend or end access to a privileged item*
+
+A **Reason**is always required when you extend access, but extensions don't need approval, even if your original request did.
+
+> [!NOTE] Network restrictions on access requests.
+> Some access rules may also **require** you to request, start, or extend from an allowed network, like a company VPN.
+
+If you're not given the option to **Extend**, you'll need to re-request access if you need more time to use the credentials.
+
+### End access
+
+Your access to a privileged item will end when the pre-determined access window closes. If you're done using those credentials before the window closes, open the item and select **End access** in the web app or browser extension:
+
+![Extend or end access to a privileged item](https://bitwarden.com/assets/730RulPEPnZX8Dwi3Oplju/114090332ee7d16556d4b7beda09bef9/2026-11-03_15-43-34.png)
+*Extend or end access to a privileged item*
+
+End access when you're sure you don't need the credentials anymore. Ending access immediately cuts off your ability to use the credentials, so once you end access, you'll need to submit another request if you find you need to use the credentials again.
+
+This is especially useful in cases where an [access rule](https://bitwarden.com/help/access-rules/) dictates that only one person can have access to an item at a time.
+
+## Privileged item statuses
+
+Every privileged item has a status that tells you what you can do with it next, such as request access, start access, or use its credentials. In the web app, the status appears in the **Controlled access** column. In the browser extension, you'll see it when you open the item.
+
+| Status | Description |
+|------|------|
+| 🔑 **Privileged** | You are eligible to [make an access request](https://bitwarden.com/help/request-privileged-access/#1-request-access/) for this item, but don't currently have access to it. |
+| 🕐 **Pending approval** | You have made an access request for this item, but it needs to be approved before you can use it. |
+| ✓ **Ready to use** (When on **Access requests → Approvals** , this status is **Approved**.) | Your access request for this item has been approved, and you can [start access](https://bitwarden.com/help/request-privileged-access/#3-start-access/) when you're ready. |
+| 🔓 **Access active** • x minutes left or **Ending soon** • `x minutes left` | You currently have access to this item's credentials. (In the filter list, **Active** is available, while the other statuses are listed as-is.) |
+| 🔒 **Unavailable** | This item can only be accessed by one person at a time, and someone else currently has active access. |
+
+## Access requests tracker
+
+All users with access to privileged items will gain access to the **Access requests** tracker, which will provide several different views for monitoring and managing access requests:
+
+![Access requests tracker](https://bitwarden.com/assets/2axRVX6EoHQkadajXFaI1P/ef9f8e0f90cb498add67de327b244789/2026-11-04_08-29-24.png)
+*Access requests tracker*
+
+- **Approvals**: If you, or a [group](https://bitwarden.com/help/about-groups/) you're in, have [Manage permission](https://bitwarden.com/help/shared-folder-permissions/) on one of these shared folders that's subject to [access rules](https://bitwarden.com/help/access-rules/), use this view to manage requests that [you need to approve](https://bitwarden.com/help/grant-privileged-access/).
+- **My requests**: When you [make access requests](https://bitwarden.com/help/request-privileged-access/#1-request-access/) for yourself, use this view to monitor their status. On this page you can see all requests that are pending and active, and for approved requests you can [start access](https://bitwarden.com/help/request-privileged-access/#3-start-access/) from here.
+- **History**: Use this view for a historical record of **both** your access requests and, if applicable, your approvals. In short, **History** will contain a 90-day record of every completed exchange from your **Approvals** and **My requests** views.
+---
 URL: https://bitwarden.com/help/revoke-users/
 ---
 # Temporarily Revoke Access
@@ -34769,6 +36246,175 @@ Use these templates after initial setup to drive engagement and ensure successfu
 > 
 > Your IT Team
 ---
+URL: https://bitwarden.com/help/rotate-active-directory-passwords/
+---
+# Rotate Active Directory Passwords
+
+[Privileged Controls](https://bitwarden.com/help/about-privileged-controls/) can rotate the passwords of accounts in an on-premises Active Directory domain. The Access Connector resets each password on a domain controller over LDAPS, confirms the change by signing in as the account with the new password, and saves the new password to the vault item. The account isn't required to change its password at next sign-in.
+
+## Requirements
+
+You'll need:
+
+- A running [Access Connector](https://bitwarden.com/help/access-connector-setup/) on a host that can reach a domain controller on TCP port `636` (LDAPS).
+- A domain controller with an LDAPS certificate that lists the domain controller's host name, for example `dc1.corp.example.com`.
+- Permission to create a user account and delegate control on the organizational unit (OU) that holds the accounts you want to rotate.
+- A **Login** item in the organization vault for each account you want to rotate.
+- A domain controller running Windows Server 2022 or Windows Server 2025.
+
+## Prepare the domain controller
+
+The Access Connector only connects over LDAPS. In order to make a secure connection from the Access Connector to the domain controller, you may need to make changes to your Active Directory configuration. Refer to Microsoft's documentation to [enable LDAP over SSL with a third-party certification authority](https://learn.microsoft.com/en-us/troubleshoot/windows-server/active-directory/enable-ldap-over-ssl-3rd-certification-authority).
+
+We also recommend that you:
+
+- Allow only the Access Connector host to reach port `636` on the domain controller.
+- Turn on **Audit User Account Management**, so Windows records each password reset as event `4724`.
+
+### Get the certificate authority's certificate
+
+The Access Connector must trust the certificate on your domain controller. If the Access Connector host already trusts the certificate authority that issued it, for example your company's certificate authority, skip this section.
+
+Otherwise, ask your Active Directory administrator for your root certificate authority's certificate, and the issuing certificate authority's certificate if it's different. Save them together in one PEM file on the Access Connector host where the Access Connector can read it:
+
+- **Linux and macOS**: `/etc/bwac/ad-ca.pem`
+- **Windows**: `C:\ProgramData\Bitwarden\bwac\ad-ca.pem`
+
+On Linux and macOS, for example:
+
+```bash
+sudo install -m 0644 -o root -g root ad-ca.pem /etc/bwac/ad-ca.pem
+```
+
+Only ever share the certificate. Never export the certificate's private key.
+
+## Create a service account
+
+The Access Connector signs in to the domain as a service account. The account only needs to reset passwords in one OU.
+
+> [!WARNING] Never use a Domain Admin account
+> Create a dedicated service account for the Access Connector, and store its password only on the Access Connector host. This account can reset passwords in your domain.
+
+Keep the accounts you want to rotate in one OU, and don't put administrator accounts in it.
+
+1. In **Active Directory Users and Computers**, create a user account for the Access Connector, for example `svc-bw-rotation`. Give it a long, random password.
+2. Open the account's **Properties** and select the **Account** tab. Check that **Account expires** is set to **Never**.
+3. Copy the account's distinguished name, for example `CN=svc-bw-rotation,OU=Service Accounts,DC=corp,DC=example,DC=com`.
+4. Copy the distinguished name of the OU that holds the accounts you want to rotate, for example `OU=Privileged Service Accounts,DC=corp,DC=example,DC=com`.
+
+> [!NOTE] Accounts in protected groups
+> Active Directory regularly resets the permissions of members of protected groups, such as Domain Admins, so permissions delegated on an OU don't apply to them.
+
+### Delegate password resets
+
+The service account needs the **Reset Password** permission on user accounts in the OU. It also needs to read user accounts, which domain accounts can do by default. You can grant them with commands, or with the **Delegation of Control Wizard**.
+
+**With commands** (grants only the permissions the Access Connector needs). In an elevated PowerShell window, run the following, replacing the OU and account name:
+
+```plain text
+$ou = 'OU=Privileged Service Accounts,DC=corp,DC=example,DC=com'
+$who = 'CORP\svc-bw-rotation'
+dsacls $ou /I:S /G "${who}:CA;Reset Password;user"
+```
+
+**With the wizard**:
+
+1. Right-click the OU and select **Delegate Control**, then select **Next**.
+2. Select **Add**, choose the service account, and select **Next**.
+3. Select **Reset user passwords and force password change at next logon**, then select **Next** and **Finish**.
+
+The wizard also lets the service account set **User must change password at next logon** on accounts in the OU. The Access Connector doesn't need that permission and never uses it.
+
+## Set up rotation
+
+1. Create a [target system](https://bitwarden.com/help/password-rotation/#create-a-target-system/) with the **Active Directory** system type. To change it later, see [Manage target system settings](https://bitwarden.com/help/password-rotation/#manage-target-system-settings/).
+2. Add the following settings for the target system to the Access Connector. See [Give Access Connector access](https://bitwarden.com/help/password-rotation/#give-access-connector-access/).
+
+ - `BWAC_<target_id>_LDAP_HOST`: The domain controller's host name, as it's listed on the domain controller's certificate, for example `dc1.corp.example.com`. Add `:port` if LDAPS doesn't use port `636`. IPv6 addresses aren't supported.
+ - `BWAC_<target_id>_BIND_DN`: The service account's distinguished name.
+ - `BWAC_<target_id>_BASE_DN`: The distinguished name of the OU you delegated. Accounts are only looked up under this DN.
+ - `BWAC_<target_id>_BIND_PASSWORD`: The service account's password. Set it as an environment variable only, never in the configuration file.
+ - `BWAC_CA_CERTIFICATE` (optional): The path to a PEM file on the Access Connector host that holds your certificate authority's certificates. The file can hold more than one certificate. They're added to the certificates the host already trusts and don't replace them.
+3. Add managed credentials. For **Account ID**, enter the user's user principal name (UPN), for example `jdoe-admin@corp.example.com`, or their `sAMAccountName`, for example `jdoe-admin`. `CORP\jdoe-admin` and distinguished names aren't accepted. **End active sessions** isn't available for Active Directory.
+
+If the Access Connector host can't look up the domain controller by name, add the domain controller to the host's `hosts` file.
+
+Set `BWAC_<target_id>_BASE_DN` to the delegated OU, not a container above it. If the Access Connector finds an account outside the delegated OU, it can read the account but can't reset its password, and the rotation fails.
+
+The generated password must meet your domain's password policy, including any fine-grained password policy that applies to the account. Otherwise the domain controller rejects it and the rotation fails.
+
+## How rotations are verified
+
+After a reset, the Access Connector signs in to the domain controller as the account with the new password. If it can't, the rotation fails and the vault item keeps its current password, which will no longer work in Active Directory. Check the [rotation history](https://bitwarden.com/help/password-rotation/#review-rotation-history/) for the failure, then reset the account's password in Active Directory and update the vault item.
+
+A failed sign-in counts toward your domain's account lockout threshold.
+
+> [!WARNING] Disabled and locked-out accounts
+> Don't rotate disabled or locked-out accounts. The reset succeeds but the check can't, so the Access Connector retries and resets the password again each time. The vault item isn't updated.
+
+## What rotation doesn't end
+
+Rotation changes the password, but doesn't end access that was granted with the old one:
+
+- **Kerberos tickets** issued before the rotation stay valid until they expire.
+- **The previous password** can still be used for network access over NTLM for a short time after the rotation, 5 minutes by default on current Windows Server versions. This is Active Directory's `OldPasswordAllowedPeriod` setting. For a hard cut-off, shorten it on your domain controllers. See Microsoft's [Setting in NTLM network authentication behavior allows the use of the previous password](https://learn.microsoft.com/en-us/troubleshoot/windows-server/windows-security/new-setting-modifies-ntlm-network-authentication).
+
+If you use **Rotate when access ends**, a user whose access has ended may be able to use the old password until this period is over.
+
+## Troubleshooting
+
+| What you see | Likely cause |
+|------|------|
+| The target system didn't respond | The domain controller is unreachable, or the Access Connector doesn't trust its LDAPS certificate. Check `BWAC_<target_id>_LDAP_HOST` and `BWAC_<target_id>_CA_CERTIFICATE`. |
+| LDAP result code 49 | `BWAC_<target_id>_BIND_DN` or `BWAC_<target_id>_BIND_PASSWORD` is wrong, or the account couldn't sign in with its new password. |
+| LDAP result code 50 | The account is outside the OU the service account was delegated on. Check `BWAC_<target_id>_BASE_DN`. |
+| LDAP result code 53 | The generated password doesn't meet the domain's password policy. |
+---
+URL: https://bitwarden.com/help/rotate-entra-id-passwords/
+---
+# Rotate Microsoft Entra ID Passwords
+
+[Privileged Controls](https://bitwarden.com/help/about-privileged-controls/) can rotate the passwords of Microsoft Entra ID user accounts. The Access Connector resets each password through Microsoft Graph, confirms the change, and saves the new password to the vault item. Users aren't asked to change the password at their next sign-in.
+
+## Requirements
+
+You'll need:
+
+- A running [Access Connector](https://bitwarden.com/help/access-connector-setup/).
+- Permission to create app registrations and grant admin consent in your Entra ID tenant.
+
+## Create an app registration
+
+The Access Connector signs in to your tenant as an app registration.
+
+1. In the Microsoft Entra admin center, go to **App registrations** and select **New registration**.
+2. Name the app, for example `Bitwarden Access Connector`, and select **Register**.
+3. From the **Overview** page, copy the **Application (client) ID** and **Directory (tenant) ID**.
+4. Select **Certificates & secrets** → **New client secret**, and copy the secret's **Value**.
+5. Select **API permissions** → **Add a permission** → **Microsoft Graph** → **Application permissions**, and add:
+
+ - `User-PasswordProfile.ReadWrite.All` to reset passwords.
+ - `User.RevokeSessions.All` to end active sessions.
+6. Select **Grant admin consent**.
+
+> [!WARNING] Protect the app registration's client secret
+> This app can reset passwords in your tenant. Store its client secret only on the Access Connector host, and renew it before it expires.
+
+> [!NOTE] Accounts with directory roles
+> If the accounts must be managed, assign the app registration the matching role. Entra ID won't let the app reset the password of a user with a higher-privileged directory role than the app has.
+
+## Set up rotation
+
+1. Create a [target system](https://bitwarden.com/help/password-rotation/#create-a-target-system/) with the **Entra** integration type. To change it later, see [Manage target system settings](https://bitwarden.com/help/password-rotation/#manage-target-system-settings/).
+2. Add the app registration's tenant ID, client ID, and client secret to the Access Connector as the `TENANT_ID`, `CLIENT_ID`, and `CLIENT_SECRET` settings. See [Give Access Connector access](https://bitwarden.com/help/password-rotation/#give-access-connector-access/).
+3. Add managed credentials. For **Account ID**, enter the user's user principal name (UPN) or object ID.
+
+## How rotations are verified
+
+After a reset, the Access Connector checks that Entra ID recorded the password change before it saves the new password to the vault item. If the change can't be confirmed, the rotation fails. Check the [rotation history](https://bitwarden.com/help/password-rotation/#review-rotation-history/) for the failure, then confirm the account's password in Entra ID and reset it if needed.
+
+To also confirm by signing in as the user, set `entra_verify_probe = true` in the Access Connector's configuration file. This only works for accounts that MFA and Conditional Access don't block from signing in this way, so it's off by default.
+---
 URL: https://bitwarden.com/help/rotate-identity-certificate-helm/
 ---
 # Rotate a Helm Identity Certificate Password
@@ -34882,6 +36528,279 @@ rm identity.pfx identity.pem identity-rotated.pfx
 ```
 
 Once all steps are complete, you may continue with a `helm upgrade` as normal.
+---
+URL: https://bitwarden.com/help/rotate-passwords-with-a-custom-script/
+---
+# Rotate Passwords with a Custom Script
+
+[Privileged Controls](https://bitwarden.com/help/about-privileged-controls/) can rotate passwords on systems without a built-in integration, such as Linux and Windows servers, databases, or SaaS admin APIs, using a script you write. The [Access Connector](https://bitwarden.com/help/access-connector-setup/) generates each new password and saves it to the vault item. Your script sets the password on the target system and confirms that it works.
+
+## Requirements
+
+You'll need:
+
+- The [Bitwarden Access Connector](https://bitwarden.com/help/access-connector-setup/) running on a host that can reach the target system.
+- Any tools your script calls, such as `jq` or `pwsh`, installed on that host.
+
+## How a rotation runs a script
+
+The Access Connector starts your script as a new process for each operation, with the operation name as its only argument. Each rotation goes like this:
+
+1. The Access Connector generates a password from the target system's password policy.
+2. It runs your script with the `rotate `argument. Your script sets the new password on the target system.
+3. If `rotate` succeeds, it runs your script with the `verify` argument, your script confirms the new password works.
+4. It saves the new password to the vault item and then reports the result to Bitwarden.
+5. If **End active sessions** is turned on for the managed credential, it runs your script with the `terminate` argument. Your script ends the account's active sessions on the [target system](https://bitwarden.com/help/password-rotation/#create-a-target-system/).
+
+If your script exits with `4`, the Access Connector runs the same operation again with the same password, up to `max_retry_attempts` tries in total (`5` by default). Any other failure ends the attempt, and the next attempt starts with a new password. As such your script must:
+
+- Reset the password as an administrator would, because the Access Connector never has the account's current password.
+- Succeed when `rotate` runs twice with the same password.
+- Confirm in `verify` that the new password took effect, by signing in as the account or checking something like a last-changed timestamp. The Access Connector relies on `verify` alone to decide whether to save the new password.
+
+> [!NOTE] Custom scripts can't end active sessions
+> The **End active sessions** setting isn’t available on managed credentials that use a custom script [target system](https://bitwarden.com/help/password-rotation/), so the Access Connector never runs your script with the `terminate` operation.
+
+## Handle input and set up the script’s environment
+
+The Access Connector writes one `json` document to your script's stdin:
+
+```javascript
+{
+ "operation": "rotate",
+ "targetSystemId": "85808642-baba-4b8e-8c34-b48000d60a0a",
+ "accountIdentity": "alice",
+ "newPassword": "hK9$mQ2vTx8pLw4nZr6E",
+ "credentials": {
+ "HTPASSWD_FILE": "/etc/nginx/.htpasswd"
+ }
+}
+```
+
+| Field | Value |
+|------|------|
+| `operation` | `rotate`, `verify`, or `terminate`, the same as the argument. |
+| `targetSystemId` | The target system's ID, in lowercase with hyphens. |
+| `accountIdentity` | The **Account ID** entered on the managed credential. |
+| `newPassword` | The generated password. (This field is only present for `rotate` and `verify`.) |
+| `credentials` | The target system's settings, except `SCRIPT` and `SCRIPT_TYPE`, keyed by the name after `BWAC_<TARGET_ID>_`. |
+
+The account’s current password is never included. Read stdin to the end in every operation, even when your script doesn’t need the input. If your script exits before the Access Connector writes the whole document, the run can fail with `internal`.
+
+> [!WARNING] Custom scripts, treat account ID carefully
+> Handle input safely:
+> 
+> - Treat the account ID as untrusted input. `accountIdentity` holds whatever was entered in **Account ID** on the managed credential, so confirm it names an account your script should manage and escape it before you use it in a shell command, SQL query, or URL path.
+> - Don't log `newPassword` or `credentials`, and don't use `set -x`.
+> - Keep secrets out of command-line arguments, which other users on the host can read. Pass them to other programs another way, for example on stdin.
+
+Your script runs as the Access Connector's service account. A direct script starts with no environment variables, not even `PATH` or `HOME`, so set `PATH` in your script or call every tool by its full path. Anything your script writes to stdout or stderr is discarded, and after `script_timeout` seconds (60 by default), the script is stopped with no chance to clean up.
+
+## Return exit codes
+
+Your script's exit code tells the Access Connector what happened on the [target system](https://bitwarden.com/help/password-rotation/#create-a-target-system/) and whether to retry. If it reports the wrong result, the vault item and the target system can end up with different passwords, and nothing will flag it.
+
+### rotate
+
+For `rotate`, return the code that matches what happened to the password on the target system:
+
+| Result | Retried | Password on the target system | Use when |
+|------|------|------|------|
+| `0` | No | Changed | The password is set. |
+| `1` | No | Unchanged | The target system refused, and nothing changed. |
+| `2` | No | Changed | The password was set, then a later step in the script failed. |
+| `3` | No | Unknown | You can't tell whether the password was set. |
+| `4` | Yes | Unchanged | A retry might work, for example after a network error, a rate limit, or a 5xx response. |
+| Any other code, a signal, or a timeout | No | Unknown | Don't use these. The Access Connector treats them as unexpected failures. |
+
+When rotate fails, Bitwarden records the target system's state from the password on the target system column:
+
+- `target_unchanged` (Unchanged): The vault item and target system still match.
+- `target_updated` (Changed): The target system has a new password that the vault item doesn't. Reset the account by hand.
+- `indeterminate` (Unknown): Check the target system by hand.
+
+### verify
+
+For `verify`, `0` means success and `4` is retried. Any other result fails the rotation with `target_updated`, because `rotate` already changed the password and the vault item still holds the old one. Reset the account manually.
+
+### terminate
+
+For `terminate`, `0` means the sessions were ended and `4` is retried. Any other result is recorded as a failure to end sessions, but the rotation itself still succeeds. If the target system has no sessions to end, exit with `1`, because `0` records the sessions as ended.
+
+## Choose a script type
+
+The file extension decides how the Access Connector runs your script on every operating system. A `.ps1` file runs through PowerShell, and any other file runs directly. If the extension doesn't match how your script should run, set `SCRIPT_TYPE` to `direct` or `powershell`.
+
+### PowerShell scripts
+
+A `.ps1` script runs through a PowerShell host. Everything above applies, with these differences:
+
+- **PowerShell host**: The Access Connector uses `powershell_path` if it’s set. Otherwise, it searches `PATH` for `pwsh` (PowerShell 7), then `powershell.exe` (Windows PowerShell). A PowerShell script without the `.ps1` extension needs `pwsh`, because Windows PowerShell `5.1` only runs .ps1 files.
+- **Execution policy**: `powershell_execution_policy` defaults to `Bypass`. Set it to `AllSigned` if you sign your scripts.
+- **Environment**: The host gets a few system variables from the Access Connector's environment, where they're set, such as `PATH`, `SystemRoot`, and `TEMP`. Secrets still arrive only on stdin.
+- **Errors**: Set `$ErrorActionPreference = 'Stop'`. Otherwise with the default, a failing cmdlet lets the script carry on and exit with `0`, recording a failed rotation as a success. An uncaught exception exits with `1`, so if the reset worked and a later step fails, catch the error and exit with `2`.
+- **Host failures**: If PowerShell can't run the script, for example because of the execution policy or a syntax error, the rotation fails with `script_failed` and exit code `1`. To see the error, run the script yourself as the Access Connector's service account. See [Test your script](https://bitwarden.com/help/rotate-passwords-with-a-custom-script/#test-your-script/).
+
+Use this as a starting point:
+
+```plain text
+param([Parameter(Mandatory)][string]$Operation)
+
+$ErrorActionPreference = 'Stop'
+
+$payload = [Console]::In.ReadToEnd() | ConvertFrom-Json
+$account = $payload.accountIdentity
+$password = $payload.newPassword # not set for 'terminate'
+
+switch ($Operation) {
+ 'rotate' {
+ # Reset $account's password to $password.
+ }
+ 'verify' {
+ # exit 1 if $password doesn't work for $account.
+ }
+ default {
+ exit 1
+ }
+}
+
+exit 0
+```
+
+### Direct scripts
+
+The Access Connector runs a direct script as a program, with the operation as its only argument, for example:
+
+```bash
+/opt/bwac/scripts/rotate-htpasswd.sh rotate
+```
+
+The file needs execute permission and, if it's a script, a shebang line such as `#!/bin/sh`.
+
+### Example: Rotate an htpasswd file
+
+This direct script rotates a user's password in an htpasswd file, which Apache and nginx use for HTTP basic authentication. It needs `jq`, `htpasswd`, and write access to the file, and passes the password to `htpasswd` on stdin so it never appears in a command line.
+
+```bash
+#!/bin/sh
+# Rotates a user's password in an htpasswd file, as used for HTTP basic auth.
+# Needs jq, htpasswd, and write access to the file.
+set -u
+
+# The connector starts the script with an empty environment.
+PATH=/usr/local/bin:/usr/bin:/bin:/usr/sbin
+export PATH
+
+operation="${1:-}"
+payload="$(cat)"
+
+account="$(printf '%s' "$payload" | jq -r '.accountIdentity')"
+password="$(printf '%s' "$payload" | jq -r '.newPassword // empty')"
+file="$(printf '%s' "$payload" | jq -r '.credentials.HTPASSWD_FILE // empty')"
+
+# accountIdentity is untrusted input, so only accept a user that's already in the file.
+[ -f "$file" ] || exit 1
+case "$account" in ''|-*) exit 1 ;; esac
+cut -d: -f1 "$file" | grep -Fqx -- "$account" || exit 1
+
+case "$operation" in
+ rotate)
+ [ -w "$file" ] || exit 1
+ # If htpasswd fails while rewriting the file, we can't tell which password it holds.
+ printf '%s\n' "$password" | htpasswd -i -B "$file" "$account" || exit 3
+ ;;
+ verify)
+ printf '%s\n' "$password" | htpasswd -v -i "$file" "$account" || exit 1
+ ;;
+ *)
+ # An htpasswd file has no sessions to end.
+ exit 1
+ ;;
+esac
+exit 0
+```
+
+> [!NOTE] Custom scripts, example info
+> Make the htpasswd file writable. On Linux, the access connector's systemd unit sets `ProtectSystem=strict`, which makes the htpasswd file read-only. Add the file to `ReadWritePaths=` in `/etc/systemd/system/bwac.service`, then run `sudo systemctl daemon-reload` and `sudo systemctl restart bwac`.
+
+## Connect your script to a target system
+
+You create the target system in the Admin Console, but your script and its settings stay on the Access Connector host and are never sent to Bitwarden. The target system's ID links the two; for each rotation, the Access Connector uses it to look up which script to run and what settings to pass it.
+
+To connect your custom script with a target system:
+
+1. [Create a target system](https://bitwarden.com/help/password-rotation/#create-a-target-system/) with the **Custom script** integration type and the **Automatic** rotation method. Select **Save**. To change these later, see [Manage target system settings](https://bitwarden.com/help/password-rotation/#manage-target-system-settings/).
+2. On the same row as the target system, select the ⋯ **Menu icon** and choose **Copy system ID**.
+3. Save your script on the Access Connector host inside the `script_root` directory, if you set one, for example `/opt/bwac/scripts`. The script's path, after following symlinks, must be inside this directory, and the Access Connector's service account shouldn't be able to write to it.
+4. Add the settings below to the Access Connector, in the same place as its token. See [Add target system credentials](https://bitwarden.com/help/access-connector-setup/#add-target-system-credentials/).
+5. Restart the Access Connector.
+6. [Add a managed credential](https://bitwarden.com/help/password-rotation/#add-managed-credentials/) that uses this target system. Its **Account ID** is the account your script rotates, and reaches your script as `accountIdentity`. Leave **Schedule** set to **None** until you’ve [tested your script](https://bitwarden.com/help/rotate-passwords-with-a-custom-script/#test-your-script/).
+
+| Setting | Required | Environment variable | `[targets]` key | Value |
+|------|------|------|------|------|
+| `SCRIPT` | Yes | `BWAC_<TARGET_ID>_SCRIPT` | script | Absolute path to the script file, with no arguments. |
+| `SCRIPT_TYPE` | No | `BWAC_<TARGET_ID>_SCRIPT_TYPE` | script_type | `direct` or `powershell`. See [Choose a script type](https://bitwarden.com/help/rotate-passwords-with-a-custom-script/#choose-a-script-type/). |
+| Your own | No | `BWAC_<TARGET_ID>_<NAME>` | None | Passed to the script as `credentials.<NAME>`. |
+
+`<TARGET_ID>` is the target system's ID in uppercase, with the hyphens replaced by underscores. `[targets]` keys go in a `[targets.<target-system-id>]` section of the Access Connector's configuration file. If a setting is in both places, the `[targets]` value wins. Your script's own settings, such as an admin token or an API URL, can only come from the environment.
+
+For example, to use the script from [Example: Rotate an htpasswd file](https://bitwarden.com/help/rotate-passwords-with-a-custom-script/#example-rotate-an-htpasswd-file/) on Linux, add these lines to your existing files:
+
+```plain text
+# /etc/bwac/config.toml
+script_root = "/opt/bwac/scripts"
+
+[targets.85808642-baba-4b8e-8c34-b48000d60a0a]
+script = "/opt/bwac/scripts/rotate-htpasswd.sh"
+```
+
+```plain text
+# /etc/bwac/env
+BWAC_85808642_BABA_4B8E_8C34_B48000D60A0A_HTPASSWD_FILE=/etc/nginx/.htpasswd
+```
+
+> [!NOTE] Configuration file keys for password rotation
+> These keys in the Access Connector's configuration file apply to every script: `script_root`, `script_timeout`, `powershell_path`, and `powershell_execution_policy`. Learn about their [defaults and descriptions](https://bitwarden.com/help/access-connector-setup/#configuration-file/).
+
+## Test your script
+
+Run your script the way the Access Connector does: as its service account, with an empty environment and the input on stdin. `verify` changes nothing, so it's a safe first test:
+
+```bash
+jq -nc '{operation: "verify",
+ targetSystemId: "85808642-baba-4b8e-8c34-b48000d60a0a",
+ accountIdentity: "alice",
+ newPassword: "not-the-real-password",
+ credentials: {HTPASSWD_FILE: "/etc/nginx/.htpasswd"}}' |
+ sudo -u bwac env -i /opt/bwac/scripts/rotate-htpasswd.sh verify
+echo "exit $?"
+```
+
+This example runs the script as `bwac`, the service account from the Linux steps in [Access Connector Setup](https://bitwarden.com/help/access-connector-setup/#tab-linux-3xogAbFZ9ID4HALfBVt3ok/). On macOS, use `_bwac` instead.
+
+With a wrong password, this prints `exit 1`. Unlike the Access Connector, it also shows your script's output.
+
+To test the Access Connector setup before you write a real script, install `examples/always-succeeds.sh` or `examples/succeeds-half-the-time.sh` from the release bundle into your `script_root` directory with execute permission, for example with `install -m 0755`. Then set `SCRIPT` for the target system to the script's absolute path, and restart the Access Connector. Neither script rotates anything.
+
+When your script works, [run a rotation manually](https://bitwarden.com/help/password-rotation/#test-rotation/) against a non-production account before you set a schedule.
+
+## Troubleshoot script failures
+
+When your script fails, Bitwarden records `script_failed` with the exit code or signal, or `script_timeout`, in the [rotation history](https://bitwarden.com/help/password-rotation/#review-rotation-history/). Your script's output is never included.
+
+These failures happen before your script runs, and leave the target system unchanged:
+
+| Failure code | Detail | Cause |
+|------|------|------|
+| `credentials_unresolved` | The missing variable's name | `SCRIPT` isn't set for the target system. |
+| `credentials_unresolved` | `error kind: ScriptNotFound` | The `SCRIPT` path doesn't exist. |
+| `credentials_unresolved` | `error kind: ScriptOutsideRoot` | The script isn't inside `script_root`, after following symlinks. |
+| `credentials_unresolved` | `error kind: ScriptRootInvalid` | The `script_root` directory can't be resolved, for example because it doesn't exist. |
+| `credentials_unresolved` | `error kind: UnknownScriptType` | `SCRIPT_TYPE` isn't `direct` or `powershell`. |
+| `credentials_unresolved` | `error kind: PowerShellHostNotFound` | `powershell_path` isn't set, and there's no PowerShell host on `PATH`. |
+| `internal` | `error kind: ScriptSpawnError` | The script isn't executable, its shebang names a missing interpreter, or `powershell_path` is wrong. |
+
+Two other `internal` failures can happen while the script runs: `ScriptStdinWriteFailed` if writing the input fails, and `ScriptWaitFailed` if waiting for the process fails. During `rotate`, both are reported as `indeterminate`.
 ---
 URL: https://bitwarden.com/help/saml-adfs/
 ---
@@ -37059,6 +38978,9 @@ Output:
 }
 ```
 
+> [!NOTE] Secret version history
+> Editing a secret with `bws secret edit` saves the previous secret value to the secret's [version history](https://bitwarden.com/help/secrets/#version-history/) on the Secrets Manager web app. The version history includes the secret value, version date, and who edited the secret.
+
 ### secret get
 
 Use `bws secret get` to retrieve a specific secret:
@@ -38005,7 +39927,7 @@ URL: https://bitwarden.com/help/secrets/
 ---
 # Secrets
 
-Secrets are sensitive key-value pairs that your organization needs securely stored and should never be exposed in plain code or transmitted over unencrypted channels, for example:
+Secrets are sensitive key-value pairs that your team needs securely stored and should never be exposed in plain code or transmitted over unencrypted channels, for example:
 
 - API Keys
 - Application Configurations
@@ -38014,7 +39936,8 @@ Secrets are sensitive key-value pairs that your organization needs securely stor
 
 Secrets that your user account has access [through assigned projects](https://bitwarden.com/help/projects/) are listed in the primary Secrets Manager view as well as by selecting **Secrets** from the navigation:
 
-![Secrets](https://bitwarden.com/assets/6a5Yuy6zL4ifepqTEwsHSL/d8c3db647c22e32c910c870ad5fef105/2024-12-03_11-37-29.png)
+![Secrets view](https://bitwarden.com/assets/6a5Yuy6zL4ifepqTEwsHSL/44e4a28b1d815673e2636a16a771e651/2026-10-15_11-14-53.png)
+*Secrets view*
 
 ## Create a secret
 
@@ -38023,6 +39946,7 @@ To create a new secret:
 1. Use the **New** dropdown to select **Secret**:
 
 ![Add a secret](https://bitwarden.com/assets/3uEcZ7G5L2TJM4QgMmFZ4H/4192e22ff77d72bde918a13e02771b28/2026-10-15_10-50-01.png)
+*Add a secret*
 2. On the New Secret window's top-most section, enter a **Name**and **Value**. Adding **Notes**is optional.
 3. Within **Project**, pick an existing [project to associate with the secret](https://bitwarden.com/help/secrets/#add-secrets-to-a-project/) or create a new project to that will include the secret. Each secret can only be associated with a single project at a time.
 4. Optionally, use the **People** and **Machine accounts** tabs to grant people or machine accounts direct access to the secret.
@@ -38032,7 +39956,7 @@ To create a new secret:
 
 Secrets may only be assigned to one project at a time. By adding a secret to a project:
 
-- Organization members with access to the project will be able to see or manipulate this secret.
+- Members with access to the project will be able to see or manipulate this secret.
 - [Machine accounts](https://bitwarden.com/help/machine-accounts/) with access to the project will be able to create a pathway for injecting and editing this secret.
 
 To add your secrets to a project:
@@ -38061,7 +39985,8 @@ To delete a secret:
 2. On the same line as the secret, select the ⋮ **icon**.
 3. Select **Delete secret**:
 
-![Delete secret](https://bitwarden.com/assets/mQdIhUsvlFy5YfC3d8G3p/62b16e096dbd7f2b60ad597b90807608/Delete_secret.png)
+![Secret options](https://bitwarden.com/assets/mQdIhUsvlFy5YfC3d8G3p/2356182610e424caa3c8a7cf808470be/2026-10-15_11-17-00.png)
+*Secret options*
 
 To undo a deletion or permanently delete a secret before 30 days:
 
@@ -38069,8 +39994,24 @@ To undo a deletion or permanently delete a secret before 30 days:
 2. On the same line as the secret, select the ⋮ **icon**.
 3. Select **Restore secret**or **Permanently delete**:
 
-![Permanently delete secret](https://bitwarden.com/assets/35KZdrj3ve0EHvOC0nbxTf/7b793940ffe2e9c0dfbf035ae6f33529/Permanently_delete_secret.png)
+![Secret in the trash](https://bitwarden.com/assets/35KZdrj3ve0EHvOC0nbxTf/8e6c442abbb23fd447661bcb83ee988f/2026-10-15_11-19-20.png)
+*Secret in the trash*
 4. Select **Delete secret** to confirm.
+
+## Version history
+
+Secrets Manager maintains a history of updated or rotated secret values. The version history of a secret will display the value, version date, and who edited the secret. To access the version history:
+
+1. Navigate to **Secrets Manager → Secrets** and then select the ⋮ options for the specific secret and choose 🕐 **Version history**.
+2. To restore a secret value, use the **previous versions**drop down and [Embedded content] copy the **value**of the version you wish to restore. Paste the copied value into the secret and save the updated secret.
+
+![Secret version history](https://bitwarden.com/assets/3hKjduCeoAffoAqOMwFh3P/b923e45b2ec43e32333a2a1302557db4/Select_secret_version_history.png)
+*Secret version history*
+
+In order to access the version history of a secret, users must have read access to the secret. The secret version will display up to 10 previously saved secret values.
+
+> [!NOTE] Secret changes saved in event logs
+> Accessing secrets and editing secrets, including rotating a secret value are tracked in [Event logs](https://bitwarden.com/help/event-logs/).
 ---
 URL: https://bitwarden.com/help/security-faqs/
 ---
@@ -40162,10 +42103,9 @@ To review or update shared folder permissions:
 
 ## Permissions
 
-The following table lists what each permission allows and when shared folders settings or member roles may affect them. By default, users and groups receive **View items** permission.
+You can set permissions for an individual member or an entire [group](https://bitwarden.com/help/about-groups/), unlike [member roles](https://bitwarden.com/help/user-types-access-control/), which are set for each member individually. Members and groups receive the **View items** permission by default, and if a member has one permission individually and another through a group, the **member-level permission overrides the group-level one**.
 
-> [!TIP] Breadth of assigning permissions vs. roles
-> While [member roles](https://bitwarden.com/help/user-types-access-control/#member-role/) are set at an individual-member level, [permissions](https://bitwarden.com/help/shared-folder-permissions/) can be set for an individual member or an entire group. **Permissions assigned at the member level will override permissions set at a group level.**
+If a shared folder has a [Privileged Controls access rule](https://bitwarden.com/help/access-rules/), these permissions still apply, but members, including owners and admins, must request and start access to an item before they can view its credentials, autofill, edit, or delete it. The following table lists what each permission allows, and when shared folder settings or member roles affect it:
 
 | **Action** | **View items** | **View items, hidden passwords** | **Edit items** | **Edit items, hidden passwords** | **Manage** |
 |------|------|------|------|------|------|
@@ -40180,6 +42120,7 @@ The following table lists what each permission allows and when shared folders se
 | Delete items from an assigned shared folder | [close] | [close] | ✓ if the **Restrict item deletion to members with the Manage permission**[setting](https://bitwarden.com/help/collection-management/#restrict-item-deletion-to-members-with-the-manage-collection-permissions/) is turned off | ✓ if the **Restrict item deletion to members with the Manage permission**[ setting](https://bitwarden.com/help/collection-management/#restrict-item-deletion-to-members-with-the-manage-collection-permissions/) is turned off | ✓ |
 | Delete an assigned shared folder | [close] | [close] | [close] | [close] | ✓ *The **user** [member role](https://bitwarden.com/help/user-types-access-control/#default-roles/) cannot delete an assigned shared folder when the **Restrict shared folder deletion to owners and admins**[setting](https://bitwarden.com/help/collection-management/#restrict-collection-deletion-to-owners-and-admins/) is turned on. |
 | Manage member and group access to an assigned shared folder | [close] | [close] | [close] | [close] | ✓ |
+| Approve, deny, or revoke access requests for items in an assigned shared folder with an [access rule](https://bitwarden.com/help/access-rules/) | [close] | [close] | [close] | [close] | ✓ |
 | Nest a shared folder under another shared folder | [close] | [close] | [close] | [close] | ✓ Owners and admins automatically inherit this permission if the **Allow owners and admins to manage all shared folders and items from the Admin Console** [setting](https://bitwarden.com/help/collection-management/#allow-owners-and-admins-to-manage-all-collections-and-items-from-the-admin-console/) is turned on, as do [custom users](https://bitwarden.com/help/user-types-access-control/#custom-roles/) with the **Manage any shared folder** permission. |
 | Export data from an assigned shared folder | [close] | [close] | [close] | [close] | ✓ |
 
@@ -40260,17 +42201,15 @@ URL: https://bitwarden.com/help/sharing/
 
 Bitwarden provides two methods for sharing a vault item: add it to a shared folder to give members ongoing access, or create a link that gives anyone temporary access to a copy of the item's contents. This article covers both methods so you can choose which option will best meet the recipient's needs.
 
-- Share with[ shared folders](https://bitwarden.com/help/sharing/#organization-sharing/) to allow members of a shared vault ongoing access to an item through shared permissions.
+- Share with [shared folders](https://bitwarden.com/help/sharing/#using-shared-folders/) to give members of a shared vault access to the original item, controlled by each shared folder's settings.
 - Share [via link](https://bitwarden.com/help/sharing/#share-via-link/) to create a Send containing a copy of a vault item. Recipients can view the copy until the link expires, but they can't access or change the original item. Share via link is available on the browser extension, desktop app, and web app.
 
 ## Using shared folders
 
-Using Shared folders requires membership in an [shared vault](https://bitwarden.com/help/about-organizations/). Sharing an item means two things:
+To share items with shared folders, you need to be a member of a [shared vault](https://bitwarden.com/help/about-organizations/). Sharing an item can involve two changes:
 
-- Adding the item to an [shared vault](https://bitwarden.com/help/about-organizations/). This transfers ownership of the item to the vault you're sharing it with.
-- Adding the item to one or more [shared folders](https://bitwarden.com/help/about-shared-folders/). The **Access** settings set on those shared folders determine who will have access to it.
-
-Using shared folders requires membership in a shared vault.
+- Adding the item to a [shared vault](https://bitwarden.com/help/about-organizations/). This transfers ownership of the item to the vault you're sharing it with.
+- Adding the item to one or more [shared folders](https://bitwarden.com/help/about-shared-folders/). The **Access** settings on a shared folder determine who can see the item. If a shared folder has a [Privileged Controls access rule](https://bitwarden.com/help/access-rules/), members must also [request access](https://bitwarden.com/help/request-privileged-access/) before they can use its credentials.
 
 ### Share new items
 
@@ -40447,14 +42386,14 @@ To stop sharing an item, you need the [Manage](https://bitwarden.com/help/shared
 3. **Save** the cloned item.
 4. Delete the original item by using the ⋮ options menu for the item and selecting **Delete**.
 
-Note that in some cases moving the item to a shared folder with higher access control restrictions, or to a shared folder that only you have access to, can be more effective than outright removing it from the organization.
+If the item is in a shared folder with a [Privileged Controls access rule](https://bitwarden.com/help/access-rules/), you'll need to request and start access before you clone or delete it. You can't clone or delete a privileged item without an active access session.
 
-## Share via link
+[Embedded content]## Share via link
 
 Use **Share via link** to give someone temporary access to a copy of a vault item, while the original item remains in your vault. Share via link creates a [Send](https://bitwarden.com/help/about-send/) containing the item's contents, which you can share through any channel. Share via link is available for [premium users](https://bitwarden.com/help/password-manager-plans/) or members of a paid organization (Families, Teams, or Enterprise). Additionally, organization admins can configure access to this feature using the [Manage Send and share policy](https://bitwarden.com/help/policies/#manage-send-and-share/). 
 
 > [!NOTE] Items you can't share via link
-> **Share via link** is not available for SSH keys or for items in your archive or trash. To share an archived or deleted item, unarchive it or restore it from the trash first. Additionally, attachments and passkeys are not included in the shared item. To share an item in one or more shared folder, you need edit permission for at least one of them.
+> **Share via link** isn't available for SSH keys, [privileged items](https://bitwarden.com/help/access-rules/), or items in your archive or trash. To share an archived or deleted item, unarchive it or restore it from the trash first. Attachments and passkeys aren't included in the shared item. To share an item in one or more shared folders, you need edit permission for at least one of them.
 
 To share a vault item with one or more people who do not need ongoing access to a shared folder:
 
@@ -40482,7 +42421,7 @@ After you create a link, you can edit it to change its settings or add options:
 1. Navigate to the **Send** page and select the shared vault item.
 2. Select **Edit:**
 
-![Edit share item](https://bitwarden.com/assets/600zyY8mC5Y6lqFJzIadlR/af588e39dba699d5882a3b8935b59765/2026-10-09_15-31-53.png)
+![Edit share item](https://bitwarden.com/assets/600zyY8mC5Y6lqFJzIadlR/b832c5f1a7a0695539ee078178520de3/edit_share_item.png)
 *Edit share item*
 
 When editing a vault item share, you may configure additional settings for the share link:
@@ -40570,45 +42509,31 @@ URL: https://bitwarden.com/help/smtp-configurations/
 ---
 # SMTP Configurations
 
-This guide covers SMTP (simple mail transfer protocol) setup and common configuration issues for Bitwarden self-hosted servers. SMTP is handled across the `api`, `identity`, `admin`, and `notifications` containers. All settings are configured in `global.override.env`.
+This guide covers SMTP (simple mail transfer protocol) setup and common configuration issues for Bitwarden self-hosted servers. SMTP is handled across the `api`, `identity`, `admin`, and `notifications` containers. All settings are configured in `global.override.env`. For more information, refer to the [environment variables reference document](https://bitwarden.com/help/environment-variables/).
 
 > [!NOTE] SMTP required in self-host deployments
 > SMTP is required in self-hosted deployments, as it is necessary for sending [emails from Bitwarden](https://bitwarden.com/help/list-of-emails/) and facilitating [system administrator portal](https://bitwarden.com/help/system-administrator-portal/) access.
 
-## Configuration location
+## Best practices
 
-Manage and update your SMTP settings by accessing the `global.override.env` file.
-
-## SMTP setup best practices
-
-### Use port 587 for email submission
-
-Port 587 is the default mail submission port. This port is the industry standard for mail submission, works with TLS encryption and follows IETF guidelines.
+### Port recommendations
 
 > [!NOTE] Bitwarden port configuation 
 > Always configure Bitwarden to use port 587 unless you have specific technical requirements and explicit approval from your hosting provider.
 
-### Avoid port 25 for application email
+- **Use port 587**: Port 587 is the default mail submission port. This port is the industry standard for mail submission, works with TLS encryption and follows IETF guidelines.
+- **Avoid port 25**: Port 25 should not be used for Bitwarden email configuration and is not suitable for application level email submission. This port is intended for server-to-server SMTP relaying only, and commonly blocked by residential ISPs and cloud hosting providers.
 
-Port 25 should not be used for Bitwarden email configuration and is not suitable for application level email submission. This port is intended for server-to-server SMTP relaying only, and commonly blocked by residential ISPs and cloud hosting providers. 
+### Security recommendations
 
-## Security configuration best practices
-
-### Enable TLS encryption
-
-Always use TLS encryption to protect email contents and credentials:
+- **Enable TLS encryption**: Always use TLS encryption to protect email contents and credentials. Port 587 uses TLS by default through `startTls`, so if you're using 587 set `ssl=false`:
 
 ```bash
 globalSettings__mail__smtp__port=587
 globalSettings__mail__smtp__ssl=false
 globalSettings__mail__smtp__startTls=true
 ```
-
-Port 587 uses TLS by default through `startTls`. Set `ssl=false` when using `startTls`.
-
-### Certificate handling
-
-For production environments, ensure your SMTP server has a valid and trusted SSL/TLS certificate. For troubleshooting, development, or testing environments with self-signed certificates, you can use:
+- Ensure your SMTP server has a **valid and trusted SSL/TLS certificate**. For troubleshooting, development, or testing environments with self-signed certificates, you can use the following to explicitly trust the presented certificate, but it's not recommended in production: 
 
 ```bash
 globalSettings__mail__smtp__trustServer=true
@@ -40616,8 +42541,6 @@ globalSettings__mail__smtp__trustServer=true
 
 > [!NOTE] In production always use validated certificates
 > Only use `trustServer=true` in controlled development environments. For production systems, always use properly validated certificates to prevent man-in-the-middle attacks.
-
-### Validate a server certificate
 
 To configure Bitwarden to validate your server certificate:
 
@@ -40646,13 +42569,13 @@ rawManifests:
  postInstall:
 ```
 
-## Recommended configurations
+## Common configurations
 
-The section demonstrates common SMTP configurations to reference when setting up a self-hosted environment.
+The section demonstrates common SMTP configurations to reference when setting up a self-hosted environment. Bitwarden offers three authentication methods for SMTP, which you can learn more about in the [environment variables reference document](https://bitwarden.com/help/environment-variables/).
 
-### Standard enterprise SMTP configuration
+### Basic auth example
 
-The following is an example of a standard SMTP configuration:
+The following is an example of a standard basic auth configuration:
 
 ```bash
 globalSettings__mail__replyToEmail=no-reply@yourdomain.com
@@ -40664,22 +42587,28 @@ globalSettings__mail__smtp__username=bitwarden@yourdomain.com
 globalSettings__mail__smtp__password=your-secure-password
 ```
 
-### Example Office 365 configuration
+### Microsoft 365 OAuth example
 
-For organizations using Microsoft Office 365:
+> [!WARNING] MS365 OAuth for SMTP
+> At the end of December 2026, Microsoft will **automatically disable SMTP basic auth for existing tenants**. Migrating your configuration to OAuth prior to this event is recommended, however until the second half of 2027 existing tenants will be able to [temporarily re-activate basic auth](https://learn.microsoft.com/en-us/exchange/clients-and-mobile-in-exchange-online/authenticated-client-smtp-submission) to ensure continuity. New tenants created after December 2026 **must** use OAuth.
+
+The following is an example of an OAuth configuration for customers using Microsoft 365:
 
 ```bash
-globalSettings__mail__replyToEmail=bitwarden@yourdomain.com
+globalSettings__mail__replyToEmail=no-reply@yourdomain.com
 globalSettings__mail__smtp__host=smtp.office365.com
 globalSettings__mail__smtp__port=587
 globalSettings__mail__smtp__ssl=false
-globalSettings__mail__smtp__username=bitwarden@yourdomain.com
-globalSettings__mail__smtp__password=your-secure-password
+globalSettings__mail__smtp__authType=MicrosoftOAuth
+globalSettings__mail__smtp__tenantId=xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx
+globalSettings__mail__smtp__clientId=xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx
+globalSettings__mail__smtp__clientSecret=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+globalSettings__mail__smtp__outboundMailbox=no-reply@yourdomain.com
 ```
 
-Microsoft recommends using a dedicated service account rather than a personal mailbox. Refer to Microsoft's documentation for [configuring multifunction devices](https://learn.microsoft.com/en-us/exchange/mail-flow-best-practices/how-to-set-up-a-multifunction-device-or-application-to-send-email-using-microsoft-365-or-office-365) or applications for detailed setup guidance.
+## More information
 
-### Apply configuration changes
+### Applying changes
 
 Configuration changes require a full server restart to take effect. Apply your configuration changes to `global.override.env` and then perform a restart to apply your changes:
 
@@ -40690,7 +42619,7 @@ Configuration changes require a full server restart to take effect. Apply your c
 > [!NOTE] Always compelte stop and start cycle
 > Only restarting individual containers will not apply configuration changes.
 
-### Verify container health
+### Verifying container health
 
 Before deploying to production, always verify that all containers are healthy:
 
@@ -40698,7 +42627,7 @@ Before deploying to production, always verify that all containers are healthy:
 docker ps
 ```
 
-### Test SMTP connectivity
+### Testing connectivity
 
 Before going live, test SMTP connectivity from within the API container to ensure network paths are clear and authentication works correctly.
 
@@ -40722,7 +42651,7 @@ telnet <smtp_server> 587
 
 A successful connection confirms that network connectivity and firewall rules are properly configured.
 
-### Monitor email logs
+### Monitoring logs
 
 Regularly review email-related logs in these locations to catch issues early:
 
@@ -40733,17 +42662,12 @@ Regularly review email-related logs in these locations to catch issues early:
 
 Implement log monitoring or alerting for email delivery failures in production environments.
 
-## Additional configuration options
-
-Bitwarden supports additional [SMTP environment](https://bitwarden.com/help/environment-variables/#optional-variables/) variables. Review these options to customize email behavior according to your organization's requirements.
-
 ## Summary checklist
 
 Before deploying your Bitwarden SMTP configuration, check for the following best practices:
 
 - A Port configured for email submission (such as port 587)
 - TLS encryption enabled
-- Strong, unique SMTP credentials configured
 - Professional reply-to address set
 - Connectivity tested from API container
 - All containers show as healthy
@@ -43705,12 +45629,14 @@ Enterprise teams can build custom roles tailored to their needs, ideal for least
 By default, custom roles include the same permissions as the **user** member role. When assigning a custom role to a new or existing member, check the additional permissions you want to grant:
 
 - Access event logs
+
+ - This permission gives the member access to [events logs](https://bitwarden.com/help/event-logs/) and [Privileged Controls audit logs](https://bitwarden.com/help/privileged-controls-audit-log/).
 - Access import/export
 
  - This permission implicitly provides the custom role member read access to all vault items in order to facilitate exporting, however the member will not automatically be able to view all vault items from within Bitwarden.
 - Access reports
 
- - This permission implicitly provides the custom role member read access to all vault items in order to facilitate report generation, however the member will not automatically be able to view all vault items from within Bitwarden.
+ - This permission implicitly provides the custom role member read access to all vault items in order to facilitate [report](https://bitwarden.com/help/reports/) generation, however the member will not automatically be able to view all vault items from within Bitwarden. This also lets the member use [Access Intelligence](https://bitwarden.com/help/access-intelligence/).
 - Manage all shared folders
 
  - This includes the ability to create, edit, and delete any shared folder.
@@ -43724,7 +45650,13 @@ By default, custom roles include the same permissions as the **user** member rol
 
  - This permission allows the member to change [permissions](https://bitwarden.com/help/shared-folder-permissions/) for any shared folder, which could be used to provide provide full access to vault items to a member who is not intended to have that level of access.
  - This permission allows the member to [assign access to an un-managed shared folder](https://bitwarden.com/help/assign-users-to-collections/#assign-access-to-un-managed-collections/), for example when a managing member leaves the organization.
+- Manage access rules
+
+ - This permission allows the member to create, edit, and delete [access rules](https://bitwarden.com/help/access-rules/) for the organization's shared folders. It's only available if your organization has [Privileged Controls](https://bitwarden.com/help/about-privileged-controls/).
 - Manage groups
+- Manage rotation
+
+ - This permission allows the member to set up and manage [password rotation](https://bitwarden.com/help/password-rotation/), including access connectors, target systems, and managed credentials. It's only available if your organization has [Privileged Controls](https://bitwarden.com/help/about-privileged-controls/).
 - Manage SSO
 - Manage [policies](https://bitwarden.com/help/policies/)
 - Manage users

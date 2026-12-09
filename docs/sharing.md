@@ -6,17 +6,15 @@ URL: https://bitwarden.com/help/sharing/
 
 Bitwarden provides two methods for sharing a vault item: add it to a shared folder to give members ongoing access, or create a link that gives anyone temporary access to a copy of the item's contents. This article covers both methods so you can choose which option will best meet the recipient's needs.
 
-- Share with[ shared folders](https://bitwarden.com/help/sharing/#organization-sharing/) to allow members of a shared vault ongoing access to an item through shared permissions.
+- Share with [shared folders](https://bitwarden.com/help/sharing/#using-shared-folders/) to give members of a shared vault access to the original item, controlled by each shared folder's settings.
 - Share [via link](https://bitwarden.com/help/sharing/#share-via-link/) to create a Send containing a copy of a vault item. Recipients can view the copy until the link expires, but they can't access or change the original item. Share via link is available on the browser extension, desktop app, and web app.
 
 ## Using shared folders
 
-Using Shared folders requires membership in an [shared vault](https://bitwarden.com/help/about-organizations/). Sharing an item means two things:
+To share items with shared folders, you need to be a member of a [shared vault](https://bitwarden.com/help/about-organizations/). Sharing an item can involve two changes:
 
-- Adding the item to an [shared vault](https://bitwarden.com/help/about-organizations/). This transfers ownership of the item to the vault you're sharing it with.
-- Adding the item to one or more [shared folders](https://bitwarden.com/help/about-shared-folders/). The **Access** settings set on those shared folders determine who will have access to it.
-
-Using shared folders requires membership in a shared vault.
+- Adding the item to a [shared vault](https://bitwarden.com/help/about-organizations/). This transfers ownership of the item to the vault you're sharing it with.
+- Adding the item to one or more [shared folders](https://bitwarden.com/help/about-shared-folders/). The **Access** settings on a shared folder determine who can see the item. If a shared folder has a [Privileged Controls access rule](https://bitwarden.com/help/access-rules/), members must also [request access](https://bitwarden.com/help/request-privileged-access/) before they can use its credentials.
 
 ### Share new items
 
@@ -193,14 +191,14 @@ To stop sharing an item, you need the [Manage](https://bitwarden.com/help/shared
 3. **Save** the cloned item.
 4. Delete the original item by using the ⋮ options menu for the item and selecting **Delete**.
 
-Note that in some cases moving the item to a shared folder with higher access control restrictions, or to a shared folder that only you have access to, can be more effective than outright removing it from the organization.
+If the item is in a shared folder with a [Privileged Controls access rule](https://bitwarden.com/help/access-rules/), you'll need to request and start access before you clone or delete it. You can't clone or delete a privileged item without an active access session.
 
-## Share via link
+[Embedded content]## Share via link
 
 Use **Share via link** to give someone temporary access to a copy of a vault item, while the original item remains in your vault. Share via link creates a [Send](https://bitwarden.com/help/about-send/) containing the item's contents, which you can share through any channel. Share via link is available for [premium users](https://bitwarden.com/help/password-manager-plans/) or members of a paid organization (Families, Teams, or Enterprise). Additionally, organization admins can configure access to this feature using the [Manage Send and share policy](https://bitwarden.com/help/policies/#manage-send-and-share/). 
 
 > [!NOTE] Items you can't share via link
-> **Share via link** is not available for SSH keys or for items in your archive or trash. To share an archived or deleted item, unarchive it or restore it from the trash first. Additionally, attachments and passkeys are not included in the shared item. To share an item in one or more shared folder, you need edit permission for at least one of them.
+> **Share via link** isn't available for SSH keys, [privileged items](https://bitwarden.com/help/access-rules/), or items in your archive or trash. To share an archived or deleted item, unarchive it or restore it from the trash first. Attachments and passkeys aren't included in the shared item. To share an item in one or more shared folders, you need edit permission for at least one of them.
 
 To share a vault item with one or more people who do not need ongoing access to a shared folder:
 
@@ -228,7 +226,7 @@ After you create a link, you can edit it to change its settings or add options:
 1. Navigate to the **Send** page and select the shared vault item.
 2. Select **Edit:**
 
-![Edit share item](https://bitwarden.com/assets/600zyY8mC5Y6lqFJzIadlR/af588e39dba699d5882a3b8935b59765/2026-10-09_15-31-53.png)
+![Edit share item](https://bitwarden.com/assets/600zyY8mC5Y6lqFJzIadlR/b832c5f1a7a0695539ee078178520de3/edit_share_item.png)
 *Edit share item*
 
 When editing a vault item share, you may configure additional settings for the share link:

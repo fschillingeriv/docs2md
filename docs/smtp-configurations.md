@@ -4,45 +4,31 @@ URL: https://bitwarden.com/help/smtp-configurations/
 
 # SMTP Configurations
 
-This guide covers SMTP (simple mail transfer protocol) setup and common configuration issues for Bitwarden self-hosted servers. SMTP is handled across the `api`, `identity`, `admin`, and `notifications` containers. All settings are configured in `global.override.env`.
+This guide covers SMTP (simple mail transfer protocol) setup and common configuration issues for Bitwarden self-hosted servers. SMTP is handled across the `api`, `identity`, `admin`, and `notifications` containers. All settings are configured in `global.override.env`. For more information, refer to the [environment variables reference document](https://bitwarden.com/help/environment-variables/).
 
 > [!NOTE] SMTP required in self-host deployments
 > SMTP is required in self-hosted deployments, as it is necessary for sending [emails from Bitwarden](https://bitwarden.com/help/list-of-emails/) and facilitating [system administrator portal](https://bitwarden.com/help/system-administrator-portal/) access.
 
-## Configuration location
+## Best practices
 
-Manage and update your SMTP settings by accessing the `global.override.env` file.
-
-## SMTP setup best practices
-
-### Use port 587 for email submission
-
-Port 587 is the default mail submission port. This port is the industry standard for mail submission, works with TLS encryption and follows IETF guidelines.
+### Port recommendations
 
 > [!NOTE] Bitwarden port configuation 
 > Always configure Bitwarden to use port 587 unless you have specific technical requirements and explicit approval from your hosting provider.
 
-### Avoid port 25 for application email
+- **Use port 587**: Port 587 is the default mail submission port. This port is the industry standard for mail submission, works with TLS encryption and follows IETF guidelines.
+- **Avoid port 25**: Port 25 should not be used for Bitwarden email configuration and is not suitable for application level email submission. This port is intended for server-to-server SMTP relaying only, and commonly blocked by residential ISPs and cloud hosting providers.
 
-Port 25 should not be used for Bitwarden email configuration and is not suitable for application level email submission. This port is intended for server-to-server SMTP relaying only, and commonly blocked by residential ISPs and cloud hosting providers. 
+### Security recommendations
 
-## Security configuration best practices
-
-### Enable TLS encryption
-
-Always use TLS encryption to protect email contents and credentials:
+- **Enable TLS encryption**: Always use TLS encryption to protect email contents and credentials. Port 587 uses TLS by default through `startTls`, so if you're using 587 set `ssl=false`:
 
 ```bash
 globalSettings__mail__smtp__port=587
 globalSettings__mail__smtp__ssl=false
 globalSettings__mail__smtp__startTls=true
 ```
-
-Port 587 uses TLS by default through `startTls`. Set `ssl=false` when using `startTls`.
-
-### Certificate handling
-
-For production environments, ensure your SMTP server has a valid and trusted SSL/TLS certificate. For troubleshooting, development, or testing environments with self-signed certificates, you can use:
+- Ensure your SMTP server has a **valid and trusted SSL/TLS certificate**. For troubleshooting, development, or testing environments with self-signed certificates, you can use the following to explicitly trust the presented certificate, but it's not recommended in production: 
 
 ```bash
 globalSettings__mail__smtp__trustServer=true
@@ -50,8 +36,6 @@ globalSettings__mail__smtp__trustServer=true
 
 > [!NOTE] In production always use validated certificates
 > Only use `trustServer=true` in controlled development environments. For production systems, always use properly validated certificates to prevent man-in-the-middle attacks.
-
-### Validate a server certificate
 
 To configure Bitwarden to validate your server certificate:
 
@@ -80,13 +64,13 @@ rawManifests:
  postInstall:
 ```
 
-## Recommended configurations
+## Common configurations
 
-The section demonstrates common SMTP configurations to reference when setting up a self-hosted environment.
+The section demonstrates common SMTP configurations to reference when setting up a self-hosted environment. Bitwarden offers three authentication methods for SMTP, which you can learn more about in the [environment variables reference document](https://bitwarden.com/help/environment-variables/).
 
-### Standard enterprise SMTP configuration
+### Basic auth example
 
-The following is an example of a standard SMTP configuration:
+The following is an example of a standard basic auth configuration:
 
 ```bash
 globalSettings__mail__replyToEmail=no-reply@yourdomain.com
@@ -98,22 +82,28 @@ globalSettings__mail__smtp__username=bitwarden@yourdomain.com
 globalSettings__mail__smtp__password=your-secure-password
 ```
 
-### Example Office 365 configuration
+### Microsoft 365 OAuth example
 
-For organizations using Microsoft Office 365:
+> [!WARNING] MS365 OAuth for SMTP
+> At the end of December 2026, Microsoft will **automatically disable SMTP basic auth for existing tenants**. Migrating your configuration to OAuth prior to this event is recommended, however until the second half of 2027 existing tenants will be able to [temporarily re-activate basic auth](https://learn.microsoft.com/en-us/exchange/clients-and-mobile-in-exchange-online/authenticated-client-smtp-submission) to ensure continuity. New tenants created after December 2026 **must** use OAuth.
+
+The following is an example of an OAuth configuration for customers using Microsoft 365:
 
 ```bash
-globalSettings__mail__replyToEmail=bitwarden@yourdomain.com
+globalSettings__mail__replyToEmail=no-reply@yourdomain.com
 globalSettings__mail__smtp__host=smtp.office365.com
 globalSettings__mail__smtp__port=587
 globalSettings__mail__smtp__ssl=false
-globalSettings__mail__smtp__username=bitwarden@yourdomain.com
-globalSettings__mail__smtp__password=your-secure-password
+globalSettings__mail__smtp__authType=MicrosoftOAuth
+globalSettings__mail__smtp__tenantId=xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx
+globalSettings__mail__smtp__clientId=xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx
+globalSettings__mail__smtp__clientSecret=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+globalSettings__mail__smtp__outboundMailbox=no-reply@yourdomain.com
 ```
 
-Microsoft recommends using a dedicated service account rather than a personal mailbox. Refer to Microsoft's documentation for [configuring multifunction devices](https://learn.microsoft.com/en-us/exchange/mail-flow-best-practices/how-to-set-up-a-multifunction-device-or-application-to-send-email-using-microsoft-365-or-office-365) or applications for detailed setup guidance.
+## More information
 
-### Apply configuration changes
+### Applying changes
 
 Configuration changes require a full server restart to take effect. Apply your configuration changes to `global.override.env` and then perform a restart to apply your changes:
 
@@ -124,7 +114,7 @@ Configuration changes require a full server restart to take effect. Apply your c
 > [!NOTE] Always compelte stop and start cycle
 > Only restarting individual containers will not apply configuration changes.
 
-### Verify container health
+### Verifying container health
 
 Before deploying to production, always verify that all containers are healthy:
 
@@ -132,7 +122,7 @@ Before deploying to production, always verify that all containers are healthy:
 docker ps
 ```
 
-### Test SMTP connectivity
+### Testing connectivity
 
 Before going live, test SMTP connectivity from within the API container to ensure network paths are clear and authentication works correctly.
 
@@ -156,7 +146,7 @@ telnet <smtp_server> 587
 
 A successful connection confirms that network connectivity and firewall rules are properly configured.
 
-### Monitor email logs
+### Monitoring logs
 
 Regularly review email-related logs in these locations to catch issues early:
 
@@ -167,17 +157,12 @@ Regularly review email-related logs in these locations to catch issues early:
 
 Implement log monitoring or alerting for email delivery failures in production environments.
 
-## Additional configuration options
-
-Bitwarden supports additional [SMTP environment](https://bitwarden.com/help/environment-variables/#optional-variables/) variables. Review these options to customize email behavior according to your organization's requirements.
-
 ## Summary checklist
 
 Before deploying your Bitwarden SMTP configuration, check for the following best practices:
 
 - A Port configured for email submission (such as port 587)
 - TLS encryption enabled
-- Strong, unique SMTP credentials configured
 - Professional reply-to address set
 - Connectivity tested from API container
 - All containers show as healthy
