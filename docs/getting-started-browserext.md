@@ -7,7 +7,7 @@ URL: https://bitwarden.com/help/getting-started-browserext/
 Bitwarden browser extensions integrate password management directly into your favorite browser. Download a Bitwarden browser extension from your browser's marketplace or app store, or from the [Bitwarden Downloads](https://bitwarden.com/download/) page.
 
 > [!TIP] Safari Extension
-> The Safari browser extension is packaged with the desktop app, available for download from the macOS App Store. [Learn more](https://bitwarden.com/help/install-safari-app-extension/).
+> The Safari browser extension is packaged with the desktop app, available for download from the macOS App Store, from the [Bitwarden downloads page](https://bitwarden.com/download/), and through Homebrew. [Learn more](https://bitwarden.com/help/install-safari-app-extension/).
 
 ## First steps
 
@@ -98,9 +98,6 @@ Once you have opened the account switching menu, select + **Add account**:
 *Add an account on browser extension*
 
 Once you log in to your second account, you can quickly swap between them from the same menu, which will also show the current status of each account's vault (*locked or unlocked*). If you log out of one of these accounts, it will be removed from this list. 
-
-> [!NOTE] Account switching not available on Safari
-> Account switching on the browser extension is not available on Safari at this time.
 
 ## Next steps
 

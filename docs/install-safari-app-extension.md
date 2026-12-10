@@ -4,12 +4,7 @@ URL: https://bitwarden.com/help/install-safari-app-extension/
 
 # Bitwarden Safari Web Extension
 
-Bitwarden's Safari web extension is a port of the prior app extension designed for use with [Safari 14](https://developer.apple.com/documentation/safariservices/safari_web_extensions/converting_a_safari_app_extension_to_a_safari_web_extension?language=objc) and newer. The Safari web extension is packaged with the Bitwarden desktop app available on the app store, so you don't need to download it separately.
-
-> [!NOTE] Mac OS Safari app
-> Due to changes by Apple, Safari limits web extension use to **only those obtained through Mac App Store downloads**. As of the [2021-03-11 Release](https://bitwarden.com/help/releasenotes/), users will not be able to use a Bitwarden Safari extension obtained through a `.dmg` installation from [bitwarden.com/download](https://bitwarden.com/download/) or any other non-App Store source.
-> 
-> **If you are using a Safari version prior to 14**, you can continue using a `.dmg` installation, which can be downloaded from [bitwarden.com/download](https://bitwarden.com/download/) by clicking **more desktop installation options >**. Keeping the `.dmg` outside of the Applications folder should allow you to simultaneously use both an older Safari extension and the latest desktop app.
+Bitwarden's Safari web extension is a port of the prior app extension designed for use with [Safari 14](https://developer.apple.com/documentation/safariservices/safari_web_extensions/converting_a_safari_app_extension_to_a_safari_web_extension?language=objc) and newer. The Safari web extension is packaged with the Bitwarden desktop app available on the app store, from the [Bitwarden Downloads page](https://bitwarden.com/download/), or through Homebrew, so you don't need to download it separately.
 
 The Safari web extension has full feature parity to the prior app extension. For developer detail on the difference between Safari web extensions and app extensions, click [here](https://developer.apple.com/documentation/safariservices/safari_web_extensions/converting_a_safari_app_extension_to_a_safari_web_extension?language=objc).
 
