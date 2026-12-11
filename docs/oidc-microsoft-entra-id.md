@@ -86,7 +86,10 @@ If your SSO configuration requires custom claim types, additional steps are requ
 2. Select + **Add optional claim** and create a new optional claim with a selected value.
 
 ![Microsoft Entra ID custom claim](https://bitwarden.com/assets/2qFhIkcJvFpLLKyNEEJN5c/1e5477a6fe8cac0760eaa3897f0c208a/optional_claim_Entra.png)
-3. On the Bitwarden SSO configuration screen, enter the fully qualified path for a custom claim field in the corresponding **custom claim types** field. For example: `https://schemas.xmlsoap.org/ws/2005/05/identity/claims/upn`.
+3. On the Bitwarden SSO configuration screen, enter the fully qualified path for a custom claim field in the corresponding **custom claim types** field. For example: `http://schemas.xmlsoap.org/ws/2005/05/identity/claims/upn` for a principal name, or `http://schemas.microsoft.com/identity/claims/objectidentifier` in **Additional****/****Custom User ID Claim Types** to identify users by their Entra object ID.
+
+> [!NOTE] Additional custom claim types
+> .NET renames some short claim names to their full URI form. For example, `upn` becomes `http://schemas.xmlsoap.org/ws/2005/05/identity/claims/upn`, and `oid` becomes `http://schemas.microsoft.com/identity/claims/objectidentifier`. Enter the full URI for these claims.
 4. Select **Save** once you have completed the configuration.
 
 ## Test the configuration
