@@ -45,7 +45,7 @@ Bitwarden believes source code transparency is an absolute requirement for secur
 
 ## 2026.11.2
 
-(The listed release number is for the Bitwarden Server. Other version numbers released in this cycle include Web 2026.11.1, Browser Extension 2026.11.1, Desktop 2026.11.1, Mobile 2026.11.1, and CLI 2026.11.2)
+(The listed release number is for the Bitwarden Server. Other version numbers released in this cycle include Web 2026.11.1, Browser Extension 2026.11.1, Desktop 2026.11.1, Mobile 2026.12.0, and CLI 2026.11.2)
 
 #### Password Manager
 
