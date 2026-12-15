@@ -13,15 +13,6 @@ This hasn't always been the case, though. Prior to May 2022, clients and server 
 > [!NOTE] Deprecating Versions
 > When Bitwarden drops support of a version, the entire release and all previous versions will also no longer be supported.
 
-## Self-hosted server version
-
-To find your self-hosted server's version, log in to the [System Administrator Portal](https://bitwarden.com/help/system-administrator-portal/). **Server**and **Web**versions will be listed on the dashboard. If the **Installed**versions don't match the **Latest** versions, [update your server](https://bitwarden.com/help/updating-on-premise/):
-
-![Self-hosted server version](https://bitwarden.com/assets/2CakVlacGDcaICXzgQEBH6/c474a0bcc99fc4f739cd3766387263a7/Screen_Shot_2022-09-30_at_9.25.41_AM.png)
-*Self-hosted server version*
-
-You can also check the `bitwarden.sh`/`bitwarden.ps1` file to see which versions are installed. Running `updateself` will update these if newer versions are available, and running` update` will update Bitwarden containers based on what's listed in the `.sh`/`.ps1` file.
-
 ## Client version
 
 To get a client application's version:
@@ -57,3 +48,14 @@ To print the current version to the console run the following command:
 ```
 bw -v
 ```
+
+## Self-hosted server version
+
+To find your self-hosted server's version, log in to the [System Administrator Portal](https://bitwarden.com/help/system-administrator-portal/). **Server**and **Web**versions will be listed on the dashboard. If the **Installed**versions don't match the **Latest** versions, [update your server](https://bitwarden.com/help/updating-on-premise/):
+
+![Self-hosted server version](https://bitwarden.com/assets/2CakVlacGDcaICXzgQEBH6/c474a0bcc99fc4f739cd3766387263a7/Screen_Shot_2022-09-30_at_9.25.41_AM.png)
+*Self-hosted server version*
+
+You can also check the `bitwarden.sh`/`bitwarden.ps1` file to see which versions are installed. Running `updateself` will update these if newer versions are available, and running` update` will update Bitwarden containers based on what's listed in the `.sh`/`.ps1` file.
+
+##

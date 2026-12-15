@@ -7,7 +7,7 @@ URL: https://bitwarden.com/help/synchronized-unlock/
 Synchronized unlock connects the lock state of the Bitwarden web app, browser extension, and desktop app on the same device. When you lock or unlock one connected app, the others will lock or unlock too.
 
 > [!NOTE] Sync unlock version requirement
-> Synchronized unlock requires version 2026.11.0 or later of the browser extension, desktop app, and web app.
+> Synchronized unlock requires version 2026.11.1 or later of the browser extension, desktop app, and web app.
 
 ## Activate synchronized unlock
 
