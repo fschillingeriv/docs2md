@@ -12558,22 +12558,22 @@ If your organization has already been created, ask the other member of your orga
 
 ### Get to know the Admin Console (2 min)
 
-Once created, you'll land in the Admin Console, which is the central hub for all things sharing and organization administration. As the organization owner, you'll be able to see your **Vault**items and [collections](https://bitwarden.com/help/getting-started-organizations/#get-to-know-collections/), to manage **Members**, and configure other organization **Settings**:
+Once created, you'll land in the Admin Console, which is the central hub for all things sharing and organization administration. As the organization owner, you'll be able to see your **Vault**items and [Shared folders](https://bitwarden.com/help/getting-started-organizations/#get-to-know-collections/), to manage **Members**, and configure other organization **Settings**:
 
 ![Admin Console in dropdown](https://bitwarden.com/assets/hzBuypc5ISzqC3jUmYbea/b9cc66b907935cc98349964d1d22105f/Admin_Console.png)
 
-### Managing vault items and collections (3 min)
+### Managing vault items and Shared folders (3 min)
 
-As an owner or admin, you might be responsible for managing access to **vault items**, like shared credentials, for your organization. You can create directly from the web app and assign them to collections in order to share them: 
+As an owner or admin, you might be responsible for managing access to **vault items**, like shared credentials, for your organization. You can create items directly from the web app and assign them to one or more Shared folders in order to share: 
 
 ![Assign to shared folders in bulk](https://bitwarden.com/assets/1u6EPNgAlCnvC9DcmUIosQ/dc20796df6350c58c981e7da60bf0268/Assign_to_Shared_folder.png)
 
-Speaking of [**collections**](https://bitwarden.com/help/about-shared-folders/), they're an important construct for grouping together related logins, notes, cards, and identities for secure sharing with your organization:
+Speaking of [**Shared folders**](https://bitwarden.com/help/about-shared-folders/), they're an important construct for grouping together related logins, notes, cards, and identities for secure sharing with your organization:
 
-- Organizations can define access to collections, allowing users to access only the items they need.
-- Items stored in an organization's collections(s) do not belong to any individual user, but rather to the organization.
-- Organization-owned items **must** be included in at least one collection.
-- As a free organization, you can have up to two collections.
+- Organizations can define access to Shared folders, allowing users to access only the items they need.
+- Items stored in an organization's Shared folders do not belong to any individual user, but rather to the organization.
+- Organization-owned items **must** be included in at least one Shared folder.
+- As a free organization, you can have up to two Shared folders.
 
 > [!TIP] Items can also be imported
 > Data can also be imported directly to your organization! Learn how [here](https://bitwarden.com/help/import-to-org/#import-to-your-organization/).
@@ -18622,13 +18622,16 @@ URL: https://bitwarden.com/help/fill-assist/
 ---
 # Fill Assist
 
-Fill assist **improves autofill accuracy on a Bitwarden-curated selection of websites**, those known to widely cause autofill issues for users, by providing human-written and reviewed instructions that your browser extension can use to determine how to autofill credentials.
+Fill assist **improves autofill accuracy on a Bitwarden-curated selection of websites**, those known to widely cause autofill issues for users, by providing human-written and reviewed instructions that Bitwarden can use to determine how to autofill credentials.
 
-Often, websites cause autofill issues because they deviate from a widely-adopted set of norms found in the code for login or account creation forms. Fill assist solves this problem by allowing Bitwarden to identify sites that behave differently and create custom instructions for how browser extensions should autofill on those sites.
+Often, websites cause autofill issues because they deviate from a widely-adopted set of norms found in the code for login or account creation forms. Fill assist solves this problem by allowing Bitwarden to identify sites that behave differently and create custom instructions for how Bitwarden should autofill on those sites.
 
 ## Turn on fill assist
 
-Fill assist can be turned on for Bitwarden browser extensions from the **Settings** → **Autofill** menu and is available for all users on version 2026.6.0 or later. 
+Fill assist can be turned on from the **Settings** → **Autofill** menu in the following Bitwarden apps:
+
+- Browser extension
+- Mobile app
 
 > [!NOTE] Fill assist, keep reading for more details.
 > No further action is required! Once turned on, you should observe better autofill performance on sites included in the curated list. The rest of the article covers more detail about how fill assist works.
@@ -18643,13 +18646,13 @@ Powered by the [Map the Web](https://github.com/bitwarden/map-the-web/) project,
 
 - **Supported sites**: Fill assist only steps in when the site you're browsing is included in the maps; typically, these are websites that are broadly reported to cause autofill issues for Bitwarden users.
 - **Organization-supplied rules**: Optionally, organizations can replace the Bitwarden-curated maps with their own [custom maps](https://bitwarden.com/help/custom-fill-assist-rules/) to expand coverage to the websites and applications that members use most often.
-- **Substituting for default logic**: When autofilling on one of those supported sites, fill assist instructs browser extensions to ignore the typical heuristics, including user-created [custom fields](https://bitwarden.com/help/custom-fields/), that they look in favor of a more targeted alternative. If the site's instructions no longer match the page, the browser extension will fall back to its default autofill logic.
+- **Substituting for default logic**: When autofilling on one of those supported sites, fill assist instructs Bitwarden to ignore the typical heuristics, including user-created [custom fields](https://bitwarden.com/help/custom-fields/), that they look in favor of a more targeted alternative. If the site's instructions no longer match the page, Bitwarden will fall back to its default autofill logic.
 - **Human-written instructions**: Fill assist uses a map of CSS selectors, that has been written and reviewed by humans, to describe where Bitwarden should autofill which credentials on a fill assisted site.
 
-Those maps are retrieved by your browser extension client on every sync or every 6 hours in order to keep up-to-date with the latest fill assist instructions. As a result, there are two key things to note:
+Those maps are retrieved by your Bitwarden app on every sync or every 6 hours in order to keep up-to-date with the latest fill assist instructions. As a result, there are two key things to note:
 
-- **Data privacy**: Once retrieved, your browser extension stores this file locally so that **no data needs to be or is sent to Bitwarden** when an autofill action uses a fill assist.
-- **Independent of client release**: Because the browser extension recurrently retrieves the latest map, you won't need to wait for a client release in order for a new or updated instruction to take effect.
+- **Data privacy**: Once retrieved, your Bitwarden app stores this file locally so that **no data needs to be or is sent to Bitwarden** when an autofill action uses a fill assist.
+- **Independent of client release**: Because your Bitwarden app recurrently retrieves the latest map, you won't need to wait for a client release in order for a new or updated instruction to take effect.
 
 ### Report an issue
 
@@ -24039,7 +24042,7 @@ This article will walk you through the procedure to install and deploy Bitwarden
 | Processor | x64, 1.4GHz | x64, 2GHz dual core |
 | Memory | 2GB RAM | 4GB RAM |
 | Storage | 12GB | 25GB |
-| Docker Version | Engine 26+ and Compose`ª` | Engine 26+ and Compose`ª` |
+| Docker Version | Engine 29+ and Compose`ª` | Engine 29+ and Compose`ª` |
 
 `ª` - Docker Compose is automatically installed as a plugin when you download Docker Engine.
 
@@ -24282,7 +24285,7 @@ This article will walk you through the procedure to manually install and deploy 
 | Processor | x64, 1.4GHz | x64, 2GHz dual core |
 | Memory | 2GB RAM | 4GB RAM |
 | Storage | 12GB | 25GB |
-| Docker Version | Engine 26+ and Compose`ª` | Engine 26+ and Compose`ª` |
+| Docker Version | Engine 29+ and Compose`ª` | Engine 29+ and Compose`ª` |
 
 `ª` - Docker Compose is automatically installed as a plugin when you download Docker Engine. [Download Docker Engine for Linux](https://docs.docker.com/engine/install/#supported-platforms).
 
@@ -33173,8 +33176,11 @@ You can set user types when you [invite](https://bitwarden.com/help/provider-use
 
 | **Role** | **Description** |
 |------|------|
-| Service user | Service users can access and manage all [client](https://bitwarden.com/help/client-orgs/), including: - Create or delete collections - Assign users and user groups to collections - Assign users to user groups - Create or delete user groups - Invite and confirm new users - Manage enterprise policies - View event logs - Manage password reset - Add or remove seats from a client, as long as they're within the [total seats available to the provider](https://bitwarden.com/help/provider-billing/#about-provider-billing/) |
+| Service user | Service users can access and manage all [client](https://bitwarden.com/help/client-orgs/), including: - Create or delete Shared folders - Assign users and user groups to Shared folders - Assign users to user groups - Create or delete user groups - Invite and confirm new users - Manage enterprise policies - View event logs - Manage password reset - [Import](https://bitwarden.com/help/import-to-shared-vault/) data into a shared vault - Configure organization settings, including [SSO](https://bitwarden.com/help/about-sso/), [Duo Two-Step Login](https://bitwarden.com/help/setup-two-step-login-duo/), and [Claimed domains](https://bitwarden.com/help/claimed-domains/). - Access the client organization's API key for use with the Bitwarden Public API. - Add or remove seats from a client, as long as they're within the [total seats available to the provider](https://bitwarden.com/help/provider-billing/#about-provider-billing/) |
 | Provider admin | Provider admins manage all aspects of the provider and all client organizations. Provider admins can do all of the above, plus: - Create new clients - Invite and confirm new service users and provider admins - View provider event logs - Edit provider settings - Manage billing, subscription, and [total seats available to the provider](https://bitwarden.com/help/provider-billing/#about-provider-billing/) |
+
+> [!NOTE] Providers cannot export or access hidden ciphers
+> Service users and provider admins cannot [export](https://bitwarden.com/help/export-shared-vaults/) a client organization's shared vault or view items in the shared vault.
 ---
 URL: https://bitwarden.com/help/providers-faqs/
 ---

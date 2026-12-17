@@ -13,7 +13,7 @@ This article will walk you through the procedure to install and deploy Bitwarden
 | Processor | x64, 1.4GHz | x64, 2GHz dual core |
 | Memory | 2GB RAM | 4GB RAM |
 | Storage | 12GB | 25GB |
-| Docker Version | Engine 26+ and Compose`ª` | Engine 26+ and Compose`ª` |
+| Docker Version | Engine 29+ and Compose`ª` | Engine 29+ and Compose`ª` |
 
 `ª` - Docker Compose is automatically installed as a plugin when you download Docker Engine.
 

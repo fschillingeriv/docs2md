@@ -33,22 +33,22 @@ If your organization has already been created, ask the other member of your orga
 
 ### Get to know the Admin Console (2 min)
 
-Once created, you'll land in the Admin Console, which is the central hub for all things sharing and organization administration. As the organization owner, you'll be able to see your **Vault**items and [collections](https://bitwarden.com/help/getting-started-organizations/#get-to-know-collections/), to manage **Members**, and configure other organization **Settings**:
+Once created, you'll land in the Admin Console, which is the central hub for all things sharing and organization administration. As the organization owner, you'll be able to see your **Vault**items and [Shared folders](https://bitwarden.com/help/getting-started-organizations/#get-to-know-collections/), to manage **Members**, and configure other organization **Settings**:
 
 ![Admin Console in dropdown](https://bitwarden.com/assets/hzBuypc5ISzqC3jUmYbea/b9cc66b907935cc98349964d1d22105f/Admin_Console.png)
 
-### Managing vault items and collections (3 min)
+### Managing vault items and Shared folders (3 min)
 
-As an owner or admin, you might be responsible for managing access to **vault items**, like shared credentials, for your organization. You can create directly from the web app and assign them to collections in order to share them: 
+As an owner or admin, you might be responsible for managing access to **vault items**, like shared credentials, for your organization. You can create items directly from the web app and assign them to one or more Shared folders in order to share: 
 
 ![Assign to shared folders in bulk](https://bitwarden.com/assets/1u6EPNgAlCnvC9DcmUIosQ/dc20796df6350c58c981e7da60bf0268/Assign_to_Shared_folder.png)
 
-Speaking of [**collections**](https://bitwarden.com/help/about-shared-folders/), they're an important construct for grouping together related logins, notes, cards, and identities for secure sharing with your organization:
+Speaking of [**Shared folders**](https://bitwarden.com/help/about-shared-folders/), they're an important construct for grouping together related logins, notes, cards, and identities for secure sharing with your organization:
 
-- Organizations can define access to collections, allowing users to access only the items they need.
-- Items stored in an organization's collections(s) do not belong to any individual user, but rather to the organization.
-- Organization-owned items **must** be included in at least one collection.
-- As a free organization, you can have up to two collections.
+- Organizations can define access to Shared folders, allowing users to access only the items they need.
+- Items stored in an organization's Shared folders do not belong to any individual user, but rather to the organization.
+- Organization-owned items **must** be included in at least one Shared folder.
+- As a free organization, you can have up to two Shared folders.
 
 > [!TIP] Items can also be imported
 > Data can also be imported directly to your organization! Learn how [here](https://bitwarden.com/help/import-to-org/#import-to-your-organization/).
