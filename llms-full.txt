@@ -33696,7 +33696,6 @@ Bitwarden believes source code transparency is an absolute requirement for secur
 
 #### Password Manager
 
-- ⭐ **Synchronize unlock between apps**: Bitwarden web apps, browser extensions, and desktop apps can now [synchronize their lock and unlock state](https://bitwarden.com/help/synchronized-unlock/) when running on the same device.
 - ⭐ **Support for basic auth autofill**: Browser extensions now support autofill for basic auth prompts. This feature must be [turned on on a per-item basis](https://bitwarden.com/help/basic-auth-autofill/).
 - **DuckDuckGo browser extension**: The Bitwarden browser extension is now available in DuckDuckGo for Windows and macOS. It replaces the desktop app integration on macOS, so the **Allow DuckDuckGo browser integration** setting has been removed. Learn more from [DuckDuckGo](https://duckduckgo.com/duckduckgo-help-pages/passwords-autofill/adding-third-party-extensions), or get started with the [browser extension](https://bitwarden.com/help/getting-started-browserext/).
 - **SSO support for 1Password direct import**: The [Direct Importer option for 1Password](https://bitwarden.com/help/import-from-1password/#import-directly-from-1password/) now support authentication with SSO on desktop apps and browser extensions.
