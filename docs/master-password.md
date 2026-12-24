@@ -31,13 +31,14 @@ In the web app:
 ![Master password settings](https://bitwarden.com/assets/2Svv0PwlH9i7SSK73dlv9A/75702ba4cc9902baa61c0914167c28de/2026-11-11_16-04-24.png)
 *Master password settings*
 3. Enter your **Current master password**.
-4. Enter and confirm your **New master password**.
-5. (Optional) Enter a **Master password hint** that will help you recall your password. When requested, the hint is sent to the account holder's email.
-6. (Optional) If you want to check your master password through [HIBP](https://haveibeenpwned.com/) before submitting it, check **Check known data breaches for the password** to run the [Data Breach report](https://bitwarden.com/help/reports/#data-breach-individual-vaults-only/). This will send a hash of your master password to HIBP and compare it to stored exposed hashes. Your master password itself is never exposed by Bitwarden.
+4. Enter your **New master password**.
+5. Enter it again in **Confirm new master password**.
+6. (Optional) Enter a **Master password hint** that will help you recall your password. When requested, the hint is sent to the account holder's email.
+7. (Optional) If you want to check your master password through [HIBP](https://haveibeenpwned.com/) before submitting it, check **Check known data breaches for the password** to run the [Data Breach report](https://bitwarden.com/help/reports/#data-breach-individual-vaults-only/). This will send a hash of your master password to HIBP and compare it to stored exposed hashes. Your master password itself is never exposed by Bitwarden.
 
 > [!WARNING] Rotate account encryption key.
 > Don't check the **rotate account's encryption key** box unless you fully understand the ramifications and required follow-up actions. [Learn more](https://bitwarden.com/help/account-encryption-key/).
-7. Select the **Change master password** button.
+8. Select the **Change master password** button.
 
 Changing your master password will automatically log you out of the web vault session. Other logged-in apps may remain active for up to an hour, but will eventually also require you to log back in with your new master password.
 

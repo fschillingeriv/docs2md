@@ -23260,6 +23260,9 @@ This article will walk you through installing and launching [Bitwarden lite](htt
 > [!TIP] Transitioning from Unified to Lite.
 > In December, 2025 Bitwarden Unified exited beta and was renamed Bitwarden lite. If you participated in the beta, make sure that you use the new image name (`ghcr.io/bitwarden/lite`) when updating to the latest version.
 
+> [!NOTE] Update or restart the server version
+> If you first started your server before version `2026.11.3`, check whether you need to [rotate your identity certificate password](https://bitwarden.com/help/rotate-bitwarden-lite-identity-certificate-password/) after you update.
+
 ## System requirements
 
 Bitwarden lite requires:
@@ -23537,6 +23540,7 @@ Use these variables to change certificate settings:
 | BW_SSL_DH_CERT | The name of your Diffie-Hellman parameters file. The file must be located in the `/etc/bitwarden `directory within the container. Default `dh.pem`. |
 | BW_SSL_PROTOCOLS | SSL version used by NGINX. Leave empty for recommended default. [Learn more](https://wiki.mozilla.org/Security/Server_Side_TLS). |
 | BW_SSL_CIPHERS | SSL ciphersuites used by NGINX. Leave empty for recommended default. [Learn more](https://wiki.mozilla.org/Security/Server_Side_TLS). |
+| `globalSettings__identityServer__certificatePassword` | Optional. Sets the password that encrypts `/etc/bitwarden/identity.pfx`. If not set, the server generates a random password on first start and stores it in `/etc/bitwarden/identity.pfx.password`. Don't change this value without re-encrypting the certificate. [Learn more](https://bitwarden.com/help/rotate-bitwarden-lite-identity-certificate-password/). |
 
 > [!NOTE] Using existing SSL with Lite.
 > If you are using an existing SSL certificate, you will have to enable the appropriate SSL options in `settings.env`. SSL files must be stored in `/etc/bitwarden`, which can be referenced in the the `docker-compose.yml` file. These files must match the names configured in `settings.env`.
@@ -23545,16 +23549,42 @@ Use these variables to change certificate settings:
 
 #### SMTP
 
-Use these variables to setup or change an SMTP provider for your server:
+Use these variables to set up or change an SMTP provider for your server. Bitwarden supports basic authentication or OAuth. The following variables apply regardless of how your server authenticates to your SMTP server:
 
 | **Variable** | **Description** |
 |------|------|
-| globalSettings__mail__replyToEmail | Enter the reply email for your server. |
-| globalSettings__mail__smtp__host | Enter host domain for your SMTP server. |
-| globalSettings__mail__smtp__port | Enter the port number from the SMTP host. |
-| globalSettings__mail__smtp__ssl | If your SMTP host uses SSL enter `true`. Set value to `false` if your host uses TLS service. |
-| globalSettings__mail__smtp__username | Enter the SMTP username. |
-| globalSettings__mail__smtp__password | Enter the SMTP password. |
+| globalSettings__mail__replyToEmail | Email address used for invitations and other emails sent by your server, for example `no-reply@yourdomain.com`. |
+| globalSettings__mail__smtp__host | Your SMTP server hostname (recommended) or IP address. |
+| globalSettings__mail__smtp__port | The SMTP port used by the SMTP server. Port `587` is recommended. |
+| globalSettings__mail__smtp__ssl | (Boolean) Specify `true` to connect using implicit SSL/TLS, typically on port `465`. Specify `false` if your SMTP server uses STARTTLS, typically on port `587`, and set `globalSettings__mail__smtp__startTls` to `true`. |
+| globalSettings__mail__smtp__startTls | Specify `true` to force STARTTLS (Opportunistic TLS). |
+| globalSettings__mail__smtp__sslOverride | Specify `true` to use SSL (not TLS) on port 25. |
+| globalSettings__mail__smtp__trustServer | Specify `true` to explicitly trust the certificate presented by the SMTP server (**not recommended for production**). |
+| globalSettings__mail__smtp__authType | The method your server uses to authenticate to your SMTP server. Specify `Password`, `MicrosoftOAuth`, or `CustomOAuth`. |
+
+**Basic authentication**: Use the following variables for basic authentication, with a username and password, to your SMTP server. These variables are used when `authType` is `Password` or not set.
+
+| **Variable** | **Description** |
+|------|------|
+| globalSettings__mail__smtp__username | A valid username for the `smtp__host`. |
+| globalSettings__mail__smtp__password | A valid password for the `smtp__host`. |
+
+**OAuth**: Use the following variables for OAuth authentication to your SMTP server. Two options are available and chosen via the `authType` variable:
+
+- `MicrosoftOAuth`: Use this if you use Microsoft 365 for SMTP.
+- `CustomOAuth`: Use this for any other SMTP service for which you'd like to use OAuth.
+
+| **Variable** | **Description** |
+|------|------|
+| globalSettings__mail__smtp__clientId | The client ID of the application registered with your OAuth provider. |
+| globalSettings__mail__smtp__clientSecret | The client secret of the application registered with your OAuth provider. |
+| globalSettings__mail__smtp__outboundMailbox | The mailbox your server sends email as, for example `no-reply@yourdomain.com`. Your OAuth application must have permission to send as this mailbox. |
+| globalSettings__mail__smtp__tenantId | (`MicrosoftOAuth` only) Your Microsoft Entra ID directory (tenant) ID. |
+| globalSettings__mail__smtp__oAuth__tokenEndpoint | (`CustomOAuth` only) The URL of your OAuth provider's token endpoint, for example `https://auth.yourdomain.com/oauth2/token`. |
+| globalSettings__mail__smtp__oAuth__scope | (`CustomOAuth` only) The scope to request from your OAuth provider when your server requests an access token. |
+| globalSettings__mail__smtp__oAuth__grantType | The OAuth grant type. Only `client_credentials` is supported. |
+
+When `authType` is `MicrosoftOAuth` or `CustomOAuth`, your server ignores the `globalSettings__mail__smtp__username` and `globalSettings__mail__smtp__password` variables.
 
 #### Ports
 
@@ -23607,6 +23637,14 @@ services:
  image: ghcr.io/bitwarden/lite
  restart: always
  mem_limit: 200m
+```
+
+### Identity certificate messages
+
+If you receive the following warning message, follow the [certificate password rotation instructions](https://bitwarden.com/help/rotate-bitwarden-lite-identity-certificate-password/) to rotate your identity certificate password.
+
+```bash
+Warning: /etc/bitwarden/identity.pfx uses the default password from earlier Bitwarden Lite images. Rotate it.
 ```
 ---
 URL: https://bitwarden.com/help/install-and-deploy-offline-windows/
@@ -28062,13 +28100,14 @@ In the web app:
 ![Master password settings](https://bitwarden.com/assets/2Svv0PwlH9i7SSK73dlv9A/75702ba4cc9902baa61c0914167c28de/2026-11-11_16-04-24.png)
 *Master password settings*
 3. Enter your **Current master password**.
-4. Enter and confirm your **New master password**.
-5. (Optional) Enter a **Master password hint** that will help you recall your password. When requested, the hint is sent to the account holder's email.
-6. (Optional) If you want to check your master password through [HIBP](https://haveibeenpwned.com/) before submitting it, check **Check known data breaches for the password** to run the [Data Breach report](https://bitwarden.com/help/reports/#data-breach-individual-vaults-only/). This will send a hash of your master password to HIBP and compare it to stored exposed hashes. Your master password itself is never exposed by Bitwarden.
+4. Enter your **New master password**.
+5. Enter it again in **Confirm new master password**.
+6. (Optional) Enter a **Master password hint** that will help you recall your password. When requested, the hint is sent to the account holder's email.
+7. (Optional) If you want to check your master password through [HIBP](https://haveibeenpwned.com/) before submitting it, check **Check known data breaches for the password** to run the [Data Breach report](https://bitwarden.com/help/reports/#data-breach-individual-vaults-only/). This will send a hash of your master password to HIBP and compare it to stored exposed hashes. Your master password itself is never exposed by Bitwarden.
 
 > [!WARNING] Rotate account encryption key.
 > Don't check the **rotate account's encryption key** box unless you fully understand the ramifications and required follow-up actions. [Learn more](https://bitwarden.com/help/account-encryption-key/).
-7. Select the **Change master password** button.
+8. Select the **Change master password** button.
 
 Changing your master password will automatically log you out of the web vault session. Other logged-in apps may remain active for up to an hour, but will eventually also require you to log back in with your new master password.
 
@@ -36272,6 +36311,195 @@ If you use **Rotate when access ends**, a user whose access has ended may be abl
 | LDAP result code 49 | `BWAC_<target_id>_BIND_DN` or `BWAC_<target_id>_BIND_PASSWORD` is wrong, or the account couldn't sign in with its new password. |
 | LDAP result code 50 | The account is outside the OU the service account was delegated on. Check `BWAC_<target_id>_BASE_DN`. |
 | LDAP result code 53 | The generated password doesn't meet the domain's password policy. |
+---
+URL: https://bitwarden.com/help/rotate-bitwarden-lite-identity-certificate-password/
+---
+# Rotate Bitwarden Lite Identity Certificate Password
+
+This article covers a fixed vulnerability in some Bitwarden lite deployments. The issue only affects installations that meet the criteria below: 
+
+> [!NOTE] Lite cert rotation requirements
+> Rotation is **required** for deployments that meet all of the following criteria:
+> 
+> - You deployed Bitwarden lite (`ghcr.io/bitwarden/lite`), including from a cloud marketplace image.
+> - Your deployment was **first started** prior to image `2026.11.3`.
+> - You did **not** set your own `globalSettings__identityServer__certificatePassword` value in `settings.env` before the server's first start.
+> 
+> Standard Docker deployments `bitwarden.sh` and Helm deployments first installed on chart `2.0.0` or later are not affected.
+
+The Bitwarden Identity Server signs its access and refresh tokens with a `.pfx` certificate, stored at `/etc/bitwarden/identity.pfx`.
+
+Lite versions before 2026.11.3 encrypted the certificate with a fixed password, `default_cert_password`. Because the value is public and identical on every install, anyone who obtains a copy of your `identity.pfx` (for example, from a backup or a support bundle) can decrypt it and recover your token-signing private key. This key only signs login tokens and can't be used to decrypt vault data, which remains end-to-end encrypted.
+
+Versions 2026.11.3 and later generate a random password for each installation. Upgrading doesn't change the password of an existing certificate, so you must manually rotate it. Until you do, the server logs this warning every time it starts:
+
+```plain text
+Warning: /etc/bitwarden/identity.pfx uses the default password from earlier Bitwarden Lite images. Rotate it.
+```
+
+The server keeps working while it shows this warning, but you should rotate the password as soon as possible.
+
+## Rotate your certificate password
+
+To confirm whether you're affected, run:
+
+```plain text
+docker compose exec bitwarden sh -c '
+ for flag in "" -legacy; do
+ printf "%s\n" default_cert_password |
+ openssl pkcs12 $flag -in /etc/bitwarden/identity.pfx -noout -passin stdin 2>/dev/null &&
+ { echo "Default password: rotate it."; exit 0; }
+ done
+ echo "Install-specific password."'
+```
+
+If you use `docker run`, replace `docker compose exec bitwarden` with `docker exec bitwarden`.
+
+If the command returns `Default password: rotate it.`, you're affected, and you should rotate your password as soon as possible. If it returns `Install-specific password.`, no action is needed.
+
+### What happens after you rotate
+
+Rotating re-encrypts your existing certificate with a new password. It doesn’t change the signing key, so tokens that were already issued stay valid and users aren’t signed out. If you use SSO, your identity provider doesn’t need any changes.
+
+After you rotate, versions before `2026.11.3` can't open the certificate. If you ever need to run one of them again, first add the new password to `settings.env`. The procedure restarts the container, so expect a short interruption to sign-in.
+
+### Rotation procedure
+
+The following procedure upgrades your server first, then re-encrypts the existing certificate with a new random password:
+
+### Docker Compose
+
+Run the commands in this article from the directory that contains your `docker-compose.yml` file. They assume your service is named `bitwarden`.
+
+1. Update your server to Lite version `2026.11.3` or later.
+2. Back up your current certificate:
+
+```bash
+docker compose exec bitwarden cp -p /etc/bitwarden/identity.pfx /etc/bitwarden/identity.pfx.before-rotation
+```
+3. Generate a new password and re-encrypt the certificate with it:
+
+```bash
+docker compose exec bitwarden sh -eu -c '
+ umask 077
+ cd /etc/bitwarden
+ openssl rand -hex 16 > identity.pfx.password.new
+ openssl pkcs12 -in identity.pfx -nodes -passin pass:default_cert_password -out /tmp/identity.pem 2>/dev/null ||
+ openssl pkcs12 -legacy -in identity.pfx -nodes -passin pass:default_cert_password -out /tmp/identity.pem
+ openssl pkcs12 -export -in /tmp/identity.pem -out identity.pfx.new -passout file:identity.pfx.password.new
+ rm -f /tmp/identity.pem
+ echo "Re-encrypted."'
+```
+
+The command should print `Re-encrypted`.
+4. Move the new files into place, password first, then restart the server:
+
+```bash
+docker compose exec bitwarden sh -eu -c '
+ cd /etc/bitwarden
+ mv identity.pfx.password.new identity.pfx.password
+ mv identity.pfx.new identity.pfx'
+docker compose restart bitwarden
+```
+5. Run the check again. It should now return `Install-specific password.` Confirm that the startup warning is gone and that you can log in.
+6. Delete the backup. It's still protected by the default password. After you delete it, you can't undo the rotation.
+
+```plain text
+docker compose exec bitwarden rm /etc/bitwarden/identity.pfx.before-rotation
+```
+
+### Docker run
+
+Run from the directory with the `settings.env` you pass to `--env-file`, and the commands assume a container named `bitwarden`.
+
+1. Update your server to Lite version to 2026.11.3 or later.
+2. Back up your current certificate:
+
+```plain text
+docker exec bitwarden cp -p /etc/bitwarden/identity.pfx /etc/bitwarden/identity.pfx.before-rotation
+```
+3. Generate a new password and re-encrypt the certificate with it. This command should return `Re-encrypted.
+`
+
+```bash
+docker exec bitwarden sh -eu -c '
+ umask 077
+ cd /etc/bitwarden
+ openssl rand -hex 16 > identity.pfx.password.new
+ openssl pkcs12 -in identity.pfx -nodes -passin pass:default_cert_password -out /tmp/identity.pem 2>/dev/null ||
+ openssl pkcs12 -legacy -in identity.pfx -nodes -passin pass:default_cert_password -out /tmp/identity.pem
+ openssl pkcs12 -export -in /tmp/identity.pem -out identity.pfx.new -passout file:identity.pfx.password.new
+ rm -f /tmp/identity.pem
+ echo "Re-encrypted."'
+```
+4. Move the new files into place and restart the server:
+
+```bash
+docker exec bitwarden sh -eu -c '
+ cd /etc/bitwarden
+ mv identity.pfx.password.new identity.pfx.password
+ mv identity.pfx.new identity.pfx'
+docker restart bitwarden
+```
+5. Run the check again. It should now return `Install-specific password.` Confirm that the startup warning is gone and that you can log in.
+6. Delete the backup. It's still protected by the default password. After you delete it, you can't undo the rotation.
+
+```bash
+docker exec bitwarden rm /etc/bitwarden/identity.pfx.before-rotation
+```
+
+> [!NOTE]
+> To rotate before you upgrade, complete steps 2 and 3. Then, run the following commands in place of step 4:
+> 
+> 
+> ```plain text
+> printf '\nglobalSettings__identityServer__certificatePassword=%s\n' "$(docker compose exec -T bitwarden cat /etc/bitwarden/identity.pfx.password.new)" >> settings.env
+> docker compose exec bitwarden sh -eu -c '
+> cd /etc/bitwarden
+> mv identity.pfx.password.new identity.pfx.password
+> mv identity.pfx.new identity.pfx'
+> docker compose up -d --force-recreate bitwarden
+> ```
+> 
+> If you use `docker run`, replace `docker compose exec bitwarden` with `docker exec bitwarden`.
+> 
+> Then, finish with steps 5 and 6. Earlier versions only read the password from `settings.env`, and a plain restart does not reload that file.
+
+## Undo a rotation
+
+You can undo a rotation only while the backup from step 2 still exists. To undo:
+
+### Docker Compose
+
+1. If you added a `globalSettings__identityServer__certificatePassword` line to `settings.env`, remove it.
+2. Restore the original certificate, remove the password file, and recreate the container:
+
+```bash
+docker compose exec bitwarden sh -eu -c '
+ cd /etc/bitwarden
+ mv identity.pfx.before-rotation identity.pfx
+ rm -f identity.pfx.password'
+docker compose up -d --force-recreate bitwarden
+```
+
+### Docker run
+
+1. If you added a `globalSettings__identityServer__certificatePassword` line to `settings.env`, remove it.
+2. Restore the original certificate and remove the password file:
+
+```bash
+docker exec bitwarden sh -eu -c '
+ cd /etc/bitwarden
+ mv identity.pfx.before-rotation identity.pfx
+ rm -f identity.pfx.password'
+```
+3. Stop and remove the container:
+
+```bash
+docker stop bitwarden
+docker rm bitwarden
+```
+4. Start the server again with the same `docker run` command you originally used. Your data is kept, because it's stored in the volume mounted at `/etc/bitwarden`.
 ---
 URL: https://bitwarden.com/help/rotate-entra-id-passwords/
 ---

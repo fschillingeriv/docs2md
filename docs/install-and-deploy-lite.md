@@ -16,6 +16,9 @@ This article will walk you through installing and launching [Bitwarden lite](htt
 > [!TIP] Transitioning from Unified to Lite.
 > In December, 2025 Bitwarden Unified exited beta and was renamed Bitwarden lite. If you participated in the beta, make sure that you use the new image name (`ghcr.io/bitwarden/lite`) when updating to the latest version.
 
+> [!NOTE] Update or restart the server version
+> If you first started your server before version `2026.11.3`, check whether you need to [rotate your identity certificate password](https://bitwarden.com/help/rotate-bitwarden-lite-identity-certificate-password/) after you update.
+
 ## System requirements
 
 Bitwarden lite requires:
@@ -293,6 +296,7 @@ Use these variables to change certificate settings:
 | BW_SSL_DH_CERT | The name of your Diffie-Hellman parameters file. The file must be located in the `/etc/bitwarden `directory within the container. Default `dh.pem`. |
 | BW_SSL_PROTOCOLS | SSL version used by NGINX. Leave empty for recommended default. [Learn more](https://wiki.mozilla.org/Security/Server_Side_TLS). |
 | BW_SSL_CIPHERS | SSL ciphersuites used by NGINX. Leave empty for recommended default. [Learn more](https://wiki.mozilla.org/Security/Server_Side_TLS). |
+| `globalSettings__identityServer__certificatePassword` | Optional. Sets the password that encrypts `/etc/bitwarden/identity.pfx`. If not set, the server generates a random password on first start and stores it in `/etc/bitwarden/identity.pfx.password`. Don't change this value without re-encrypting the certificate. [Learn more](https://bitwarden.com/help/rotate-bitwarden-lite-identity-certificate-password/). |
 
 > [!NOTE] Using existing SSL with Lite.
 > If you are using an existing SSL certificate, you will have to enable the appropriate SSL options in `settings.env`. SSL files must be stored in `/etc/bitwarden`, which can be referenced in the the `docker-compose.yml` file. These files must match the names configured in `settings.env`.
@@ -301,16 +305,42 @@ Use these variables to change certificate settings:
 
 #### SMTP
 
-Use these variables to setup or change an SMTP provider for your server:
+Use these variables to set up or change an SMTP provider for your server. Bitwarden supports basic authentication or OAuth. The following variables apply regardless of how your server authenticates to your SMTP server:
 
 | **Variable** | **Description** |
 |------|------|
-| globalSettings__mail__replyToEmail | Enter the reply email for your server. |
-| globalSettings__mail__smtp__host | Enter host domain for your SMTP server. |
-| globalSettings__mail__smtp__port | Enter the port number from the SMTP host. |
-| globalSettings__mail__smtp__ssl | If your SMTP host uses SSL enter `true`. Set value to `false` if your host uses TLS service. |
-| globalSettings__mail__smtp__username | Enter the SMTP username. |
-| globalSettings__mail__smtp__password | Enter the SMTP password. |
+| globalSettings__mail__replyToEmail | Email address used for invitations and other emails sent by your server, for example `no-reply@yourdomain.com`. |
+| globalSettings__mail__smtp__host | Your SMTP server hostname (recommended) or IP address. |
+| globalSettings__mail__smtp__port | The SMTP port used by the SMTP server. Port `587` is recommended. |
+| globalSettings__mail__smtp__ssl | (Boolean) Specify `true` to connect using implicit SSL/TLS, typically on port `465`. Specify `false` if your SMTP server uses STARTTLS, typically on port `587`, and set `globalSettings__mail__smtp__startTls` to `true`. |
+| globalSettings__mail__smtp__startTls | Specify `true` to force STARTTLS (Opportunistic TLS). |
+| globalSettings__mail__smtp__sslOverride | Specify `true` to use SSL (not TLS) on port 25. |
+| globalSettings__mail__smtp__trustServer | Specify `true` to explicitly trust the certificate presented by the SMTP server (**not recommended for production**). |
+| globalSettings__mail__smtp__authType | The method your server uses to authenticate to your SMTP server. Specify `Password`, `MicrosoftOAuth`, or `CustomOAuth`. |
+
+**Basic authentication**: Use the following variables for basic authentication, with a username and password, to your SMTP server. These variables are used when `authType` is `Password` or not set.
+
+| **Variable** | **Description** |
+|------|------|
+| globalSettings__mail__smtp__username | A valid username for the `smtp__host`. |
+| globalSettings__mail__smtp__password | A valid password for the `smtp__host`. |
+
+**OAuth**: Use the following variables for OAuth authentication to your SMTP server. Two options are available and chosen via the `authType` variable:
+
+- `MicrosoftOAuth`: Use this if you use Microsoft 365 for SMTP.
+- `CustomOAuth`: Use this for any other SMTP service for which you'd like to use OAuth.
+
+| **Variable** | **Description** |
+|------|------|
+| globalSettings__mail__smtp__clientId | The client ID of the application registered with your OAuth provider. |
+| globalSettings__mail__smtp__clientSecret | The client secret of the application registered with your OAuth provider. |
+| globalSettings__mail__smtp__outboundMailbox | The mailbox your server sends email as, for example `no-reply@yourdomain.com`. Your OAuth application must have permission to send as this mailbox. |
+| globalSettings__mail__smtp__tenantId | (`MicrosoftOAuth` only) Your Microsoft Entra ID directory (tenant) ID. |
+| globalSettings__mail__smtp__oAuth__tokenEndpoint | (`CustomOAuth` only) The URL of your OAuth provider's token endpoint, for example `https://auth.yourdomain.com/oauth2/token`. |
+| globalSettings__mail__smtp__oAuth__scope | (`CustomOAuth` only) The scope to request from your OAuth provider when your server requests an access token. |
+| globalSettings__mail__smtp__oAuth__grantType | The OAuth grant type. Only `client_credentials` is supported. |
+
+When `authType` is `MicrosoftOAuth` or `CustomOAuth`, your server ignores the `globalSettings__mail__smtp__username` and `globalSettings__mail__smtp__password` variables.
 
 #### Ports
 
@@ -363,4 +393,12 @@ services:
  image: ghcr.io/bitwarden/lite
  restart: always
  mem_limit: 200m
+```
+
+### Identity certificate messages
+
+If you receive the following warning message, follow the [certificate password rotation instructions](https://bitwarden.com/help/rotate-bitwarden-lite-identity-certificate-password/) to rotate your identity certificate password.
+
+```bash
+Warning: /etc/bitwarden/identity.pfx uses the default password from earlier Bitwarden Lite images. Rotate it.
 ```
