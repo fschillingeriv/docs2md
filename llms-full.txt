@@ -41972,6 +41972,9 @@ URL: https://bitwarden.com/help/setup-two-step-login-fido/
 > 
 > * Some authenticators, notably Windows Hello, will not allow you to use a passkey for both login and 2FA.
 
+> [!NOTE] Updated passkey setting
+> Starting with version 2026.11.2, Bitwarden supports P-384 and P-521 elliptic curve keys for passkeys used to log in to Bitwarden or for two-step login.
+
 Two-step login using FIDO2 WebAuthn credentials is available for free to all Bitwarden users. Any FIDO2 WebAuthn Certified credentials can be used, including security keys such as YubiKeys, SoloKeys, and Nitrokeys, as well as native biometrics options like Windows Hello. On macOS, non-security keys like TouchID are not currently supported.
 
 > [!TIP] U2F to WebAuthn
