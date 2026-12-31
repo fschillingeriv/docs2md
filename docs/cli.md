@@ -160,7 +160,7 @@ bw login --apikey
 While there are some commands that do not require your data be decrypted, to use many of the CLI commands you will need to subsequently decrypt your data using the `unlock` command ([learn more](https://bitwarden.com/help/cli/#unlock/)), unless you're a member of an organization using [Key Connector](https://bitwarden.com/help/about-key-connector/). Your API key is **not a substitute for your master password.**
 
 > [!NOTE] Organization SSO
-> If your organization [requires SSO](https://bitwarden.com/help/policies/#single-sign-on-authentication/), you can still use `--apikey` to log in to the CLI.
+> If your organization [requires SSO](https://bitwarden.com/help/policies/#require-single-sign-on-sso/), you can still use `--apikey` to log in to the CLI.
 
 #### Using API key environment variables
 
@@ -184,7 +184,7 @@ bw login --sso
 This will initiate the [SSO authentication flow](https://bitwarden.com/help/using-sso/) in your web browser. Once your session is authenticated, you can use the `unlock` command. [Learn more](https://bitwarden.com/help/cli/#unlock/).
 
 > [!NOTE] Organization SSO API Key
-> If your organization [requires SSO](https://bitwarden.com/help/policies/#single-sign-on-authentication/), you may alternatively use` --apikey` to log in to the CLI.
+> If your organization [requires SSO](https://bitwarden.com/help/policies/#require-single-sign-on-sso/), you may alternatively use` --apikey` to log in to the CLI.
 
 ### Log in to multiple accounts
 

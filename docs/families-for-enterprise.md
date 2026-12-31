@@ -12,7 +12,7 @@ Sponsored Families plans for members:
 
 - Require members to have or create a Bitwarden account separate from their work account, ensuring separation of personal and professional credentials.
 - Include all premium Bitwarden features for all six users, including [advanced two-step login methods](https://bitwarden.com/help/setup-two-step-login/), [encrypted file attachments](https://bitwarden.com/help/attachments/), [emergency access](https://bitwarden.com/help/emergency-access/), and more.
-- Can be turned off by Enterprise organizations that don't wish to offer it using a [policy](https://bitwarden.com/help/policies/#remove-free-bitwarden-families-sponsorship/).
+- Can be turned off by Enterprise organizations that don't wish to offer it using a [policy](https://bitwarden.com/help/policies/#remove-sponsored-families-plan/).
 
 > [!TIP] Enabling F4E for self-hosted organizations.
 > If your Enterprise organization is self-hosted, an administrator will need to [complete these steps](https://bitwarden.com/help/families-for-enterprise-self-hosted/) before employees can redeem their Families sponsorships.
