@@ -18,6 +18,10 @@ For help selecting the right Bitwarden plan for you, refer to [what plan is righ
 
 **A:** The current families plan (introduced Sep. 2020) automatically provides premium features for all six members of the organization, so no!
 
+## Company information
+
+Effective January 1st, 2027, Bitwarden’s corporate address and bank account have changed. Customers can reach out via Bitwarden’s [Contact Form](https://bitwarden.com/contact/) if additional information or documentation is needed. Bitwarden, Inc. 221 W 9th St PMB 1138, Wilmington, DE 19801.
+
 ## Payment options
 
 ### Q: Can I use a Bitwarden Free plan for commercial use?

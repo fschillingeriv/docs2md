@@ -199,7 +199,7 @@ Learn how to enable the Enterprise Policy 'Centralize organization ownership' fo
 
 ### Free Families Plan (2 min)
 
-Free Bitwarden Families plans are enabled by default and can be [disabled](https://bitwarden.com/help/policies/#remove-free-bitwarden-families-sponsorship/) in your organization settings.
+Free Bitwarden Families plans are enabled by default and can be [disabled](https://bitwarden.com/help/policies/#remove-sponsored-families-plan/) in your organization settings.
 
 [![Vimeo Video](https://vumbnail.com/828094070.jpg)](https://vimeo.com/828094070)
 *[Watch on Vimeo](https://vimeo.com/828094070)*

@@ -5564,6 +5564,10 @@ For help selecting the right Bitwarden plan for you, refer to [what plan is righ
 
 **A:** The current families plan (introduced Sep. 2020) automatically provides premium features for all six members of the organization, so no!
 
+## Company information
+
+Effective January 1st, 2027, Bitwarden’s corporate address and bank account have changed. Customers can reach out via Bitwarden’s [Contact Form](https://bitwarden.com/contact/) if additional information or documentation is needed. Bitwarden, Inc. 221 W 9th St PMB 1138, Wilmington, DE 19801.
+
 ## Payment options
 
 ### Q: Can I use a Bitwarden Free plan for commercial use?
@@ -12013,7 +12017,7 @@ Learn how to enable the Enterprise Policy 'Centralize organization ownership' fo
 
 ### Free Families Plan (2 min)
 
-Free Bitwarden Families plans are enabled by default and can be [disabled](https://bitwarden.com/help/policies/#remove-free-bitwarden-families-sponsorship/) in your organization settings.
+Free Bitwarden Families plans are enabled by default and can be [disabled](https://bitwarden.com/help/policies/#remove-sponsored-families-plan/) in your organization settings.
 
 [![Vimeo Video](https://vumbnail.com/828094070.jpg)](https://vimeo.com/828094070)
 *[Watch on Vimeo](https://vimeo.com/828094070)*
